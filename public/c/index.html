@@ -172,14 +172,21 @@
             var body = JSON.stringify({
               click: clickId, code: t.code, item: t.item, ua: navigator.userAgent
             });
+            // The body is JSON but is SENT as text/plain, on purpose. A beacon
+            // is a credentialed request, and application/json forces a CORS
+            // preflight that the server answers with "Allow-Origin: *" —
+            // which a browser refuses for credentialed requests. Every click
+            // was dropped that way from launch until 2026-11-30. text/plain
+            // needs no preflight, and the server parses the body whatever the
+            // content type says.
             if (navigator.sendBeacon) {
-              navigator.sendBeacon(CFG.beacon, new Blob([body], { type: 'application/json' }));
+              navigator.sendBeacon(CFG.beacon, new Blob([body], { type: 'text/plain' }));
               return;
             }
             var xhr = new XMLHttpRequest();
             xhr.open('POST', CFG.beacon, true);
             xhr.timeout = CFG.beaconTimeoutMs;
-            xhr.setRequestHeader('Content-Type', 'application/json');
+            xhr.setRequestHeader('Content-Type', 'text/plain');
             xhr.send(body);
           } catch (e) { /* never block the store handoff on telemetry */ }
         }
