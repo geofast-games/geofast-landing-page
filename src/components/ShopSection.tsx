@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 import { OpenShopButton } from "./ShopPage";
 import { diamondPacks } from "@/content/shop";
 
-// The home page's web shop block: the packs at a glance, the shop button, and
+// The home page's Geofast Shop block: the packs at a glance, the shop button, and
 // the way to the /shop page that explains the Player Code.
 const shown = [diamondPacks[1], diamondPacks[3], diamondPacks[5]];
 

@@ -1,4 +1,4 @@
-// The Geofast web shop: the official place to buy diamonds and the 30-day
+// The Geofast Shop: the official place to buy diamonds and the 30-day
 // Battle Pass outside the app stores. Xsolla runs it and sells as merchant of
 // record (Terms of Service section 12). Every link to the shop on this site
 // comes from SHOP_URL.

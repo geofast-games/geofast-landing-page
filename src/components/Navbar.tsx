@@ -36,7 +36,7 @@ const routeList: RouteProps[] = [
   },
 ];
 
-// The web shop's place in the menu: highlighted, next to the download
+// The Geofast Shop's place in the menu: highlighted, next to the download
 // button, leading to the /shop page that explains the Player Code.
 const ShopButton = ({ className = "", onClick }: { className?: string; onClick?: () => void }) => (
   <a

@@ -199,7 +199,7 @@ export default function ShopPage() {
             ))}
           </div>
           <p className="mt-6 text-center text-sm text-muted-foreground">
-            The rules for web shop purchases are in section 12 of the{" "}
+            The rules for Geofast Shop purchases are in section 12 of the{" "}
             <Link to="/termsofservice#webshop" className="underline hover:text-foreground">
               Terms of Service
             </Link>
