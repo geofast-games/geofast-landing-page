@@ -27,10 +27,10 @@ export const zhHant: TermsContent = {
   label: "繁體中文",
   pageTitle: "服務條款 | Geofast: Battle of Nations",
   metaDescription:
-    "Geofast: Battle of Nations 的遊戲規則：帳戶、行為規範、管理與申訴、購買與戰鬥通行證、條款變更以及您的權利。",
+    "Geofast: Battle of Nations 的遊戲規則：帳戶、行為規範、管理與申訴、購買、戰鬥通行證與網頁商店、條款變更以及您的權利。",
   gameName: "Geofast: Battle of Nations",
   docName: "服務條款",
-  lastUpdated: "最後更新：2026年11月5日",
+  lastUpdated: "最後更新：2026年12月2日",
   sectionsLabel: "章節",
   languageLabel: "語言",
   contact: {
@@ -45,7 +45,7 @@ export const zhHant: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "本服務條款是您與Geofast Games（一家位於比利時的獨立遊戲工作室）之間關於*Geofast: Battle of Nations*（本遊戲）及網站geofastgames.com的協議。您可以透過[contact@geofastgames.com](mailto:contact@geofastgames.com)聯絡我們。",
+          text: "本服務條款是您與Geofast Games（一家位於比利時的獨立遊戲工作室）之間關於*Geofast: Battle of Nations*（本遊戲）、網站geofastgames.com及Geofast網頁商店的協議。您可以透過[contact@geofastgames.com](mailto:contact@geofastgames.com)聯絡我們。",
         },
         {
           type: "p",
@@ -67,7 +67,7 @@ export const zhHant: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "您必須年滿13歲才能遊玩。如果您未滿18歲，您需要父母或監護人的許可才能遊玩和進行任何購買，並且您一經遊玩即確認已取得該許可。父母和監護人對其照顧的未成年人在遊戲中的行為以及透過其商店帳戶進行的購買負責。Google Play和App Store的家長監護功能可以限制購買和下載。",
+          text: "您必須年滿13歲才能遊玩。如果您未滿18歲，您需要父母或監護人的許可才能遊玩和進行任何購買，並且您一經遊玩即確認已取得該許可。父母和監護人對其照顧的未成年人在遊戲中的行為以及透過其商店帳戶進行的購買負責。Google Play和App Store的家長監護功能可以限制購買和下載；這些功能不適用於Geofast網頁商店（第12節）。",
         },
         {
           type: "p",
@@ -231,15 +231,15 @@ export const zhHant: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "本遊戲有虛擬貨幣（鑽石、硬幣和星星）以及武器、皮膚、升級和戰鬥通行證獎勵等虛擬物品。鑽石可以透過Google Play或App Store用真實貨幣購買；硬幣和星星透過遊玩取得或在遊戲內兌換。價格在您購買前以您的當地貨幣顯示在商店和遊戲中。",
+          text: "本遊戲有虛擬貨幣（鑽石、硬幣和星星）以及武器、皮膚、升級和戰鬥通行證獎勵等虛擬物品。鑽石可以透過Google Play、App Store或Geofast網頁商店（第12節）用真實貨幣購買；硬幣和星星透過遊玩取得或在遊戲內兌換。價格在您購買前以您的當地貨幣顯示在商店、網頁商店和遊戲中。鑽石不會過期。",
         },
         {
           type: "p",
-          text: "虛擬貨幣和物品授權給您在遊戲中使用。它們不是您的財產，在遊戲之外沒有價值，不能兌換為真實貨幣、商品或服務，也不能轉讓給其他帳戶或他人。",
+          text: "虛擬貨幣和物品授權給您在遊戲中使用。它們不是您的財產，在遊戲之外沒有價值，不能兌換為真實貨幣、商品或服務，也不能轉讓給其他帳戶或他人。在網頁商店（第12節）為其他玩家購買是唯一的例外：所購內容直接發放到該玩家的帳戶。",
         },
         {
           type: "p",
-          text: "購買的內容會立即交付。購買即表示您要求我們立即交付，並確認一旦交付開始，法定的14天撤回權不再適用。除此之外，購買是最終的，除非法律賦予您退款的權利。退款請求請向您購買時所用的商店提出，由其處理付款；我們從不接觸您的付款資訊。",
+          text: "購買的內容會立即交付。購買即表示您要求我們立即交付，並確認一旦交付開始，法定的14天撤回權不再適用。除此之外，購買是最終的，除非法律賦予您退款的權利。退款請求請向您購買時所用的商店提出，網頁商店的購買則向Xsolla（第12節）提出，由其處理付款；我們從不接觸您的付款資訊。",
         },
         {
           type: "p",
@@ -257,17 +257,51 @@ export const zhHant: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "戰鬥通行證是透過Google Play或App Store購買的訂閱。它會按商店中顯示的價格每月自動續訂，直到您取消。您可以隨時在商店的訂閱設定中取消；通行證在您已付費的週期結束前保持有效，您已領取的獎勵也會保留。價格變動自下一次續訂起適用，商店會在生效前通知您。",
+          text: "透過Google Play或App Store購買的戰鬥通行證是一項訂閱。它會按商店中顯示的價格每月自動續訂，直到您取消。您可以隨時在商店的訂閱設定中取消；通行證在您已付費的週期結束前保持有效，您已領取的獎勵也會保留。價格變動自下一次續訂起適用，商店會在生效前通知您。",
         },
         {
           type: "p",
-          text: "戰鬥通行證獎勵透過在賽季期間遊玩來解鎖；通行證本身並不授予所有獎勵。訂閱退款由商店按其規則和法律處理。",
+          text: "戰鬥通行證獎勵透過在賽季期間遊玩來解鎖；通行證本身並不授予所有獎勵。訂閱退款由商店按其規則和法律處理。在網頁商店上，戰鬥通行證則是一次性的30天通行證（第12節）。",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Geofast網頁商店",
+      blocks: [
+        {
+          type: "p",
+          text: "鑽石和30天戰鬥通行證也可以在遊戲之外的Geofast網頁商店購買。網頁商店由Xsolla經營，Xsolla作為賣方（merchant of record）依據其自己的[最終使用者授權合約](https://xsolla.com/eula)和[退款政策](https://xsolla.com/refund-policy)向您銷售這些購買內容：它收取付款、代收稅費並處理退款。向您銷售的Xsolla公司載明於您的收據上。我們將您購買的內容發放到遊戲帳戶，並繼續對本遊戲以及該購買在遊戲中為您提供的內容負責。本條款如同適用於任何其他購買一樣適用於這些購買。",
+        },
+        {
+          type: "p",
+          text: "您無需登入網頁商店，而是輸入玩家代碼。每個帳戶都有一個玩家代碼，顯示在遊戲中該玩家的個人資料上。網頁商店會顯示該代碼所屬帳戶的用戶名；請在付款前核對。您購買的內容會發放到該帳戶，通常在幾分鐘內到帳。內容一經發放，我們無法將其轉移到其他帳戶，因此為錯誤的玩家代碼進行的購買會留在該帳戶上。",
+        },
+        {
+          type: "p",
+          text: "您可以輸入其他玩家的玩家代碼為其購買。所購內容隨後如同任何其他購買一樣屬於該玩家的帳戶，購買者不能收回，購買也不賦予購買者對該帳戶的任何權利。只有付款人可以向Xsolla申請退款。不得利用為他人購買的方式在玩家之間以金錢出售或交易物品。",
+        },
+        {
+          type: "p",
+          text: "在網頁商店上，戰鬥通行證是一次性的30天通行證。它不會續訂，您也不會因此再次被扣款。每次購買都會在您現有通行證的結束日期上增加30天。如果您購買時有來自Google Play或App Store的戰鬥通行證訂閱處於有效狀態，您的30天將等到該訂閱結束時才開始；在此之前，訂閱為您提供相同的權益。",
+        },
+        {
+          type: "p",
+          text: "購買的內容會立即交付。結帳時，Xsolla會請您同意立即交付，並確認一旦交付開始，法定的14天撤回權不再適用。退款和付款問題請聯絡您收據中連結的Xsolla客服，依據其退款政策和法律處理。如果您購買的內容未到帳，請提供收據上的訂單編號或交易編號聯絡我們，我們會為您發放。在要求銀行撤銷付款之前，請先聯絡我們或Xsolla。如果某筆付款被退款或撤銷，我們可以從帳戶中移除該付款所購買的內容，以尚未使用的部分為限。",
+        },
+        {
+          type: "p",
+          text: "網頁商店、Google Play和App Store是購買鑽石和戰鬥通行證的唯一管道。透過任何其他人（例如轉售商或帳戶代辦服務）取得的鑽石或通行證可能被移除，相關帳戶可能受到處分。",
+        },
+        {
+          type: "p",
+          text: "如果您未滿18歲，與任何購買一樣，您需要父母或監護人的許可才能在網頁商店購買。Google Play和App Store的家長監護功能不適用於網頁商店。",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. 推薦獎勵與創作者計畫",
+      title: "13. 推薦獎勵與創作者計畫",
       blocks: [
         {
           type: "p",
@@ -281,17 +315,17 @@ export const zhHant: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. 第三方服務",
+      title: "14. 第三方服務",
       blocks: [
         {
           type: "p",
-          text: "本遊戲使用Google Play和App Store進行下載、付款和訂閱；使用Google和Apple提供選擇性登入；使用Google AdMob提供選擇性獎勵廣告；使用Discord作為我們的社群伺服器。您對這些服務的使用受其各自的條款和隱私政策約束，我們無法控制。",
+          text: "本遊戲使用Google Play和App Store進行下載、付款和訂閱，使用Xsolla經營Geofast網頁商店；使用Google和Apple提供選擇性登入；使用Google AdMob提供選擇性獎勵廣告；使用Discord作為我們的社群伺服器。您對這些服務的使用受其各自的條款和隱私政策約束，我們無法控制。",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. 可用性與遊戲變更",
+      title: "15. 可用性與遊戲變更",
       blocks: [
         {
           type: "p",
@@ -305,7 +339,7 @@ export const zhHant: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. 協議的終止",
+      title: "16. 協議的終止",
       blocks: [
         {
           type: "p",
@@ -323,7 +357,7 @@ export const zhHant: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. 我們的責任",
+      title: "17. 我們的責任",
       blocks: [
         {
           type: "p",
@@ -341,7 +375,7 @@ export const zhHant: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. 隱私",
+      title: "18. 隱私",
       blocks: [
         {
           type: "p",
@@ -351,7 +385,7 @@ export const zhHant: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. 本條款的變更",
+      title: "19. 本條款的變更",
       blocks: [
         {
           type: "p",
@@ -361,7 +395,7 @@ export const zhHant: TermsContent = {
     },
     {
       id: "law",
-      title: "19. 法律、爭議與投訴",
+      title: "20. 法律、爭議與投訴",
       blocks: [
         {
           type: "p",
@@ -375,7 +409,7 @@ export const zhHant: TermsContent = {
     },
     {
       id: "final",
-      title: "20. 最終條款",
+      title: "21. 最終條款",
       blocks: [
         {
           type: "p",

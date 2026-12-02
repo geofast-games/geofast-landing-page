@@ -22,10 +22,10 @@ export const tr: TermsContent = {
   label: "Türkçe",
   pageTitle: "Hizmet Şartları | Geofast: Battle of Nations",
   metaDescription:
-    "Geofast: Battle of Nations oynama kuralları: hesaplar, davranış, moderasyon ve itiraz, satın almalar ve Savaş Bileti, değişiklikler ve haklarınız.",
+    "Geofast: Battle of Nations oynama kuralları: hesaplar, davranış, moderasyon ve itiraz, satın almalar, Savaş Bileti ve web mağazası, değişiklikler ve haklarınız.",
   gameName: "Geofast: Battle of Nations",
   docName: "Hizmet Şartları",
-  lastUpdated: "Son güncelleme: 5 Kasım 2026",
+  lastUpdated: "Son güncelleme: 2 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {
@@ -40,7 +40,7 @@ export const tr: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Bu Hizmet Şartları, sizinle Belçika merkezli bağımsız bir oyun stüdyosu olan Geofast Games arasında, *Geofast: Battle of Nations* (oyun) ve geofastgames.com web sitesi için yapılan sözleşmedir. Bize [contact@geofastgames.com](mailto:contact@geofastgames.com) adresinden ulaşabilirsiniz.",
+          text: "Bu Hizmet Şartları, sizinle Belçika merkezli bağımsız bir oyun stüdyosu olan Geofast Games arasında, *Geofast: Battle of Nations* (oyun), geofastgames.com web sitesi ve Geofast web mağazası için yapılan sözleşmedir. Bize [contact@geofastgames.com](mailto:contact@geofastgames.com) adresinden ulaşabilirsiniz.",
         },
         {
           type: "p",
@@ -62,7 +62,7 @@ export const tr: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Oynamak için en az 13 yaşında olmanız gerekir. 18 yaşından küçükseniz oynamak ve herhangi bir satın alma yapmak için bir ebeveyninizin veya velinizin iznine ihtiyacınız vardır ve oynayarak bu izne sahip olduğunuzu onaylarsınız. Ebeveynler ve veliler, bakımlarındaki küçüklerin oyunda yaptıklarından ve mağaza hesapları üzerinden yapılan satın almalardan sorumludur. Google Play ve App Store'un ebeveyn denetimleri satın almaları ve indirmeleri kısıtlayabilir.",
+          text: "Oynamak için en az 13 yaşında olmanız gerekir. 18 yaşından küçükseniz oynamak ve herhangi bir satın alma yapmak için bir ebeveyninizin veya velinizin iznine ihtiyacınız vardır ve oynayarak bu izne sahip olduğunuzu onaylarsınız. Ebeveynler ve veliler, bakımlarındaki küçüklerin oyunda yaptıklarından ve mağaza hesapları üzerinden yapılan satın almalardan sorumludur. Google Play ve App Store'un ebeveyn denetimleri satın almaları ve indirmeleri kısıtlayabilir; ancak bu denetimler Geofast web mağazasını kapsamaz (12. bölüm).",
         },
         {
           type: "p",
@@ -226,15 +226,15 @@ export const tr: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Oyunda sanal para birimleri (elmaslar, paralar ve yıldızlar) ile silahlar, görünümler, yükseltmeler ve Savaş Bileti ödülleri gibi sanal eşyalar vardır. Elmaslar Google Play veya App Store üzerinden gerçek parayla satın alınabilir; paralar ve yıldızlar oynayarak kazanılır veya oyun içinde takas edilir. Fiyatlar, satın almadan önce mağazada ve oyunda yerel para biriminizde gösterilir.",
+          text: "Oyunda sanal para birimleri (elmaslar, paralar ve yıldızlar) ile silahlar, görünümler, yükseltmeler ve Savaş Bileti ödülleri gibi sanal eşyalar vardır. Elmaslar Google Play, App Store veya Geofast web mağazası (12. bölüm) üzerinden gerçek parayla satın alınabilir; paralar ve yıldızlar oynayarak kazanılır veya oyun içinde takas edilir. Fiyatlar, satın almadan önce mağazada, web mağazasında ve oyunda yerel para biriminizde gösterilir. Elmasların süresi dolmaz.",
         },
         {
           type: "p",
-          text: "Sanal para birimleri ve eşyalar, oyunda kullanılmak üzere size lisanslanır. Mülkiyetiniz değildir, oyun dışında değeri yoktur, gerçek para, mal veya hizmetle değiştirilemez ve başka bir hesaba veya kişiye devredilemez.",
+          text: "Sanal para birimleri ve eşyalar, oyunda kullanılmak üzere size lisanslanır. Mülkiyetiniz değildir, oyun dışında değeri yoktur, gerçek para, mal veya hizmetle değiştirilemez ve başka bir hesaba veya kişiye devredilemez. Web mağazasında (12. bölüm) başka bir oyuncu için satın alma yapmak tek istisnadır: satın alınan ürün doğrudan o oyuncunun hesabına gider.",
         },
         {
           type: "p",
-          text: "Satın almalar anında teslim edilir. Satın alarak bizden hemen teslim etmemizi istersiniz ve teslimat başladıktan sonra yasal 14 günlük cayma hakkının artık uygulanmayacağını kabul edersiniz. Bunun dışında, yasanın size iade hakkı verdiği durumlar hariç, satın almalar kesindir. İade talepleri, ödemeyi işleyen ve satın aldığınız mağazaya yapılır; biz ödeme bilgilerinizi hiçbir zaman görmeyiz.",
+          text: "Satın almalar anında teslim edilir. Satın alarak bizden hemen teslim etmemizi istersiniz ve teslimat başladıktan sonra yasal 14 günlük cayma hakkının artık uygulanmayacağını kabul edersiniz. Bunun dışında, yasanın size iade hakkı verdiği durumlar hariç, satın almalar kesindir. İade talepleri satın aldığınız mağazaya, web mağazası için ise Xsolla'ya (12. bölüm) yapılır; ödemeyi bunlar işler ve biz ödeme bilgilerinizi hiçbir zaman görmeyiz.",
         },
         {
           type: "p",
@@ -252,17 +252,51 @@ export const tr: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Savaş Bileti, Google Play veya App Store üzerinden satın alınan bir aboneliktir. İptal edene kadar her ay mağazada gösterilen fiyattan otomatik olarak yenilenir. Mağazanızın abonelik ayarlarından istediğiniz zaman iptal edebilirsiniz; bilet, ödediğiniz dönemin sonuna kadar etkin kalır ve aldığınız ödülleri korursunuz. Fiyat değişiklikleri bir sonraki yenilemeden itibaren geçerli olur ve mağaza, yürürlüğe girmeden önce sizi bilgilendirir.",
+          text: "Google Play veya App Store üzerinden satın alındığında Savaş Bileti bir aboneliktir. İptal edene kadar her ay mağazada gösterilen fiyattan otomatik olarak yenilenir. Mağazanızın abonelik ayarlarından istediğiniz zaman iptal edebilirsiniz; bilet, ödediğiniz dönemin sonuna kadar etkin kalır ve aldığınız ödülleri korursunuz. Fiyat değişiklikleri bir sonraki yenilemeden itibaren geçerli olur ve mağaza, yürürlüğe girmeden önce sizi bilgilendirir.",
         },
         {
           type: "p",
-          text: "Savaş Bileti ödülleri sezon boyunca oynayarak açılır; bilet tek başına her ödülü vermez. Abonelik iadeleri, mağaza tarafından kendi kuralları ve yasaya göre ele alınır.",
+          text: "Savaş Bileti ödülleri sezon boyunca oynayarak açılır; bilet tek başına her ödülü vermez. Abonelik iadeleri, mağaza tarafından kendi kuralları ve yasaya göre ele alınır. Web mağazasında ise Savaş Bileti, 30 günlük tek seferlik bir bilettir (12. bölüm).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Geofast web mağazası",
+      blocks: [
+        {
+          type: "p",
+          text: "Elmaslar ve 30 günlük Savaş Bileti, oyun dışında Geofast web mağazasından da satın alınabilir. Web mağazası, bu satın almaları size satıcı (merchant of record) olarak kendi [Son Kullanıcı Lisans Sözleşmesi](https://xsolla.com/eula) ve [İade Politikası](https://xsolla.com/refund-policy) kapsamında satan Xsolla tarafından işletilir: Xsolla ödemeyi alır, vergileri tahsil eder ve iadeleri yürütür. Size satış yapan Xsolla şirketinin adı makbuzunuzda yer alır. Satın aldığınız şeyi oyun hesabına biz teslim ederiz ve oyundan ve satın almanın size oyunda sağladıklarından sorumlu olmaya devam ederiz. Bu Şartlar, diğer tüm satın almalarda olduğu gibi bu satın almalara da uygulanır.",
+        },
+        {
+          type: "p",
+          text: "Web mağazasına giriş yapmazsınız: bir Oyuncu Kodu girersiniz. Her hesabın, oyunda oyuncunun profilinde gösterilen bir Oyuncu Kodu vardır. Web mağazası, kodun ait olduğu hesabın kullanıcı adını gösterir; ödeme yapmadan önce bunu kontrol edin. Satın aldığınız şey, genellikle birkaç dakika içinde o hesaba teslim edilir. Bir satın alma teslim edildikten sonra onu başka bir hesaba taşıyamayız; bu nedenle yanlış Oyuncu Kodu için yapılan bir satın alma o hesapta kalır.",
+        },
+        {
+          type: "p",
+          text: "Başka bir oyuncunun Oyuncu Kodunu girerek onun için satın alma yapabilirsiniz. Bu durumda satın alınan ürün, diğer tüm satın almalar gibi o oyuncunun hesabına ait olur; alıcı onu geri alamaz ve satın alma, alıcıya o hesap üzerinde hiçbir hak vermez. Yalnızca ödemeyi yapan kişi Xsolla'dan iade isteyebilir. Başkaları için satın alma, oyuncular arasında eşyaları para karşılığında satmak veya takas etmek için kullanılamaz.",
+        },
+        {
+          type: "p",
+          text: "Web mağazasında Savaş Bileti, 30 günlük tek seferlik bir bilettir. Yenilenmez ve bunun için sizden hiçbir zaman tekrar ücret alınmaz. Her satın alma, mevcut biletinizin bitişine 30 gün ekler. Satın aldığınız sırada Google Play veya App Store'dan bir Savaş Bileti aboneliği etkinse 30 gününüz bekler ve o abonelik sona erdiğinde başlar; o zamana kadar abonelik size aynı avantajları sağlar.",
+        },
+        {
+          type: "p",
+          text: "Satın almalar anında teslim edilir. Ödeme sırasında Xsolla sizden anında teslimatı kabul etmenizi ve teslimat başladıktan sonra yasal 14 günlük cayma hakkının artık uygulanmayacağını onaylamanızı ister. İadeler ve ödemeyle ilgili sorular, Xsolla'nın İade Politikası ve yasa çerçevesinde, makbuzunuzda bağlantısı bulunan Xsolla destek ekibine iletilir. Satın aldığınız bir şey ulaşmadıysa makbuzunuzdaki sipariş veya işlem numarasıyla bize ulaşın, biz de onu teslim ederiz. Bankanızdan bir ödemenin geri alınmasını talep etmeden önce lütfen bize veya Xsolla'ya ulaşın. Bir ödeme iade edilir veya geri alınırsa, o ödemeyle satın alınanları kullanılmadığı ölçüde hesaptan kaldırabiliriz.",
+        },
+        {
+          type: "p",
+          text: "Elmas ve Savaş Bileti satın almanın tek yolu web mağazası, Google Play ve App Store'dur. Yeniden satıcılar veya hesap hizmetleri gibi başka herhangi bir kaynaktan elde edilen elmaslar veya biletler kaldırılabilir ve ilgili hesaplar cezalandırılabilir.",
+        },
+        {
+          type: "p",
+          text: "18 yaşından küçükseniz, her satın almada olduğu gibi web mağazasından satın alma yapmak için de bir ebeveyninizin veya velinizin iznine ihtiyacınız vardır. Google Play ve App Store'un ebeveyn denetimleri web mağazasını kapsamaz.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Referans ödülleri ve içerik üreticisi programı",
+      title: "13. Referans ödülleri ve içerik üreticisi programı",
       blocks: [
         {
           type: "p",
@@ -276,17 +310,17 @@ export const tr: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Üçüncü taraf hizmetleri",
+      title: "14. Üçüncü taraf hizmetleri",
       blocks: [
         {
           type: "p",
-          text: "Oyun; indirmeler, ödemeler ve abonelikler için Google Play ve App Store'u, isteğe bağlı giriş için Google ve Apple'ı, isteğe bağlı ödüllü reklamlar için Google AdMob'u ve topluluk sunucumuz için Discord'u kullanır. Bu hizmetleri kullanımınız, kontrolümüzde olmayan kendi şartlarına ve gizlilik politikalarına tabidir.",
+          text: "Oyun; indirmeler, ödemeler ve abonelikler için Google Play ve App Store'u, Geofast web mağazası için Xsolla'yı, isteğe bağlı giriş için Google ve Apple'ı, isteğe bağlı ödüllü reklamlar için Google AdMob'u ve topluluk sunucumuz için Discord'u kullanır. Bu hizmetleri kullanımınız, kontrolümüzde olmayan kendi şartlarına ve gizlilik politikalarına tabidir.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Erişilebilirlik ve oyundaki değişiklikler",
+      title: "15. Erişilebilirlik ve oyundaki değişiklikler",
       blocks: [
         {
           type: "p",
@@ -300,7 +334,7 @@ export const tr: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Sözleşmenin sona ermesi",
+      title: "16. Sözleşmenin sona ermesi",
       blocks: [
         {
           type: "p",
@@ -318,7 +352,7 @@ export const tr: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. Sorumluluğumuz",
+      title: "17. Sorumluluğumuz",
       blocks: [
         {
           type: "p",
@@ -336,7 +370,7 @@ export const tr: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Gizlilik",
+      title: "18. Gizlilik",
       blocks: [
         {
           type: "p",
@@ -346,7 +380,7 @@ export const tr: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Bu Şartlardaki değişiklikler",
+      title: "19. Bu Şartlardaki değişiklikler",
       blocks: [
         {
           type: "p",
@@ -356,7 +390,7 @@ export const tr: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Hukuk, uyuşmazlıklar ve şikâyetler",
+      title: "20. Hukuk, uyuşmazlıklar ve şikâyetler",
       blocks: [
         {
           type: "p",
@@ -370,7 +404,7 @@ export const tr: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Son hükümler",
+      title: "21. Son hükümler",
       blocks: [
         {
           type: "p",

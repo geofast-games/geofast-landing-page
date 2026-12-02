@@ -18,10 +18,10 @@ export const nl: TermsContent = {
   label: "Nederlands",
   pageTitle: "Gebruiksvoorwaarden | Geofast: Battle of Nations",
   metaDescription:
-    "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen en de Battle Pass, wijzigingen en je rechten.",
+    "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen, de Battle Pass en de webshop, wijzigingen en je rechten.",
   gameName: "Geofast: Battle of Nations",
   docName: "Gebruiksvoorwaarden",
-  lastUpdated: "Laatst bijgewerkt: 5 november 2026",
+  lastUpdated: "Laatst bijgewerkt: 2 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {
@@ -36,7 +36,7 @@ export const nl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Deze gebruiksvoorwaarden zijn de overeenkomst tussen jou en Geofast Games, een onafhankelijke gamestudio gevestigd in België, voor *Geofast: Battle of Nations* (de game) en de website geofastgames.com. Je bereikt ons via [contact@geofastgames.com](mailto:contact@geofastgames.com).",
+          text: "Deze gebruiksvoorwaarden zijn de overeenkomst tussen jou en Geofast Games, een onafhankelijke gamestudio gevestigd in België, voor *Geofast: Battle of Nations* (de game), de website geofastgames.com en de Geofast-webshop. Je bereikt ons via [contact@geofastgames.com](mailto:contact@geofastgames.com).",
         },
         {
           type: "p",
@@ -58,7 +58,7 @@ export const nl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Je moet minstens 13 jaar oud zijn om te spelen. Ben je jonger dan 18, dan heb je de toestemming van een ouder of voogd nodig om te spelen en om aankopen te doen, en door te spelen bevestig je dat je die hebt. Ouders en voogden zijn verantwoordelijk voor wat minderjarigen onder hun hoede in de game doen en voor aankopen via hun store-account. Met het ouderlijk toezicht van Google Play en de App Store kunnen aankopen en downloads worden beperkt.",
+          text: "Je moet minstens 13 jaar oud zijn om te spelen. Ben je jonger dan 18, dan heb je de toestemming van een ouder of voogd nodig om te spelen en om aankopen te doen, en door te spelen bevestig je dat je die hebt. Ouders en voogden zijn verantwoordelijk voor wat minderjarigen onder hun hoede in de game doen en voor aankopen via hun store-account. Met het ouderlijk toezicht van Google Play en de App Store kunnen aankopen en downloads worden beperkt; het geldt niet voor de Geofast-webshop (onderdeel 12).",
         },
         {
           type: "p",
@@ -222,15 +222,15 @@ export const nl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "De game heeft virtuele valuta (diamanten, munten en sterren) en virtuele items zoals wapens, skins, upgrades en Battle Pass-beloningen. Diamanten kunnen met echt geld worden gekocht via Google Play of de App Store; munten en sterren verdien je door te spelen of wissel je in de game om. Prijzen worden vóór je aankoop in je lokale valuta getoond in de store en in de game.",
+          text: "De game heeft virtuele valuta (diamanten, munten en sterren) en virtuele items zoals wapens, skins, upgrades en Battle Pass-beloningen. Diamanten kunnen met echt geld worden gekocht via Google Play, de App Store of de Geofast-webshop (onderdeel 12); munten en sterren verdien je door te spelen of wissel je in de game om. Prijzen worden vóór je aankoop in je lokale valuta getoond in de store, in de webshop en in de game. Diamanten vervallen niet.",
         },
         {
           type: "p",
-          text: "Virtuele valuta en items worden aan je in licentie gegeven voor gebruik in de game. Ze zijn niet je eigendom, hebben geen waarde buiten de game, kunnen niet worden ingewisseld voor echt geld, goederen of diensten, en kunnen niet worden overgedragen aan een ander account of een andere persoon.",
+          text: "Virtuele valuta en items worden aan je in licentie gegeven voor gebruik in de game. Ze zijn niet je eigendom, hebben geen waarde buiten de game, kunnen niet worden ingewisseld voor echt geld, goederen of diensten, en kunnen niet worden overgedragen aan een ander account of een andere persoon. Kopen voor een andere speler in de webshop (onderdeel 12) is de enige uitzondering: de aankoop gaat rechtstreeks naar het account van die speler.",
         },
         {
           type: "p",
-          text: "Aankopen worden onmiddellijk geleverd. Door te kopen vraag je ons om meteen te leveren en erken je dat het wettelijke herroepingsrecht van 14 dagen niet langer geldt zodra de levering is begonnen. Verder zijn aankopen definitief, behalve waar de wet je een recht op terugbetaling geeft. Verzoeken om terugbetaling richt je aan de store waar je hebt gekocht en die de betaling afhandelt; wij zien je betaalgegevens nooit.",
+          text: "Aankopen worden onmiddellijk geleverd. Door te kopen vraag je ons om meteen te leveren en erken je dat het wettelijke herroepingsrecht van 14 dagen niet langer geldt zodra de levering is begonnen. Verder zijn aankopen definitief, behalve waar de wet je een recht op terugbetaling geeft. Verzoeken om terugbetaling richt je aan de store waar je hebt gekocht, of voor de webshop aan Xsolla (onderdeel 12), die de betaling afhandelt; wij zien je betaalgegevens nooit.",
         },
         {
           type: "p",
@@ -248,17 +248,51 @@ export const nl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "De Battle Pass is een abonnement dat je koopt via Google Play of de App Store. Het wordt elke maand automatisch verlengd tegen de prijs die in de store staat, tot je opzegt. Je kunt op elk moment opzeggen in de abonnementsinstellingen van je store; de pass blijft dan actief tot het einde van de periode die je hebt betaald, en je behoudt de beloningen die je hebt opgehaald. Prijswijzigingen gelden vanaf de volgende verlenging, en de store laat het je weten voordat ze ingaan.",
+          text: "Bij aankoop via Google Play of de App Store is de Battle Pass een abonnement. Het wordt elke maand automatisch verlengd tegen de prijs die in de store staat, tot je opzegt. Je kunt op elk moment opzeggen in de abonnementsinstellingen van je store; de pass blijft dan actief tot het einde van de periode die je hebt betaald, en je behoudt de beloningen die je hebt opgehaald. Prijswijzigingen gelden vanaf de volgende verlenging, en de store laat het je weten voordat ze ingaan.",
         },
         {
           type: "p",
-          text: "Battle Pass-beloningen worden ontgrendeld door tijdens het seizoen te spelen; een pass geeft op zichzelf niet elke beloning. Terugbetalingen voor abonnementen worden afgehandeld door de store volgens zijn regels en de wet.",
+          text: "Battle Pass-beloningen worden ontgrendeld door tijdens het seizoen te spelen; een pass geeft op zichzelf niet elke beloning. Terugbetalingen voor abonnementen worden afgehandeld door de store volgens zijn regels en de wet. In de webshop is de Battle Pass in plaats daarvan een eenmalige pass voor 30 dagen (onderdeel 12).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. De Geofast-webshop",
+      blocks: [
+        {
+          type: "p",
+          text: "Diamanten en een Battle Pass voor 30 dagen kun je ook buiten de game kopen, in de Geofast-webshop. De webshop wordt beheerd door Xsolla, dat je deze aankopen als verkoper (merchant of record) verkoopt onder zijn eigen [licentieovereenkomst voor eindgebruikers](https://xsolla.com/eula) en [terugbetalingsbeleid](https://xsolla.com/refund-policy): Xsolla neemt de betaling in ontvangst, rekent de belastingen aan en handelt terugbetalingen af. De Xsolla-vennootschap die aan je verkoopt, staat op je ontvangstbewijs. Wij leveren wat je hebt gekocht aan het game-account en blijven verantwoordelijk voor de game en voor wat de aankoop je daarin geeft. Deze voorwaarden gelden ervoor zoals voor elke andere aankoop.",
+        },
+        {
+          type: "p",
+          text: "Je meldt je niet aan in de webshop: je vult een Spelerscode in. Elk account heeft er een, die in de game op het profiel van de speler staat. De webshop toont de gebruikersnaam van het account waarbij de code hoort; controleer die voordat je betaalt. Wat je koopt, wordt aan dat account geleverd, normaal gezien binnen enkele minuten. We kunnen een aankoop niet naar een ander account verplaatsen nadat ze is geleverd, dus een aankoop voor een verkeerde Spelerscode blijft op dat account.",
+        },
+        {
+          type: "p",
+          text: "Je kunt voor een andere speler kopen door diens Spelerscode in te vullen. De aankoop hoort dan bij het account van die speler zoals elke andere aankoop, de koper kan ze niet terugnemen, en de aankoop geeft de koper geen rechten op dat account. Alleen wie heeft betaald, kan Xsolla om een terugbetaling vragen. Kopen voor anderen mag niet worden gebruikt om items tussen spelers voor geld te verkopen of te verhandelen.",
+        },
+        {
+          type: "p",
+          text: "In de webshop is de Battle Pass een eenmalige pass voor 30 dagen. Hij wordt niet verlengd en je betaalt er nooit opnieuw voor. Elke aankoop voegt 30 dagen toe aan het einde van de pass die je al hebt. Is er bij je aankoop een Battle Pass-abonnement van Google Play of de App Store actief, dan wachten je 30 dagen en beginnen ze wanneer dat abonnement afloopt; tot dan geeft het abonnement je dezelfde voordelen.",
+        },
+        {
+          type: "p",
+          text: "Aankopen worden onmiddellijk geleverd. Bij het afrekenen vraagt Xsolla je om in te stemmen met onmiddellijke levering en te erkennen dat het wettelijke herroepingsrecht van 14 dagen niet langer geldt zodra de levering is begonnen. Terugbetalingen en vragen over betalingen richt je aan de support van Xsolla, waarnaar je ontvangstbewijs linkt, volgens zijn terugbetalingsbeleid en de wet. Is iets wat je hebt gekocht niet aangekomen, neem dan contact met ons op met het bestel- of transactienummer van je ontvangstbewijs, en wij leveren het. Neem contact op met ons of met Xsolla voordat je je bank vraagt een betaling terug te draaien. Wordt een betaling terugbetaald of teruggedraaid, dan kunnen we wat ermee is gekocht van het account verwijderen, voor zover het niet is gebruikt.",
+        },
+        {
+          type: "p",
+          text: "De webshop, Google Play en de App Store zijn de enige plaatsen om diamanten en de Battle Pass te kopen. Diamanten of passes die via iemand anders zijn verkregen, zoals wederverkopers of accountdiensten, kunnen worden verwijderd, en de betrokken accounts kunnen worden gesanctioneerd.",
+        },
+        {
+          type: "p",
+          text: "Ben je jonger dan 18, dan heb je, zoals bij elke aankoop, de toestemming van een ouder of voogd nodig om in de webshop te kopen. Het ouderlijk toezicht van Google Play en de App Store geldt niet voor de webshop.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Verwijzingsbeloningen en het programma voor contentmakers",
+      title: "13. Verwijzingsbeloningen en het programma voor contentmakers",
       blocks: [
         {
           type: "p",
@@ -272,17 +306,17 @@ export const nl: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Diensten van derden",
+      title: "14. Diensten van derden",
       blocks: [
         {
           type: "p",
-          text: "De game gebruikt Google Play en de App Store voor downloads, betalingen en abonnementen; Google en Apple voor optioneel aanmelden; Google AdMob voor optionele beloningsadvertenties; en Discord voor onze communityserver. Je gebruik van die diensten valt onder hun eigen voorwaarden en privacybeleid, waarover wij geen zeggenschap hebben.",
+          text: "De game gebruikt Google Play en de App Store voor downloads, betalingen en abonnementen, en Xsolla voor de Geofast-webshop; Google en Apple voor optioneel aanmelden; Google AdMob voor optionele beloningsadvertenties; en Discord voor onze communityserver. Je gebruik van die diensten valt onder hun eigen voorwaarden en privacybeleid, waarover wij geen zeggenschap hebben.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Beschikbaarheid en wijzigingen aan de game",
+      title: "15. Beschikbaarheid en wijzigingen aan de game",
       blocks: [
         {
           type: "p",
@@ -296,7 +330,7 @@ export const nl: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Beëindiging van de overeenkomst",
+      title: "16. Beëindiging van de overeenkomst",
       blocks: [
         {
           type: "p",
@@ -314,7 +348,7 @@ export const nl: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. Onze aansprakelijkheid",
+      title: "17. Onze aansprakelijkheid",
       blocks: [
         {
           type: "p",
@@ -332,7 +366,7 @@ export const nl: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Privacy",
+      title: "18. Privacy",
       blocks: [
         {
           type: "p",
@@ -342,7 +376,7 @@ export const nl: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Wijzigingen van deze voorwaarden",
+      title: "19. Wijzigingen van deze voorwaarden",
       blocks: [
         {
           type: "p",
@@ -352,7 +386,7 @@ export const nl: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Recht, geschillen en klachten",
+      title: "20. Recht, geschillen en klachten",
       blocks: [
         {
           type: "p",
@@ -366,7 +400,7 @@ export const nl: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Slotbepalingen",
+      title: "21. Slotbepalingen",
       blocks: [
         {
           type: "p",

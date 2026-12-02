@@ -18,10 +18,10 @@ export const it: TermsContent = {
   label: "Italiano",
   pageTitle: "Termini di servizio | Geofast: Battle of Nations",
   metaDescription:
-    "Le regole per giocare a Geofast: Battle of Nations: account, condotta, moderazione e reclami, acquisti e Battle Pass, modifiche e i tuoi diritti.",
+    "Le regole per giocare a Geofast: Battle of Nations: account, condotta, moderazione e reclami, acquisti, Battle Pass e negozio online, modifiche e i tuoi diritti.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termini di servizio",
-  lastUpdated: "Ultimo aggiornamento: 5 novembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 2 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   contact: {
@@ -36,7 +36,7 @@ export const it: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Questi Termini di servizio sono il contratto tra te e Geofast Games, uno studio di videogiochi indipendente con sede in Belgio, per *Geofast: Battle of Nations* (il gioco) e il sito web geofastgames.com. Puoi contattarci a [contact@geofastgames.com](mailto:contact@geofastgames.com).",
+          text: "Questi Termini di servizio sono il contratto tra te e Geofast Games, uno studio di videogiochi indipendente con sede in Belgio, per *Geofast: Battle of Nations* (il gioco), il sito web geofastgames.com e il negozio online di Geofast. Puoi contattarci a [contact@geofastgames.com](mailto:contact@geofastgames.com).",
         },
         {
           type: "p",
@@ -58,7 +58,7 @@ export const it: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Devi avere almeno 13 anni per giocare. Se hai meno di 18 anni, ti serve il permesso di un genitore o tutore per giocare e per fare qualsiasi acquisto, e giocando confermi di averlo. Genitori e tutori sono responsabili di ciò che i minori a loro affidati fanno nel gioco e degli acquisti effettuati tramite il loro account dello store. Il controllo parentale di Google Play e dell'App Store può limitare acquisti e download.",
+          text: "Devi avere almeno 13 anni per giocare. Se hai meno di 18 anni, ti serve il permesso di un genitore o tutore per giocare e per fare qualsiasi acquisto, e giocando confermi di averlo. Genitori e tutori sono responsabili di ciò che i minori a loro affidati fanno nel gioco e degli acquisti effettuati tramite il loro account dello store. Il controllo parentale di Google Play e dell'App Store può limitare acquisti e download; non si applica al negozio online di Geofast (sezione 12).",
         },
         {
           type: "p",
@@ -222,15 +222,15 @@ export const it: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Il gioco ha valute virtuali (diamanti, monete e stelle) e oggetti virtuali come armi, skin, potenziamenti e ricompense del Battle Pass. I diamanti possono essere acquistati con denaro reale tramite Google Play o l'App Store; monete e stelle si guadagnano giocando o si scambiano all'interno del gioco. I prezzi sono mostrati nella tua valuta locale nello store e nel gioco prima dell'acquisto.",
+          text: "Il gioco ha valute virtuali (diamanti, monete e stelle) e oggetti virtuali come armi, skin, potenziamenti e ricompense del Battle Pass. I diamanti possono essere acquistati con denaro reale tramite Google Play, l'App Store o il negozio online di Geofast (sezione 12); monete e stelle si guadagnano giocando o si scambiano all'interno del gioco. I prezzi sono mostrati nella tua valuta locale nello store, sul negozio online e nel gioco prima dell'acquisto. I diamanti non scadono.",
         },
         {
           type: "p",
-          text: "Valute e oggetti virtuali ti sono concessi in licenza per l'uso nel gioco. Non sono di tua proprietà, non hanno valore al di fuori del gioco, non possono essere convertiti in denaro reale, beni o servizi, e non possono essere trasferiti a un altro account o a un'altra persona.",
+          text: "Valute e oggetti virtuali ti sono concessi in licenza per l'uso nel gioco. Non sono di tua proprietà, non hanno valore al di fuori del gioco, non possono essere convertiti in denaro reale, beni o servizi, e non possono essere trasferiti a un altro account o a un'altra persona. Acquistare per un altro giocatore sul negozio online (sezione 12) è l'unica eccezione: l'acquisto va direttamente all'account di quel giocatore.",
         },
         {
           type: "p",
-          text: "Gli acquisti vengono consegnati immediatamente. Acquistando, ci chiedi di consegnare subito e riconosci che, una volta iniziata la consegna, il diritto di recesso legale di 14 giorni non si applica più. Per il resto gli acquisti sono definitivi, salvo dove la legge ti dia diritto a un rimborso. Le richieste di rimborso vanno allo store dal quale hai acquistato, che gestisce il pagamento; noi non vediamo mai i tuoi dati di pagamento.",
+          text: "Gli acquisti vengono consegnati immediatamente. Acquistando, ci chiedi di consegnare subito e riconosci che, una volta iniziata la consegna, il diritto di recesso legale di 14 giorni non si applica più. Per il resto gli acquisti sono definitivi, salvo dove la legge ti dia diritto a un rimborso. Le richieste di rimborso vanno allo store dal quale hai acquistato o, per il negozio online, a Xsolla (sezione 12), che gestisce il pagamento; noi non vediamo mai i tuoi dati di pagamento.",
         },
         {
           type: "p",
@@ -248,17 +248,51 @@ export const it: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Il Battle Pass è un abbonamento acquistato tramite Google Play o l'App Store. Si rinnova automaticamente ogni mese al prezzo indicato nello store finché non lo annulli. Puoi annullarlo in qualsiasi momento nelle impostazioni degli abbonamenti del tuo store; il pass resta allora attivo fino alla fine del periodo che hai pagato, e conservi le ricompense che hai riscattato. Le variazioni di prezzo si applicano dal rinnovo successivo, e lo store ti avvisa prima che entrino in vigore.",
+          text: "Se acquistato tramite Google Play o l'App Store, il Battle Pass è un abbonamento. Si rinnova automaticamente ogni mese al prezzo indicato nello store finché non lo annulli. Puoi annullarlo in qualsiasi momento nelle impostazioni degli abbonamenti del tuo store; il pass resta allora attivo fino alla fine del periodo che hai pagato, e conservi le ricompense che hai riscattato. Le variazioni di prezzo si applicano dal rinnovo successivo, e lo store ti avvisa prima che entrino in vigore.",
         },
         {
           type: "p",
-          text: "Le ricompense del Battle Pass si sbloccano giocando durante la stagione; un pass da solo non concede ogni ricompensa. I rimborsi degli abbonamenti sono gestiti dallo store secondo le sue regole e la legge.",
+          text: "Le ricompense del Battle Pass si sbloccano giocando durante la stagione; un pass da solo non concede ogni ricompensa. I rimborsi degli abbonamenti sono gestiti dallo store secondo le sue regole e la legge. Sul negozio online, invece, il Battle Pass è un pass una tantum di 30 giorni (sezione 12).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Il negozio online di Geofast",
+      blocks: [
+        {
+          type: "p",
+          text: "I diamanti e un Battle Pass di 30 giorni possono essere acquistati anche fuori dal gioco, sul negozio online di Geofast. Il negozio online è gestito da Xsolla, che ti vende questi acquisti in qualità di venditore (merchant of record) secondo il proprio [Contratto di licenza con l'utente finale](https://xsolla.com/eula) e la propria [Politica di rimborso](https://xsolla.com/refund-policy): incassa il pagamento, applica le imposte e gestisce i rimborsi. La società Xsolla che ti vende è indicata sulla tua ricevuta. Noi consegniamo ciò che hai acquistato sull'account di gioco e restiamo responsabili del gioco e di ciò che l'acquisto ti dà al suo interno. Questi Termini si applicano a questi acquisti come a qualsiasi altro acquisto.",
+        },
+        {
+          type: "p",
+          text: "Sul negozio online non accedi: inserisci un Codice Giocatore. Ogni account ne ha uno, mostrato nel profilo del giocatore nel gioco. Il negozio online mostra il nome utente dell'account a cui appartiene il codice; controllalo prima di pagare. Ciò che acquisti viene consegnato su quell'account, di norma entro pochi minuti. Non possiamo spostare un acquisto su un altro account dopo che è stato consegnato, quindi un acquisto fatto per il Codice Giocatore sbagliato resta su quell'account.",
+        },
+        {
+          type: "p",
+          text: "Puoi acquistare per un altro giocatore inserendo il suo Codice Giocatore. L'acquisto appartiene allora all'account di quel giocatore come qualsiasi altro acquisto, l'acquirente non può riprenderlo, e l'acquisto non dà all'acquirente alcun diritto su quell'account. Solo chi ha pagato può chiedere un rimborso a Xsolla. Gli acquisti per altri non devono essere usati per vendere o scambiare oggetti tra giocatori in cambio di denaro.",
+        },
+        {
+          type: "p",
+          text: "Sul negozio online il Battle Pass è un pass una tantum di 30 giorni. Non si rinnova e non ti viene mai addebitato di nuovo. Ogni acquisto aggiunge 30 giorni alla fine del pass che hai già. Se al momento dell'acquisto è attivo un abbonamento al Battle Pass di Google Play o dell'App Store, i tuoi 30 giorni restano in attesa e iniziano quando quell'abbonamento termina; fino ad allora l'abbonamento ti dà gli stessi vantaggi.",
+        },
+        {
+          type: "p",
+          text: "Gli acquisti vengono consegnati immediatamente. Al momento del pagamento Xsolla ti chiede di accettare la consegna immediata e di riconoscere che, una volta iniziata la consegna, il diritto di recesso legale di 14 giorni non si applica più. Rimborsi e domande sui pagamenti vanno all'assistenza di Xsolla, a cui rimanda la tua ricevuta, secondo la sua Politica di rimborso e la legge. Se qualcosa che hai acquistato non è arrivato, contattaci con il numero dell'ordine o della transazione indicato sulla tua ricevuta e te lo consegneremo. Contatta noi o Xsolla prima di chiedere alla tua banca di stornare un pagamento. Se un pagamento viene rimborsato o stornato, possiamo rimuovere dall'account ciò che è stato acquistato con esso, nella misura in cui non è stato utilizzato.",
+        },
+        {
+          type: "p",
+          text: "Il negozio online, Google Play e l'App Store sono gli unici posti in cui acquistare diamanti e il Battle Pass. Diamanti o pass ottenuti tramite chiunque altro, come rivenditori o servizi di account, possono essere rimossi, e gli account coinvolti possono essere sanzionati.",
+        },
+        {
+          type: "p",
+          text: "Se hai meno di 18 anni, ti serve il permesso di un genitore o tutore per acquistare sul negozio online, come per qualsiasi acquisto. Il controllo parentale di Google Play e dell'App Store non si applica al negozio online.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Ricompense per inviti e programma per creatori",
+      title: "13. Ricompense per inviti e programma per creatori",
       blocks: [
         {
           type: "p",
@@ -272,17 +306,17 @@ export const it: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Servizi di terzi",
+      title: "14. Servizi di terzi",
       blocks: [
         {
           type: "p",
-          text: "Il gioco usa Google Play e l'App Store per download, pagamenti e abbonamenti; Google e Apple per l'accesso facoltativo; Google AdMob per gli annunci con ricompensa facoltativi; e Discord per il nostro server della community. L'uso che fai di quei servizi è regolato dai loro termini e dalle loro informative sulla privacy, che non controlliamo.",
+          text: "Il gioco usa Google Play e l'App Store per download, pagamenti e abbonamenti, e Xsolla per il negozio online di Geofast; Google e Apple per l'accesso facoltativo; Google AdMob per gli annunci con ricompensa facoltativi; e Discord per il nostro server della community. L'uso che fai di quei servizi è regolato dai loro termini e dalle loro informative sulla privacy, che non controlliamo.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Disponibilità e modifiche al gioco",
+      title: "15. Disponibilità e modifiche al gioco",
       blocks: [
         {
           type: "p",
@@ -296,7 +330,7 @@ export const it: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Cessazione del contratto",
+      title: "16. Cessazione del contratto",
       blocks: [
         {
           type: "p",
@@ -314,7 +348,7 @@ export const it: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. La nostra responsabilità",
+      title: "17. La nostra responsabilità",
       blocks: [
         {
           type: "p",
@@ -332,7 +366,7 @@ export const it: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Privacy",
+      title: "18. Privacy",
       blocks: [
         {
           type: "p",
@@ -342,7 +376,7 @@ export const it: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Modifiche a questi Termini",
+      title: "19. Modifiche a questi Termini",
       blocks: [
         {
           type: "p",
@@ -352,7 +386,7 @@ export const it: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Legge applicabile, controversie e reclami",
+      title: "20. Legge applicabile, controversie e reclami",
       blocks: [
         {
           type: "p",
@@ -366,7 +400,7 @@ export const it: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Disposizioni finali",
+      title: "21. Disposizioni finali",
       blocks: [
         {
           type: "p",

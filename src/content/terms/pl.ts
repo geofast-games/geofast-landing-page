@@ -19,10 +19,10 @@ export const pl: TermsContent = {
   label: "Polski",
   pageTitle: "Regulamin | Geofast: Battle of Nations",
   metaDescription:
-    "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy i Przepustka Bitewna, zmiany oraz Twoje prawa.",
+    "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy, Przepustka Bitewna i sklep internetowy, zmiany oraz Twoje prawa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Regulamin",
-  lastUpdated: "Ostatnia aktualizacja: 5 listopada 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 2 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {
@@ -37,7 +37,7 @@ export const pl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Niniejszy Regulamin to umowa między Tobą a Geofast Games, niezależnym studiem gier z siedzibą w Belgii, dotycząca gry *Geofast: Battle of Nations* (gra) oraz strony internetowej geofastgames.com. Możesz się z nami skontaktować pod adresem [contact@geofastgames.com](mailto:contact@geofastgames.com).",
+          text: "Niniejszy Regulamin to umowa między Tobą a Geofast Games, niezależnym studiem gier z siedzibą w Belgii, dotycząca gry *Geofast: Battle of Nations* (gra), strony internetowej geofastgames.com oraz sklepu internetowego Geofast. Możesz się z nami skontaktować pod adresem [contact@geofastgames.com](mailto:contact@geofastgames.com).",
         },
         {
           type: "p",
@@ -59,7 +59,7 @@ export const pl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Aby grać, musisz mieć co najmniej 13 lat. Jeśli masz mniej niż 18 lat, potrzebujesz zgody rodzica lub opiekuna na grę i na dokonywanie zakupów, a grając potwierdzasz, że ją masz. Rodzice i opiekunowie odpowiadają za to, co osoby niepełnoletnie pod ich opieką robią w grze, oraz za zakupy dokonane przez ich konto w sklepie. Kontrola rodzicielska w Google Play i App Store pozwala ograniczyć zakupy i pobieranie.",
+          text: "Aby grać, musisz mieć co najmniej 13 lat. Jeśli masz mniej niż 18 lat, potrzebujesz zgody rodzica lub opiekuna na grę i na dokonywanie zakupów, a grając potwierdzasz, że ją masz. Rodzice i opiekunowie odpowiadają za to, co osoby niepełnoletnie pod ich opieką robią w grze, oraz za zakupy dokonane przez ich konto w sklepie. Kontrola rodzicielska w Google Play i App Store pozwala ograniczyć zakupy i pobieranie; nie obejmuje ona sklepu internetowego Geofast (sekcja 12).",
         },
         {
           type: "p",
@@ -223,15 +223,15 @@ export const pl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Gra ma waluty wirtualne (diamenty, monety i gwiazdy) oraz przedmioty wirtualne, takie jak broń, skórki, ulepszenia i nagrody z Przepustki Bitewnej. Diamenty można kupić za prawdziwe pieniądze przez Google Play lub App Store; monety i gwiazdy zdobywa się grając lub wymienia w grze. Ceny są pokazywane w Twojej lokalnej walucie w sklepie i w grze przed zakupem.",
+          text: "Gra ma waluty wirtualne (diamenty, monety i gwiazdy) oraz przedmioty wirtualne, takie jak broń, skórki, ulepszenia i nagrody z Przepustki Bitewnej. Diamenty można kupić za prawdziwe pieniądze przez Google Play, App Store lub sklep internetowy Geofast (sekcja 12); monety i gwiazdy zdobywa się grając lub wymienia w grze. Ceny są pokazywane w Twojej lokalnej walucie w sklepie, w sklepie internetowym i w grze przed zakupem. Diamenty nie wygasają.",
         },
         {
           type: "p",
-          text: "Waluty i przedmioty wirtualne są Ci licencjonowane do użytku w grze. Nie są Twoją własnością, nie mają wartości poza grą, nie można ich wymienić na prawdziwe pieniądze, towary ani usługi, ani przenieść na inne konto lub inną osobę.",
+          text: "Waluty i przedmioty wirtualne są Ci licencjonowane do użytku w grze. Nie są Twoją własnością, nie mają wartości poza grą, nie można ich wymienić na prawdziwe pieniądze, towary ani usługi, ani przenieść na inne konto lub inną osobę. Jedynym wyjątkiem jest zakup dla innego gracza w sklepie internetowym (sekcja 12): zakup trafia wtedy bezpośrednio na konto tego gracza.",
         },
         {
           type: "p",
-          text: "Zakupy są dostarczane natychmiast. Kupując, prosisz nas o natychmiastowe dostarczenie i przyjmujesz do wiadomości, że po rozpoczęciu dostarczania ustawowe 14-dniowe prawo odstąpienia od umowy przestaje obowiązywać. Poza tym zakupy są ostateczne, chyba że prawo daje Ci prawo do zwrotu pieniędzy. Wnioski o zwrot kieruje się do sklepu, w którym dokonano zakupu i który obsługuje płatność; my nigdy nie widzimy Twoich danych płatniczych.",
+          text: "Zakupy są dostarczane natychmiast. Kupując, prosisz nas o natychmiastowe dostarczenie i przyjmujesz do wiadomości, że po rozpoczęciu dostarczania ustawowe 14-dniowe prawo odstąpienia od umowy przestaje obowiązywać. Poza tym zakupy są ostateczne, chyba że prawo daje Ci prawo do zwrotu pieniędzy. Wnioski o zwrot kieruje się do sklepu, w którym dokonano zakupu, a w przypadku sklepu internetowego do firmy Xsolla (sekcja 12), czyli do podmiotu, który obsługuje płatność; my nigdy nie widzimy Twoich danych płatniczych.",
         },
         {
           type: "p",
@@ -249,17 +249,51 @@ export const pl: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Przepustka Bitewna to subskrypcja kupowana przez Google Play lub App Store. Odnawia się automatycznie co miesiąc po cenie pokazanej w sklepie, dopóki jej nie anulujesz. Możesz ją anulować w dowolnym momencie w ustawieniach subskrypcji swojego sklepu; przepustka pozostaje wtedy aktywna do końca opłaconego okresu, a Ty zachowujesz odebrane nagrody. Zmiany cen obowiązują od następnego odnowienia, a sklep informuje Cię o nich, zanim wejdą w życie.",
+          text: "Kupiona przez Google Play lub App Store Przepustka Bitewna jest subskrypcją. Odnawia się automatycznie co miesiąc po cenie pokazanej w sklepie, dopóki jej nie anulujesz. Możesz ją anulować w dowolnym momencie w ustawieniach subskrypcji swojego sklepu; przepustka pozostaje wtedy aktywna do końca opłaconego okresu, a Ty zachowujesz odebrane nagrody. Zmiany cen obowiązują od następnego odnowienia, a sklep informuje Cię o nich, zanim wejdą w życie.",
         },
         {
           type: "p",
-          text: "Nagrody z Przepustki Bitewnej odblokowuje się grając w trakcie sezonu; sama przepustka nie daje każdej nagrody. Zwroty za subskrypcje obsługuje sklep zgodnie ze swoimi zasadami i prawem.",
+          text: "Nagrody z Przepustki Bitewnej odblokowuje się grając w trakcie sezonu; sama przepustka nie daje każdej nagrody. Zwroty za subskrypcje obsługuje sklep zgodnie ze swoimi zasadami i prawem. W sklepie internetowym Przepustka Bitewna jest natomiast jednorazową przepustką na 30 dni (sekcja 12).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Sklep internetowy Geofast",
+      blocks: [
+        {
+          type: "p",
+          text: "Diamenty i 30-dniową Przepustkę Bitewną można kupić także poza grą, w sklepie internetowym Geofast. Sklep internetowy prowadzi firma Xsolla, która sprzedaje Ci te zakupy jako sprzedawca (merchant of record) na podstawie własnej [Umowy licencyjnej użytkownika końcowego](https://xsolla.com/eula) i [Polityki zwrotów](https://xsolla.com/refund-policy): przyjmuje płatność, nalicza podatki i obsługuje zwroty. Spółka Xsolla, która Ci sprzedaje, jest wskazana na Twoim potwierdzeniu zakupu. My dostarczamy to, co kupiłeś, na konto w grze i pozostajemy odpowiedzialni za grę oraz za to, co daje Ci w niej zakup. Regulamin ma zastosowanie do takiego zakupu tak jak do każdego innego.",
+        },
+        {
+          type: "p",
+          text: "Nie logujesz się w sklepie internetowym: wpisujesz Kod gracza. Każde konto ma swój kod, widoczny w profilu gracza w grze. Sklep internetowy wyświetla nazwę użytkownika konta, do którego należy kod; sprawdź ją przed zapłatą. To, co kupisz, jest dostarczane na to konto, zwykle w ciągu kilku minut. Po dostarczeniu nie możemy przenieść zakupu na inne konto, więc zakup dokonany dla niewłaściwego Kodu gracza pozostaje na tamtym koncie.",
+        },
+        {
+          type: "p",
+          text: "Możesz kupić coś dla innego gracza, wpisując jego Kod gracza. Zakup należy wtedy do konta tego gracza jak każdy inny zakup, kupujący nie może go odebrać, a dokonanie zakupu nie daje kupującemu żadnych praw do tego konta. Tylko osoba, która zapłaciła, może poprosić firmę Xsolla o zwrot. Zakupów dla innych nie wolno wykorzystywać do sprzedaży ani wymiany przedmiotów między graczami za pieniądze.",
+        },
+        {
+          type: "p",
+          text: "W sklepie internetowym Przepustka Bitewna jest jednorazową przepustką na 30 dni. Nie odnawia się i nigdy nie zostaniesz za nią ponownie obciążony. Każdy zakup dodaje 30 dni do końca przepustki, którą już masz. Jeśli w chwili zakupu masz aktywną subskrypcję Przepustki Bitewnej z Google Play lub App Store, Twoje 30 dni czeka i zaczyna biec po zakończeniu tej subskrypcji; do tego czasu subskrypcja daje Ci te same korzyści.",
+        },
+        {
+          type: "p",
+          text: "Zakupy są dostarczane natychmiast. Przy składaniu zamówienia Xsolla prosi Cię o zgodę na natychmiastowe dostarczenie i o przyjęcie do wiadomości, że po rozpoczęciu dostarczania ustawowe 14-dniowe prawo odstąpienia od umowy przestaje obowiązywać. Zwroty i pytania dotyczące płatności kieruje się do obsługi klienta Xsolla, do której link znajdziesz na potwierdzeniu zakupu, zgodnie z jej Polityką zwrotów i prawem. Jeśli coś, co kupiłeś, nie dotarło, skontaktuj się z nami, podając numer zamówienia lub transakcji z potwierdzenia zakupu, a dostarczymy zakup. Zanim poprosisz bank o cofnięcie płatności, skontaktuj się z nami lub z firmą Xsolla. Jeśli płatność zostanie zwrócona lub cofnięta, możemy usunąć z konta to, co za nią kupiono, w zakresie, w jakim nie zostało to wykorzystane.",
+        },
+        {
+          type: "p",
+          text: "Sklep internetowy, Google Play i App Store to jedyne miejsca, w których można kupić diamenty i Przepustkę Bitewną. Diamenty lub przepustki uzyskane od kogokolwiek innego, na przykład od odsprzedawców lub usług handlu kontami, mogą zostać usunięte, a zaangażowane konta mogą zostać ukarane.",
+        },
+        {
+          type: "p",
+          text: "Jeśli masz mniej niż 18 lat, potrzebujesz zgody rodzica lub opiekuna na zakupy w sklepie internetowym, tak jak na każdy zakup. Kontrola rodzicielska w Google Play i App Store nie obejmuje sklepu internetowego.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Nagrody za polecenia i program twórców",
+      title: "13. Nagrody za polecenia i program twórców",
       blocks: [
         {
           type: "p",
@@ -273,17 +307,17 @@ export const pl: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Usługi podmiotów trzecich",
+      title: "14. Usługi podmiotów trzecich",
       blocks: [
         {
           type: "p",
-          text: "Gra korzysta z Google Play i App Store do pobierania, płatności i subskrypcji; z Google i Apple do opcjonalnego logowania; z Google AdMob do opcjonalnych reklam z nagrodą; oraz z Discorda do naszego serwera społeczności. Korzystanie z tych usług podlega ich własnym regulaminom i politykom prywatności, nad którymi nie mamy kontroli.",
+          text: "Gra korzysta z Google Play i App Store do pobierania, płatności i subskrypcji, a z usług firmy Xsolla do sklepu internetowego Geofast; z Google i Apple do opcjonalnego logowania; z Google AdMob do opcjonalnych reklam z nagrodą; oraz z Discorda do naszego serwera społeczności. Korzystanie z tych usług podlega ich własnym regulaminom i politykom prywatności, nad którymi nie mamy kontroli.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Dostępność i zmiany w grze",
+      title: "15. Dostępność i zmiany w grze",
       blocks: [
         {
           type: "p",
@@ -297,7 +331,7 @@ export const pl: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Zakończenie umowy",
+      title: "16. Zakończenie umowy",
       blocks: [
         {
           type: "p",
@@ -315,7 +349,7 @@ export const pl: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. Nasza odpowiedzialność",
+      title: "17. Nasza odpowiedzialność",
       blocks: [
         {
           type: "p",
@@ -333,7 +367,7 @@ export const pl: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Prywatność",
+      title: "18. Prywatność",
       blocks: [
         {
           type: "p",
@@ -343,7 +377,7 @@ export const pl: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Zmiany Regulaminu",
+      title: "19. Zmiany Regulaminu",
       blocks: [
         {
           type: "p",
@@ -353,7 +387,7 @@ export const pl: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Prawo, spory i reklamacje",
+      title: "20. Prawo, spory i reklamacje",
       blocks: [
         {
           type: "p",
@@ -367,7 +401,7 @@ export const pl: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Postanowienia końcowe",
+      title: "21. Postanowienia końcowe",
       blocks: [
         {
           type: "p",

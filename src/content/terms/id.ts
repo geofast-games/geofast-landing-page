@@ -18,10 +18,10 @@ export const id: TermsContent = {
   label: "Bahasa Indonesia",
   pageTitle: "Ketentuan Layanan | Geofast: Battle of Nations",
   metaDescription:
-    "Aturan bermain Geofast: Battle of Nations: akun, perilaku, moderasi dan banding, pembelian dan Battle Pass, perubahan, serta hak Anda.",
+    "Aturan bermain Geofast: Battle of Nations: akun, perilaku, moderasi dan banding, pembelian, Battle Pass, dan toko web, perubahan, serta hak Anda.",
   gameName: "Geofast: Battle of Nations",
   docName: "Ketentuan Layanan",
-  lastUpdated: "Terakhir diperbarui: 5 November 2026",
+  lastUpdated: "Terakhir diperbarui: 2 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {
@@ -36,7 +36,7 @@ export const id: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Ketentuan Layanan ini adalah perjanjian antara Anda dan Geofast Games, studio gim independen yang berbasis di Belgia, untuk *Geofast: Battle of Nations* (gim) dan situs web geofastgames.com. Anda dapat menghubungi kami di [contact@geofastgames.com](mailto:contact@geofastgames.com).",
+          text: "Ketentuan Layanan ini adalah perjanjian antara Anda dan Geofast Games, studio gim independen yang berbasis di Belgia, untuk *Geofast: Battle of Nations* (gim), situs web geofastgames.com, dan toko web Geofast. Anda dapat menghubungi kami di [contact@geofastgames.com](mailto:contact@geofastgames.com).",
         },
         {
           type: "p",
@@ -58,7 +58,7 @@ export const id: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Anda harus berusia minimal 13 tahun untuk bermain. Jika Anda berusia di bawah 18 tahun, Anda memerlukan izin orang tua atau wali untuk bermain dan untuk melakukan pembelian apa pun, dan dengan bermain Anda menyatakan bahwa Anda telah memilikinya. Orang tua dan wali bertanggung jawab atas apa yang dilakukan anak di bawah umur dalam pengasuhan mereka di dalam gim dan atas pembelian yang dilakukan melalui akun toko mereka. Kontrol orang tua di Google Play dan App Store dapat membatasi pembelian dan unduhan.",
+          text: "Anda harus berusia minimal 13 tahun untuk bermain. Jika Anda berusia di bawah 18 tahun, Anda memerlukan izin orang tua atau wali untuk bermain dan untuk melakukan pembelian apa pun, dan dengan bermain Anda menyatakan bahwa Anda telah memilikinya. Orang tua dan wali bertanggung jawab atas apa yang dilakukan anak di bawah umur dalam pengasuhan mereka di dalam gim dan atas pembelian yang dilakukan melalui akun toko mereka. Kontrol orang tua di Google Play dan App Store dapat membatasi pembelian dan unduhan; kontrol tersebut tidak mencakup toko web Geofast (bagian 12).",
         },
         {
           type: "p",
@@ -222,15 +222,15 @@ export const id: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Gim ini memiliki mata uang virtual (berlian, koin, dan bintang) serta item virtual seperti senjata, skin, peningkatan, dan hadiah Battle Pass. Berlian dapat dibeli dengan uang sungguhan melalui Google Play atau App Store; koin dan bintang diperoleh dengan bermain atau ditukar di dalam gim. Harga ditampilkan dalam mata uang lokal Anda di toko dan di dalam gim sebelum Anda membeli.",
+          text: "Gim ini memiliki mata uang virtual (berlian, koin, dan bintang) serta item virtual seperti senjata, skin, peningkatan, dan hadiah Battle Pass. Berlian dapat dibeli dengan uang sungguhan melalui Google Play, App Store, atau toko web Geofast (bagian 12); koin dan bintang diperoleh dengan bermain atau ditukar di dalam gim. Harga ditampilkan dalam mata uang lokal Anda di toko, di toko web, dan di dalam gim sebelum Anda membeli. Berlian tidak kedaluwarsa.",
         },
         {
           type: "p",
-          text: "Mata uang dan item virtual dilisensikan kepada Anda untuk digunakan di dalam gim. Mereka bukan milik Anda, tidak memiliki nilai di luar gim, tidak dapat ditukar dengan uang sungguhan, barang, atau jasa, dan tidak dapat dialihkan ke akun atau orang lain.",
+          text: "Mata uang dan item virtual dilisensikan kepada Anda untuk digunakan di dalam gim. Mereka bukan milik Anda, tidak memiliki nilai di luar gim, tidak dapat ditukar dengan uang sungguhan, barang, atau jasa, dan tidak dapat dialihkan ke akun atau orang lain. Membeli untuk pemain lain di toko web (bagian 12) adalah satu-satunya pengecualian: pembelian tersebut langsung masuk ke akun pemain itu.",
         },
         {
           type: "p",
-          text: "Pembelian diserahkan segera. Dengan membeli, Anda meminta kami untuk menyerahkannya segera dan mengakui bahwa, setelah penyerahan dimulai, hak pembatalan 14 hari menurut undang-undang tidak lagi berlaku. Selain itu, pembelian bersifat final, kecuali jika hukum memberi Anda hak atas pengembalian dana. Permintaan pengembalian dana diajukan ke toko tempat Anda membeli, yang menangani pembayaran; kami tidak pernah melihat detail pembayaran Anda.",
+          text: "Pembelian diserahkan segera. Dengan membeli, Anda meminta kami untuk menyerahkannya segera dan mengakui bahwa, setelah penyerahan dimulai, hak pembatalan 14 hari menurut undang-undang tidak lagi berlaku. Selain itu, pembelian bersifat final, kecuali jika hukum memberi Anda hak atas pengembalian dana. Permintaan pengembalian dana diajukan ke toko tempat Anda membeli, atau untuk toko web ke Xsolla (bagian 12), yang menangani pembayaran; kami tidak pernah melihat detail pembayaran Anda.",
         },
         {
           type: "p",
@@ -248,17 +248,51 @@ export const id: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Battle Pass adalah langganan yang dibeli melalui Google Play atau App Store. Langganan ini diperpanjang secara otomatis setiap bulan dengan harga yang ditampilkan di toko sampai Anda membatalkannya. Anda dapat membatalkan kapan saja di pengaturan langganan toko Anda; pass kemudian tetap aktif hingga akhir periode yang telah Anda bayar, dan Anda tetap memiliki hadiah yang telah Anda klaim. Perubahan harga berlaku mulai perpanjangan berikutnya, dan toko memberi tahu Anda sebelum perubahan itu berlaku.",
+          text: "Jika dibeli melalui Google Play atau App Store, Battle Pass adalah langganan. Langganan ini diperpanjang secara otomatis setiap bulan dengan harga yang ditampilkan di toko sampai Anda membatalkannya. Anda dapat membatalkan kapan saja di pengaturan langganan toko Anda; pass kemudian tetap aktif hingga akhir periode yang telah Anda bayar, dan Anda tetap memiliki hadiah yang telah Anda klaim. Perubahan harga berlaku mulai perpanjangan berikutnya, dan toko memberi tahu Anda sebelum perubahan itu berlaku.",
         },
         {
           type: "p",
-          text: "Hadiah Battle Pass dibuka dengan bermain selama musim; sebuah pass tidak dengan sendirinya memberikan semua hadiah. Pengembalian dana untuk langganan ditangani oleh toko sesuai aturannya dan hukum.",
+          text: "Hadiah Battle Pass dibuka dengan bermain selama musim; sebuah pass tidak dengan sendirinya memberikan semua hadiah. Pengembalian dana untuk langganan ditangani oleh toko sesuai aturannya dan hukum. Di toko web, Battle Pass justru merupakan pass sekali beli selama 30 hari (bagian 12).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Toko web Geofast",
+      blocks: [
+        {
+          type: "p",
+          text: "Berlian dan Battle Pass 30 hari juga dapat dibeli di luar gim, di toko web Geofast. Toko web dijalankan oleh Xsolla, yang menjual pembelian ini kepada Anda sebagai penjual (merchant of record) berdasarkan [Perjanjian Lisensi Pengguna Akhir](https://xsolla.com/eula) dan [Kebijakan Pengembalian Dana](https://xsolla.com/refund-policy) miliknya sendiri: Xsolla menerima pembayaran, memungut pajak, dan menangani pengembalian dana. Perusahaan Xsolla yang menjual kepada Anda disebutkan pada tanda terima Anda. Kami menyerahkan apa yang Anda beli ke akun gim dan tetap bertanggung jawab atas gim serta atas apa yang diberikan pembelian tersebut kepada Anda di dalamnya. Ketentuan ini berlaku untuk pembelian tersebut seperti untuk pembelian lainnya.",
+        },
+        {
+          type: "p",
+          text: "Anda tidak masuk ke akun di toko web: Anda memasukkan Kode Pemain. Setiap akun memiliki satu kode, yang ditampilkan di profil pemain di dalam gim. Toko web menampilkan nama pengguna akun pemilik kode tersebut; periksalah sebelum Anda membayar. Apa yang Anda beli diserahkan ke akun tersebut, biasanya dalam beberapa menit. Kami tidak dapat memindahkan pembelian ke akun lain setelah diserahkan, sehingga pembelian yang dilakukan untuk Kode Pemain yang salah tetap berada di akun tersebut.",
+        },
+        {
+          type: "p",
+          text: "Anda dapat membeli untuk pemain lain dengan memasukkan Kode Pemain mereka. Pembelian tersebut kemudian menjadi milik akun pemain itu seperti pembelian lainnya, pembeli tidak dapat mengambilnya kembali, dan pembelian itu tidak memberi pembeli hak apa pun atas akun tersebut. Hanya orang yang membayar yang dapat meminta pengembalian dana kepada Xsolla. Membeli untuk orang lain tidak boleh digunakan untuk menjual atau memperdagangkan item antarpemain demi uang.",
+        },
+        {
+          type: "p",
+          text: "Di toko web, Battle Pass adalah pass sekali beli selama 30 hari. Pass ini tidak diperpanjang dan Anda tidak akan pernah ditagih lagi untuknya. Setiap pembelian menambahkan 30 hari ke akhir pass yang sudah Anda miliki. Jika langganan Battle Pass dari Google Play atau App Store sedang aktif saat Anda membeli, 30 hari Anda menunggu dan baru dimulai ketika langganan itu berakhir; sampai saat itu, langganan tersebut memberi Anda manfaat yang sama.",
+        },
+        {
+          type: "p",
+          text: "Pembelian diserahkan segera. Saat pembayaran, Xsolla meminta Anda menyetujui penyerahan segera dan mengakui bahwa, setelah penyerahan dimulai, hak pembatalan 14 hari menurut undang-undang tidak lagi berlaku. Pengembalian dana dan pertanyaan tentang pembayaran diajukan ke dukungan Xsolla, yang tautannya ada di tanda terima Anda, sesuai Kebijakan Pengembalian Dana miliknya dan hukum. Jika sesuatu yang Anda beli belum sampai, hubungi kami dengan nomor pesanan atau transaksi dari tanda terima Anda dan kami akan menyerahkannya. Harap hubungi kami atau Xsolla sebelum meminta bank Anda membatalkan pembayaran. Jika suatu pembayaran dikembalikan atau dibatalkan, kami dapat menghapus dari akun apa yang dibeli dengan pembayaran itu, sejauh belum digunakan.",
+        },
+        {
+          type: "p",
+          text: "Toko web, Google Play, dan App Store adalah satu-satunya tempat untuk membeli berlian dan Battle Pass. Berlian atau pass yang diperoleh melalui pihak lain mana pun, seperti penjual kembali atau layanan akun, dapat dihapus, dan akun yang terlibat dapat dikenai sanksi.",
+        },
+        {
+          type: "p",
+          text: "Jika Anda berusia di bawah 18 tahun, Anda memerlukan izin orang tua atau wali untuk membeli di toko web, seperti untuk pembelian apa pun. Kontrol orang tua di Google Play dan App Store tidak mencakup toko web.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Hadiah referensi dan program kreator konten",
+      title: "13. Hadiah referensi dan program kreator konten",
       blocks: [
         {
           type: "p",
@@ -272,17 +306,17 @@ export const id: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Layanan pihak ketiga",
+      title: "14. Layanan pihak ketiga",
       blocks: [
         {
           type: "p",
-          text: "Gim menggunakan Google Play dan App Store untuk unduhan, pembayaran, dan langganan; Google dan Apple untuk login opsional; Google AdMob untuk iklan berhadiah opsional; dan Discord untuk server komunitas kami. Penggunaan layanan tersebut oleh Anda diatur oleh ketentuan dan kebijakan privasi mereka sendiri, yang tidak kami kendalikan.",
+          text: "Gim menggunakan Google Play dan App Store untuk unduhan, pembayaran, dan langganan, serta Xsolla untuk toko web Geofast; Google dan Apple untuk login opsional; Google AdMob untuk iklan berhadiah opsional; dan Discord untuk server komunitas kami. Penggunaan layanan tersebut oleh Anda diatur oleh ketentuan dan kebijakan privasi mereka sendiri, yang tidak kami kendalikan.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Ketersediaan dan perubahan pada gim",
+      title: "15. Ketersediaan dan perubahan pada gim",
       blocks: [
         {
           type: "p",
@@ -296,7 +330,7 @@ export const id: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Mengakhiri perjanjian",
+      title: "16. Mengakhiri perjanjian",
       blocks: [
         {
           type: "p",
@@ -314,7 +348,7 @@ export const id: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. Tanggung jawab kami",
+      title: "17. Tanggung jawab kami",
       blocks: [
         {
           type: "p",
@@ -332,7 +366,7 @@ export const id: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Privasi",
+      title: "18. Privasi",
       blocks: [
         {
           type: "p",
@@ -342,7 +376,7 @@ export const id: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Perubahan Ketentuan ini",
+      title: "19. Perubahan Ketentuan ini",
       blocks: [
         {
           type: "p",
@@ -352,7 +386,7 @@ export const id: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Hukum, sengketa, dan pengaduan",
+      title: "20. Hukum, sengketa, dan pengaduan",
       blocks: [
         {
           type: "p",
@@ -366,7 +400,7 @@ export const id: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Ketentuan penutup",
+      title: "21. Ketentuan penutup",
       blocks: [
         {
           type: "p",

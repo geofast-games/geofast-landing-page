@@ -18,10 +18,10 @@ export const sv: TermsContent = {
   label: "Svenska",
   pageTitle: "Användarvillkor | Geofast: Battle of Nations",
   metaDescription:
-    "Reglerna för att spela Geofast: Battle of Nations: konton, uppförande, moderering och överklaganden, köp och Battle Pass, ändringar och dina rättigheter.",
+    "Reglerna för att spela Geofast: Battle of Nations: konton, uppförande, moderering och överklaganden, köp, Battle Pass och webbutiken, ändringar och dina rättigheter.",
   gameName: "Geofast: Battle of Nations",
   docName: "Användarvillkor",
-  lastUpdated: "Senast uppdaterad: 5 november 2026",
+  lastUpdated: "Senast uppdaterad: 2 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {
@@ -36,7 +36,7 @@ export const sv: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Dessa användarvillkor är avtalet mellan dig och Geofast Games, en oberoende spelstudio med säte i Belgien, för *Geofast: Battle of Nations* (spelet) och webbplatsen geofastgames.com. Du når oss på [contact@geofastgames.com](mailto:contact@geofastgames.com).",
+          text: "Dessa användarvillkor är avtalet mellan dig och Geofast Games, en oberoende spelstudio med säte i Belgien, för *Geofast: Battle of Nations* (spelet), webbplatsen geofastgames.com och Geofasts webbutik. Du når oss på [contact@geofastgames.com](mailto:contact@geofastgames.com).",
         },
         {
           type: "p",
@@ -58,7 +58,7 @@ export const sv: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Du måste vara minst 13 år för att spela. Om du är under 18 behöver du tillåtelse från en förälder eller vårdnadshavare för att spela och för att göra köp, och genom att spela bekräftar du att du har den. Föräldrar och vårdnadshavare ansvarar för vad minderåriga i deras vård gör i spelet och för köp som görs via deras butikskonto. Föräldrakontrollerna i Google Play och App Store kan begränsa köp och nedladdningar.",
+          text: "Du måste vara minst 13 år för att spela. Om du är under 18 behöver du tillåtelse från en förälder eller vårdnadshavare för att spela och för att göra köp, och genom att spela bekräftar du att du har den. Föräldrar och vårdnadshavare ansvarar för vad minderåriga i deras vård gör i spelet och för köp som görs via deras butikskonto. Föräldrakontrollerna i Google Play och App Store kan begränsa köp och nedladdningar; de omfattar inte Geofasts webbutik (avsnitt 12).",
         },
         {
           type: "p",
@@ -222,15 +222,15 @@ export const sv: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Spelet har virtuella valutor (diamanter, mynt och stjärnor) och virtuella föremål som vapen, skins, uppgraderingar och Battle Pass-belöningar. Diamanter kan köpas för riktiga pengar via Google Play eller App Store; mynt och stjärnor tjänas genom att spela eller växlas inne i spelet. Priser visas i din lokala valuta i butiken och i spelet innan du köper.",
+          text: "Spelet har virtuella valutor (diamanter, mynt och stjärnor) och virtuella föremål som vapen, skins, uppgraderingar och Battle Pass-belöningar. Diamanter kan köpas för riktiga pengar via Google Play, App Store eller Geofasts webbutik (avsnitt 12); mynt och stjärnor tjänas genom att spela eller växlas inne i spelet. Priser visas i din lokala valuta i butiken, i webbutiken och i spelet innan du köper. Diamanter förfaller inte.",
         },
         {
           type: "p",
-          text: "Virtuella valutor och föremål licensieras till dig för användning i spelet. De är inte din egendom, har inget värde utanför spelet, kan inte växlas mot riktiga pengar, varor eller tjänster, och kan inte överföras till ett annat konto eller en annan person.",
+          text: "Virtuella valutor och föremål licensieras till dig för användning i spelet. De är inte din egendom, har inget värde utanför spelet, kan inte växlas mot riktiga pengar, varor eller tjänster, och kan inte överföras till ett annat konto eller en annan person. Att köpa åt en annan spelare i webbutiken (avsnitt 12) är det enda undantaget: köpet går direkt till den spelarens konto.",
         },
         {
           type: "p",
-          text: "Köp levereras omedelbart. Genom att köpa ber du oss att leverera direkt och bekräftar att den lagstadgade ångerrätten på 14 dagar inte längre gäller när leveransen har påbörjats. I övrigt är köp slutgiltiga, utom där lagen ger dig rätt till återbetalning. Begäranden om återbetalning går till den butik du köpte från, som hanterar betalningen; vi ser aldrig dina betalningsuppgifter.",
+          text: "Köp levereras omedelbart. Genom att köpa ber du oss att leverera direkt och bekräftar att den lagstadgade ångerrätten på 14 dagar inte längre gäller när leveransen har påbörjats. I övrigt är köp slutgiltiga, utom där lagen ger dig rätt till återbetalning. Begäranden om återbetalning går till den butik du köpte från, eller för webbutiken till Xsolla (avsnitt 12), som hanterar betalningen; vi ser aldrig dina betalningsuppgifter.",
         },
         {
           type: "p",
@@ -248,17 +248,51 @@ export const sv: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Battle Pass är en prenumeration som köps via Google Play eller App Store. Den förnyas automatiskt varje månad till det pris som visas i butiken tills du säger upp den. Du kan säga upp när som helst i din butiks prenumerationsinställningar; passet är då aktivt till slutet av den period du har betalat för, och du behåller de belöningar du har hämtat. Prisändringar gäller från nästa förnyelse, och butiken meddelar dig innan de börjar gälla.",
+          text: "När Battle Pass köps via Google Play eller App Store är det en prenumeration. Den förnyas automatiskt varje månad till det pris som visas i butiken tills du säger upp den. Du kan säga upp när som helst i din butiks prenumerationsinställningar; passet är då aktivt till slutet av den period du har betalat för, och du behåller de belöningar du har hämtat. Prisändringar gäller från nästa förnyelse, och butiken meddelar dig innan de börjar gälla.",
         },
         {
           type: "p",
-          text: "Battle Pass-belöningar låses upp genom att spela under säsongen; ett pass ger inte i sig varje belöning. Återbetalningar för prenumerationer hanteras av butiken enligt dess regler och lagen.",
+          text: "Battle Pass-belöningar låses upp genom att spela under säsongen; ett pass ger inte i sig varje belöning. Återbetalningar för prenumerationer hanteras av butiken enligt dess regler och lagen. I webbutiken är Battle Pass i stället ett engångspass för 30 dagar (avsnitt 12).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Geofasts webbutik",
+      blocks: [
+        {
+          type: "p",
+          text: "Diamanter och ett Battle Pass för 30 dagar kan också köpas utanför spelet, i Geofasts webbutik. Webbutiken drivs av Xsolla, som säljer dessa köp till dig som säljare (merchant of record) enligt sitt eget [licensavtal för slutanvändare](https://xsolla.com/eula) och sin [återbetalningspolicy](https://xsolla.com/refund-policy): Xsolla tar emot betalningen, tar ut skatterna och hanterar återbetalningar. Det Xsolla-bolag som säljer till dig anges på ditt kvitto. Vi levererar det du har köpt till spelkontot och ansvarar fortfarande för spelet och för vad köpet ger dig i det. Dessa villkor gäller för sådana köp som för alla andra köp.",
+        },
+        {
+          type: "p",
+          text: "Du loggar inte in i webbutiken: du anger en Spelarkod. Varje konto har en, och den visas på spelarens profil i spelet. Webbutiken visar användarnamnet för det konto som koden hör till; kontrollera det innan du betalar. Det du köper levereras till det kontot, normalt inom några minuter. Vi kan inte flytta ett köp till ett annat konto när det väl har levererats, så ett köp som gjorts till fel Spelarkod stannar på det kontot.",
+        },
+        {
+          type: "p",
+          text: "Du kan köpa åt en annan spelare genom att ange dennes Spelarkod. Köpet tillhör då den spelarens konto som alla andra köp, köparen kan inte ta tillbaka det, och köpet ger inte köparen några rättigheter till det kontot. Bara den som betalade kan begära återbetalning från Xsolla. Köp åt andra får inte användas för att sälja eller byta föremål mellan spelare mot pengar.",
+        },
+        {
+          type: "p",
+          text: "I webbutiken är Battle Pass ett engångspass för 30 dagar. Det förnyas inte och du debiteras aldrig igen för det. Varje köp lägger till 30 dagar efter slutet av det pass du redan har. Om en Battle Pass-prenumeration från Google Play eller App Store är aktiv när du köper väntar dina 30 dagar och börjar när prenumerationen upphör; fram till dess ger prenumerationen dig samma förmåner.",
+        },
+        {
+          type: "p",
+          text: "Köp levereras omedelbart. I kassan ber Xsolla dig att godkänna omedelbar leverans och bekräfta att den lagstadgade ångerrätten på 14 dagar inte längre gäller när leveransen har påbörjats. Återbetalningar och frågor om betalningar går till Xsollas support, som ditt kvitto länkar till, enligt dess återbetalningspolicy och lagen. Om något du har köpt inte har kommit fram, kontakta oss med order- eller transaktionsnumret från ditt kvitto, så levererar vi det. Kontakta oss eller Xsolla innan du ber din bank att återkalla en betalning. Om en betalning återbetalas eller återkallas kan vi ta bort det den köpte från kontot, i den mån det inte har använts.",
+        },
+        {
+          type: "p",
+          text: "Webbutiken, Google Play och App Store är de enda ställena där du kan köpa diamanter och Battle Pass. Diamanter eller pass som erhållits via någon annan, till exempel återförsäljare eller kontotjänster, kan tas bort, och de inblandade kontona kan få påföljder.",
+        },
+        {
+          type: "p",
+          text: "Om du är under 18 behöver du tillåtelse från en förälder eller vårdnadshavare för att köpa i webbutiken, som för alla köp. Föräldrakontrollerna i Google Play och App Store omfattar inte webbutiken.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Rekommendationsbelöningar och programmet för innehållsskapare",
+      title: "13. Rekommendationsbelöningar och programmet för innehållsskapare",
       blocks: [
         {
           type: "p",
@@ -272,17 +306,17 @@ export const sv: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Tredjepartstjänster",
+      title: "14. Tredjepartstjänster",
       blocks: [
         {
           type: "p",
-          text: "Spelet använder Google Play och App Store för nedladdningar, betalningar och prenumerationer; Google och Apple för valfri inloggning; Google AdMob för valfria belöningsannonser; och Discord för vår communityserver. Din användning av dessa tjänster regleras av deras egna villkor och integritetspolicyer, som vi inte kontrollerar.",
+          text: "Spelet använder Google Play och App Store för nedladdningar, betalningar och prenumerationer, och Xsolla för Geofasts webbutik; Google och Apple för valfri inloggning; Google AdMob för valfria belöningsannonser; och Discord för vår communityserver. Din användning av dessa tjänster regleras av deras egna villkor och integritetspolicyer, som vi inte kontrollerar.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Tillgänglighet och ändringar i spelet",
+      title: "15. Tillgänglighet och ändringar i spelet",
       blocks: [
         {
           type: "p",
@@ -296,7 +330,7 @@ export const sv: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Avtalets upphörande",
+      title: "16. Avtalets upphörande",
       blocks: [
         {
           type: "p",
@@ -314,7 +348,7 @@ export const sv: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. Vårt ansvar",
+      title: "17. Vårt ansvar",
       blocks: [
         {
           type: "p",
@@ -332,7 +366,7 @@ export const sv: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Integritet",
+      title: "18. Integritet",
       blocks: [
         {
           type: "p",
@@ -342,7 +376,7 @@ export const sv: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Ändringar av dessa villkor",
+      title: "19. Ändringar av dessa villkor",
       blocks: [
         {
           type: "p",
@@ -352,7 +386,7 @@ export const sv: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Lag, tvister och klagomål",
+      title: "20. Lag, tvister och klagomål",
       blocks: [
         {
           type: "p",
@@ -366,7 +400,7 @@ export const sv: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Slutbestämmelser",
+      title: "21. Slutbestämmelser",
       blocks: [
         {
           type: "p",

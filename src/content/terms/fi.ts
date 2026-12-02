@@ -20,10 +20,10 @@ export const fi: TermsContent = {
   label: "Suomi",
   pageTitle: "Käyttöehdot | Geofast: Battle of Nations",
   metaDescription:
-    "Säännöt Geofast: Battle of Nations -pelin pelaamiseen: tilit, käytös, moderointi ja valitukset, ostokset ja Taistelupassi, muutokset ja oikeutesi.",
+    "Säännöt Geofast: Battle of Nations -pelin pelaamiseen: tilit, käytös, moderointi ja valitukset, ostokset, Taistelupassi ja verkkokauppa, muutokset ja oikeutesi.",
   gameName: "Geofast: Battle of Nations",
   docName: "Käyttöehdot",
-  lastUpdated: "Päivitetty viimeksi: 5. marraskuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 2. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
@@ -38,7 +38,7 @@ export const fi: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Nämä käyttöehdot ovat sopimus sinun ja Geofast Gamesin, Belgiassa toimivan itsenäisen pelistudion, välillä *Geofast: Battle of Nations* -pelistä (peli) ja verkkosivustosta geofastgames.com. Tavoitat meidät osoitteesta [contact@geofastgames.com](mailto:contact@geofastgames.com).",
+          text: "Nämä käyttöehdot ovat sopimus sinun ja Geofast Gamesin, Belgiassa toimivan itsenäisen pelistudion, välillä *Geofast: Battle of Nations* -pelistä (peli), verkkosivustosta geofastgames.com ja Geofastin verkkokaupasta. Tavoitat meidät osoitteesta [contact@geofastgames.com](mailto:contact@geofastgames.com).",
         },
         {
           type: "p",
@@ -60,7 +60,7 @@ export const fi: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Sinun on oltava vähintään 13-vuotias pelataksesi. Jos olet alle 18-vuotias, tarvitset vanhemman tai huoltajan luvan pelaamiseen ja kaikkiin ostoksiin, ja pelaamalla vahvistat, että sinulla on se. Vanhemmat ja huoltajat vastaavat siitä, mitä heidän huollettavansa tekevät pelissä, sekä heidän kauppatilinsä kautta tehdyistä ostoksista. Google Playn ja App Storen lapsilukolla voi rajoittaa ostoksia ja latauksia.",
+          text: "Sinun on oltava vähintään 13-vuotias pelataksesi. Jos olet alle 18-vuotias, tarvitset vanhemman tai huoltajan luvan pelaamiseen ja kaikkiin ostoksiin, ja pelaamalla vahvistat, että sinulla on se. Vanhemmat ja huoltajat vastaavat siitä, mitä heidän huollettavansa tekevät pelissä, sekä heidän kauppatilinsä kautta tehdyistä ostoksista. Google Playn ja App Storen lapsilukolla voi rajoittaa ostoksia ja latauksia; se ei koske Geofastin verkkokauppaa (osio 12).",
         },
         {
           type: "p",
@@ -224,15 +224,15 @@ export const fi: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Pelissä on virtuaalivaluuttoja (timantit, kolikot ja tähdet) ja virtuaaliesineitä, kuten aseita, skinejä, päivityksiä ja Taistelupassin palkintoja. Timantteja voi ostaa oikealla rahalla Google Playn tai App Storen kautta; kolikoita ja tähtiä ansaitaan pelaamalla tai vaihdetaan pelin sisällä. Hinnat näytetään paikallisessa valuutassasi kaupassa ja pelissä ennen ostoa.",
+          text: "Pelissä on virtuaalivaluuttoja (timantit, kolikot ja tähdet) ja virtuaaliesineitä, kuten aseita, skinejä, päivityksiä ja Taistelupassin palkintoja. Timantteja voi ostaa oikealla rahalla Google Playn, App Storen tai Geofastin verkkokaupan (osio 12) kautta; kolikoita ja tähtiä ansaitaan pelaamalla tai vaihdetaan pelin sisällä. Hinnat näytetään paikallisessa valuutassasi kaupassa, verkkokaupassa ja pelissä ennen ostoa. Timantit eivät vanhene.",
         },
         {
           type: "p",
-          text: "Virtuaalivaluutat ja -esineet lisensoidaan sinulle käytettäväksi pelissä. Ne eivät ole omaisuuttasi, niillä ei ole arvoa pelin ulkopuolella, niitä ei voi vaihtaa oikeaan rahaan, tavaroihin tai palveluihin eikä niitä voi siirtää toiselle tilille tai henkilölle.",
+          text: "Virtuaalivaluutat ja -esineet lisensoidaan sinulle käytettäväksi pelissä. Ne eivät ole omaisuuttasi, niillä ei ole arvoa pelin ulkopuolella, niitä ei voi vaihtaa oikeaan rahaan, tavaroihin tai palveluihin eikä niitä voi siirtää toiselle tilille tai henkilölle. Ainoa poikkeus on ostaminen toiselle pelaajalle verkkokaupassa (osio 12): ostos menee suoraan kyseisen pelaajan tilille.",
         },
         {
           type: "p",
-          text: "Ostokset toimitetaan välittömästi. Ostamalla pyydät meitä toimittamaan heti ja hyväksyt, että toimituksen alettua lakisääteinen 14 päivän peruuttamisoikeus ei enää päde. Muutoin ostokset ovat lopullisia, paitsi jos laki antaa sinulle oikeuden hyvitykseen. Hyvityspyynnöt osoitetaan kaupalle, josta ostit ja joka käsittelee maksun; emme koskaan näe maksutietojasi.",
+          text: "Ostokset toimitetaan välittömästi. Ostamalla pyydät meitä toimittamaan heti ja hyväksyt, että toimituksen alettua lakisääteinen 14 päivän peruuttamisoikeus ei enää päde. Muutoin ostokset ovat lopullisia, paitsi jos laki antaa sinulle oikeuden hyvitykseen. Hyvityspyynnöt osoitetaan kaupalle, josta ostit, tai verkkokaupan osalta Xsollalle (osio 12), joka käsittelee maksun; emme koskaan näe maksutietojasi.",
         },
         {
           type: "p",
@@ -250,17 +250,51 @@ export const fi: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Taistelupassi on Google Playn tai App Storen kautta ostettava tilaus. Se uusiutuu automaattisesti joka kuukausi kaupassa näytettyyn hintaan, kunnes perut sen. Voit perua sen milloin tahansa kauppasi tilausasetuksista; passi pysyy silloin voimassa maksamasi jakson loppuun, ja pidät lunastamasi palkinnot. Hinnanmuutokset tulevat voimaan seuraavasta uusimisesta alkaen, ja kauppa ilmoittaa niistä sinulle etukäteen.",
+          text: "Google Playn tai App Storen kautta ostettuna Taistelupassi on tilaus. Se uusiutuu automaattisesti joka kuukausi kaupassa näytettyyn hintaan, kunnes perut sen. Voit perua sen milloin tahansa kauppasi tilausasetuksista; passi pysyy silloin voimassa maksamasi jakson loppuun, ja pidät lunastamasi palkinnot. Hinnanmuutokset tulevat voimaan seuraavasta uusimisesta alkaen, ja kauppa ilmoittaa niistä sinulle etukäteen.",
         },
         {
           type: "p",
-          text: "Taistelupassin palkinnot avataan pelaamalla kauden aikana; passi ei itsessään anna jokaista palkintoa. Tilausten hyvitykset käsittelee kauppa omien sääntöjensä ja lain mukaan.",
+          text: "Taistelupassin palkinnot avataan pelaamalla kauden aikana; passi ei itsessään anna jokaista palkintoa. Tilausten hyvitykset käsittelee kauppa omien sääntöjensä ja lain mukaan. Verkkokaupassa Taistelupassi on sen sijaan kertaostoksena hankittava 30 päivän passi (osio 12).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Geofastin verkkokauppa",
+      blocks: [
+        {
+          type: "p",
+          text: "Timantteja ja 30 päivän Taistelupassin voi ostaa myös pelin ulkopuolelta, Geofastin verkkokaupasta. Verkkokauppaa ylläpitää Xsolla, joka myy nämä ostokset sinulle myyjänä (merchant of record) oman [loppukäyttäjän lisenssisopimuksensa](https://xsolla.com/eula) ja [hyvityskäytäntönsä](https://xsolla.com/refund-policy) mukaisesti: se ottaa maksun vastaan, perii verot ja käsittelee hyvitykset. Sinulle myyvä Xsolla-yhtiö mainitaan kuitissasi. Me toimitamme ostamasi pelitilille ja vastaamme edelleen pelistä ja siitä, mitä ostos antaa sinulle pelissä. Näitä ehtoja sovelletaan siihen kuten mihin tahansa muuhun ostokseen.",
+        },
+        {
+          type: "p",
+          text: "Verkkokauppaan ei kirjauduta: syötät Pelaajakoodin. Jokaisella tilillä on oma koodinsa, joka näkyy pelaajan profiilissa pelissä. Verkkokauppa näyttää sen tilin käyttäjänimen, jolle koodi kuuluu; tarkista se ennen maksamista. Ostamasi toimitetaan tälle tilille, yleensä muutamassa minuutissa. Emme voi siirtää ostosta toiselle tilille sen jälkeen, kun se on toimitettu, joten väärälle Pelaajakoodille tehty ostos jää kyseiselle tilille.",
+        },
+        {
+          type: "p",
+          text: "Voit ostaa toiselle pelaajalle syöttämällä hänen Pelaajakoodinsa. Ostos kuuluu silloin kyseisen pelaajan tilille kuten mikä tahansa muu ostos, ostaja ei voi ottaa sitä takaisin, eikä ostaminen anna ostajalle mitään oikeuksia kyseiseen tiliin. Vain maksanut henkilö voi pyytää Xsollalta hyvitystä. Toisille ostamista ei saa käyttää esineiden myymiseen tai vaihtamiseen pelaajien välillä rahaa vastaan.",
+        },
+        {
+          type: "p",
+          text: "Verkkokaupassa Taistelupassi on kertaostoksena hankittava 30 päivän passi. Se ei uusiudu, eikä sinulta koskaan veloiteta siitä uudelleen. Jokainen ostos lisää 30 päivää jo olemassa olevan passisi loppuun. Jos sinulla on ostohetkellä voimassa Google Playn tai App Storen Taistelupassi-tilaus, 30 päiväsi odottavat ja alkavat, kun tilaus päättyy; siihen asti tilaus antaa sinulle samat edut.",
+        },
+        {
+          type: "p",
+          text: "Ostokset toimitetaan välittömästi. Kassalla Xsolla pyytää sinua hyväksymään välittömän toimituksen ja vahvistamaan, että toimituksen alettua lakisääteinen 14 päivän peruuttamisoikeus ei enää päde. Hyvitykset ja maksuja koskevat kysymykset osoitetaan Xsollan asiakastuelle, johon kuittisi linkittää, sen hyvityskäytännön ja lain mukaisesti. Jos jokin ostamasi ei ole saapunut, ota meihin yhteyttä ja kerro kuitissasi oleva tilaus- tai tapahtumanumero, niin toimitamme sen. Ota yhteyttä meihin tai Xsollaan ennen kuin pyydät pankkiasi peruuttamaan maksun. Jos maksu hyvitetään tai peruutetaan, voimme poistaa tililtä sen, mitä maksulla ostettiin, siltä osin kuin sitä ei ole käytetty.",
+        },
+        {
+          type: "p",
+          text: "Verkkokauppa, Google Play ja App Store ovat ainoat paikat, joista voi ostaa timantteja ja Taistelupassin. Keneltä tahansa muulta, kuten jälleenmyyjiltä tai tilipalveluista, hankitut timantit tai passit voidaan poistaa, ja asianosaisia tilejä voidaan rangaista.",
+        },
+        {
+          type: "p",
+          text: "Jos olet alle 18-vuotias, tarvitset vanhemman tai huoltajan luvan ostaaksesi verkkokaupasta, kuten kaikkiin ostoksiin. Google Playn ja App Storen lapsilukko ei koske verkkokauppaa.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Suosittelupalkinnot ja sisällöntuottajaohjelma",
+      title: "13. Suosittelupalkinnot ja sisällöntuottajaohjelma",
       blocks: [
         {
           type: "p",
@@ -274,17 +308,17 @@ export const fi: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Kolmansien osapuolten palvelut",
+      title: "14. Kolmansien osapuolten palvelut",
       blocks: [
         {
           type: "p",
-          text: "Peli käyttää Google Playta ja App Storea latauksiin, maksuihin ja tilauksiin; Googlea ja Applea vapaaehtoiseen kirjautumiseen; Google AdMobia vapaaehtoisiin palkintomainoksiin; ja Discordia yhteisöpalvelimeemme. Näiden palvelujen käyttöösi sovelletaan niiden omia ehtoja ja tietosuojakäytäntöjä, joihin emme voi vaikuttaa.",
+          text: "Peli käyttää Google Playta ja App Storea latauksiin, maksuihin ja tilauksiin sekä Xsollaa Geofastin verkkokauppaan; Googlea ja Applea vapaaehtoiseen kirjautumiseen; Google AdMobia vapaaehtoisiin palkintomainoksiin; ja Discordia yhteisöpalvelimeemme. Näiden palvelujen käyttöösi sovelletaan niiden omia ehtoja ja tietosuojakäytäntöjä, joihin emme voi vaikuttaa.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Saatavuus ja muutokset peliin",
+      title: "15. Saatavuus ja muutokset peliin",
       blocks: [
         {
           type: "p",
@@ -298,7 +332,7 @@ export const fi: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Sopimuksen päättyminen",
+      title: "16. Sopimuksen päättyminen",
       blocks: [
         {
           type: "p",
@@ -316,7 +350,7 @@ export const fi: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. Vastuumme",
+      title: "17. Vastuumme",
       blocks: [
         {
           type: "p",
@@ -334,7 +368,7 @@ export const fi: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Tietosuoja",
+      title: "18. Tietosuoja",
       blocks: [
         {
           type: "p",
@@ -344,7 +378,7 @@ export const fi: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Muutokset näihin ehtoihin",
+      title: "19. Muutokset näihin ehtoihin",
       blocks: [
         {
           type: "p",
@@ -354,7 +388,7 @@ export const fi: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Laki, riidat ja reklamaatiot",
+      title: "20. Laki, riidat ja reklamaatiot",
       blocks: [
         {
           type: "p",
@@ -368,7 +402,7 @@ export const fi: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Loppumääräykset",
+      title: "21. Loppumääräykset",
       blocks: [
         {
           type: "p",

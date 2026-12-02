@@ -24,10 +24,10 @@ export const zhHans: TermsContent = {
   label: "简体中文",
   pageTitle: "服务条款 | Geofast: Battle of Nations",
   metaDescription:
-    "Geofast: Battle of Nations 的游戏规则：账户、行为规范、管理与申诉、购买与战斗通行证、条款变更以及您的权利。",
+    "Geofast: Battle of Nations 的游戏规则：账户、行为规范、管理与申诉、购买、战斗通行证与网页商店、条款变更以及您的权利。",
   gameName: "Geofast: Battle of Nations",
   docName: "服务条款",
-  lastUpdated: "最后更新：2026年11月5日",
+  lastUpdated: "最后更新：2026年12月2日",
   sectionsLabel: "章节",
   languageLabel: "语言",
   contact: {
@@ -42,7 +42,7 @@ export const zhHans: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "本服务条款是您与Geofast Games（一家位于比利时的独立游戏工作室）之间关于*Geofast: Battle of Nations*（本游戏）及网站geofastgames.com的协议。您可以通过[contact@geofastgames.com](mailto:contact@geofastgames.com)联系我们。",
+          text: "本服务条款是您与Geofast Games（一家位于比利时的独立游戏工作室）之间关于*Geofast: Battle of Nations*（本游戏）、网站geofastgames.com及Geofast网页商店的协议。您可以通过[contact@geofastgames.com](mailto:contact@geofastgames.com)联系我们。",
         },
         {
           type: "p",
@@ -64,7 +64,7 @@ export const zhHans: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "您必须年满13周岁才能游戏。如果您未满18周岁，您需要父母或监护人的许可才能游戏和进行任何购买，并且您一经游戏即确认已获得该许可。父母和监护人对其照管的未成年人在游戏中的行为以及通过其商店账户进行的购买负责。Google Play和App Store的家长控制功能可以限制购买和下载。",
+          text: "您必须年满13周岁才能游戏。如果您未满18周岁，您需要父母或监护人的许可才能游戏和进行任何购买，并且您一经游戏即确认已获得该许可。父母和监护人对其照管的未成年人在游戏中的行为以及通过其商店账户进行的购买负责。Google Play和App Store的家长控制功能可以限制购买和下载；这些功能不适用于Geofast网页商店（第12节）。",
         },
         {
           type: "p",
@@ -228,15 +228,15 @@ export const zhHans: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "本游戏有虚拟货币（钻石、硬币和星星）以及武器、皮肤、升级和战斗通行证奖励等虚拟物品。钻石可以通过Google Play或App Store用真实货币购买；硬币和星星通过游戏获得或在游戏内兑换。价格在您购买前以您的当地货币显示在商店和游戏中。",
+          text: "本游戏有虚拟货币（钻石、硬币和星星）以及武器、皮肤、升级和战斗通行证奖励等虚拟物品。钻石可以通过Google Play、App Store或Geofast网页商店（第12节）用真实货币购买；硬币和星星通过游戏获得或在游戏内兑换。价格在您购买前以您的当地货币显示在商店、网页商店和游戏中。钻石不会过期。",
         },
         {
           type: "p",
-          text: "虚拟货币和物品授权给您在游戏中使用。它们不是您的财产，在游戏之外没有价值，不能兑换为真实货币、商品或服务，也不能转让给其他账户或他人。",
+          text: "虚拟货币和物品授权给您在游戏中使用。它们不是您的财产，在游戏之外没有价值，不能兑换为真实货币、商品或服务，也不能转让给其他账户或他人。在网页商店（第12节）为其他玩家购买是唯一的例外：所购内容直接发放到该玩家的账户。",
         },
         {
           type: "p",
-          text: "购买的内容会立即交付。购买即表示您要求我们立即交付，并确认一旦交付开始，法定的14天撤回权不再适用。除此之外，购买是最终的，除非法律赋予您退款的权利。退款请求请向您购买时所用的商店提出，由其处理付款；我们从不接触您的付款信息。",
+          text: "购买的内容会立即交付。购买即表示您要求我们立即交付，并确认一旦交付开始，法定的14天撤回权不再适用。除此之外，购买是最终的，除非法律赋予您退款的权利。退款请求请向您购买时所用的商店提出，网页商店的购买则向Xsolla（第12节）提出，由其处理付款；我们从不接触您的付款信息。",
         },
         {
           type: "p",
@@ -254,17 +254,51 @@ export const zhHans: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "战斗通行证是通过Google Play或App Store购买的订阅。它会按商店中显示的价格每月自动续订，直到您取消。您可以随时在商店的订阅设置中取消；通行证在您已付费的周期结束前保持有效，您已领取的奖励也会保留。价格变动自下一次续订起适用，商店会在生效前通知您。",
+          text: "通过Google Play或App Store购买的战斗通行证是一项订阅。它会按商店中显示的价格每月自动续订，直到您取消。您可以随时在商店的订阅设置中取消；通行证在您已付费的周期结束前保持有效，您已领取的奖励也会保留。价格变动自下一次续订起适用，商店会在生效前通知您。",
         },
         {
           type: "p",
-          text: "战斗通行证奖励通过在赛季期间游戏来解锁；通行证本身并不授予所有奖励。订阅退款由商店按其规则和法律处理。",
+          text: "战斗通行证奖励通过在赛季期间游戏来解锁；通行证本身并不授予所有奖励。订阅退款由商店按其规则和法律处理。在网页商店上，战斗通行证则是一次性的30天通行证（第12节）。",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. Geofast网页商店",
+      blocks: [
+        {
+          type: "p",
+          text: "钻石和30天战斗通行证也可以在游戏之外的Geofast网页商店购买。网页商店由Xsolla运营，Xsolla作为卖方（merchant of record）依据其自己的[最终用户许可协议](https://xsolla.com/eula)和[退款政策](https://xsolla.com/refund-policy)向您销售这些购买内容：它收取付款、代收税费并处理退款。向您销售的Xsolla公司载明于您的收据上。我们将您购买的内容发放到游戏账户，并继续对本游戏以及该购买在游戏中为您提供的内容负责。本条款像适用于任何其他购买一样适用于这些购买。",
+        },
+        {
+          type: "p",
+          text: "您无需登录网页商店，而是输入玩家代码。每个账户都有一个玩家代码，显示在游戏中该玩家的个人资料上。网页商店会显示该代码所属账户的用户名；请在付款前核对。您购买的内容会发放到该账户，通常在几分钟内到账。内容一经发放，我们无法将其转移到其他账户，因此为错误的玩家代码进行的购买会留在该账户上。",
+        },
+        {
+          type: "p",
+          text: "您可以输入其他玩家的玩家代码为其购买。所购内容随后像任何其他购买一样属于该玩家的账户，购买者不能收回，购买也不赋予购买者对该账户的任何权利。只有付款人可以向Xsolla申请退款。不得利用为他人购买的方式在玩家之间以金钱出售或交易物品。",
+        },
+        {
+          type: "p",
+          text: "在网页商店上，战斗通行证是一次性的30天通行证。它不会续订，您也不会因此再次被扣款。每次购买都会在您现有通行证的结束日期上增加30天。如果您购买时有来自Google Play或App Store的战斗通行证订阅处于有效状态，您的30天将等到该订阅结束时才开始；在此之前，订阅为您提供相同的权益。",
+        },
+        {
+          type: "p",
+          text: "购买的内容会立即交付。结账时，Xsolla会请您同意立即交付，并确认一旦交付开始，法定的14天撤回权不再适用。退款和付款问题请联系您收据中链接的Xsolla支持，依据其退款政策和法律处理。如果您购买的内容未到账，请提供收据上的订单号或交易号联系我们，我们会为您发放。在要求银行撤销付款之前，请先联系我们或Xsolla。如果某笔付款被退款或撤销，我们可以从账户中移除该付款所购买的内容，以尚未使用的部分为限。",
+        },
+        {
+          type: "p",
+          text: "网页商店、Google Play和App Store是购买钻石和战斗通行证的唯一渠道。通过任何其他人（例如转售商或账户代办服务）获得的钻石或通行证可能被移除，相关账户可能受到处罚。",
+        },
+        {
+          type: "p",
+          text: "如果您未满18周岁，与任何购买一样，您需要父母或监护人的许可才能在网页商店购买。Google Play和App Store的家长控制功能不适用于网页商店。",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. 推荐奖励与创作者计划",
+      title: "13. 推荐奖励与创作者计划",
       blocks: [
         {
           type: "p",
@@ -278,17 +312,17 @@ export const zhHans: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. 第三方服务",
+      title: "14. 第三方服务",
       blocks: [
         {
           type: "p",
-          text: "本游戏使用Google Play和App Store进行下载、付款和订阅；使用Google和Apple提供可选登录；使用Google AdMob提供可选激励广告；使用Discord作为我们的社区服务器。您对这些服务的使用受其各自的条款和隐私政策约束，我们无法控制。",
+          text: "本游戏使用Google Play和App Store进行下载、付款和订阅，使用Xsolla运营Geofast网页商店；使用Google和Apple提供可选登录；使用Google AdMob提供可选激励广告；使用Discord作为我们的社区服务器。您对这些服务的使用受其各自的条款和隐私政策约束，我们无法控制。",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. 可用性与游戏变更",
+      title: "15. 可用性与游戏变更",
       blocks: [
         {
           type: "p",
@@ -302,7 +336,7 @@ export const zhHans: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. 协议的终止",
+      title: "16. 协议的终止",
       blocks: [
         {
           type: "p",
@@ -320,7 +354,7 @@ export const zhHans: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. 我们的责任",
+      title: "17. 我们的责任",
       blocks: [
         {
           type: "p",
@@ -338,7 +372,7 @@ export const zhHans: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. 隐私",
+      title: "18. 隐私",
       blocks: [
         {
           type: "p",
@@ -348,7 +382,7 @@ export const zhHans: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. 本条款的变更",
+      title: "19. 本条款的变更",
       blocks: [
         {
           type: "p",
@@ -358,7 +392,7 @@ export const zhHans: TermsContent = {
     },
     {
       id: "law",
-      title: "19. 法律、争议与投诉",
+      title: "20. 法律、争议与投诉",
       blocks: [
         {
           type: "p",
@@ -372,7 +406,7 @@ export const zhHans: TermsContent = {
     },
     {
       id: "final",
-      title: "20. 最终条款",
+      title: "21. 最终条款",
       blocks: [
         {
           type: "p",

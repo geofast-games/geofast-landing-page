@@ -21,10 +21,10 @@ export const pt: TermsContent = {
   label: "Português",
   pageTitle: "Termos de Serviço | Geofast: Battle of Nations",
   metaDescription:
-    "As regras para jogar Geofast: Battle of Nations: contas, conduta, moderação e recursos, compras e Passe de Batalha, alterações e seus direitos.",
+    "As regras para jogar Geofast: Battle of Nations: contas, conduta, moderação e recursos, compras, Passe de Batalha e loja web, alterações e seus direitos.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termos de Serviço",
-  lastUpdated: "Última atualização: 5 de novembro de 2026",
+  lastUpdated: "Última atualização: 2 de dezembro de 2026",
   sectionsLabel: "Seções",
   languageLabel: "Idioma",
   contact: {
@@ -39,7 +39,7 @@ export const pt: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Estes Termos de Serviço são o contrato entre você e a Geofast Games, um estúdio de jogos independente sediado na Bélgica, para *Geofast: Battle of Nations* (o jogo) e o site geofastgames.com. Você nos encontra em [contact@geofastgames.com](mailto:contact@geofastgames.com).",
+          text: "Estes Termos de Serviço são o contrato entre você e a Geofast Games, um estúdio de jogos independente sediado na Bélgica, para *Geofast: Battle of Nations* (o jogo), o site geofastgames.com e a loja web da Geofast. Você nos encontra em [contact@geofastgames.com](mailto:contact@geofastgames.com).",
         },
         {
           type: "p",
@@ -61,7 +61,7 @@ export const pt: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "Você precisa ter pelo menos 13 anos para jogar. Se tiver menos de 18, precisa da permissão de um dos pais ou responsável para jogar e para fazer qualquer compra, e ao jogar você confirma que a tem. Pais e responsáveis respondem pelo que os menores sob seus cuidados fazem no jogo e pelas compras feitas pela conta deles na loja. Os controles parentais do Google Play e da App Store podem restringir compras e downloads.",
+          text: "Você precisa ter pelo menos 13 anos para jogar. Se tiver menos de 18, precisa da permissão de um dos pais ou responsável para jogar e para fazer qualquer compra, e ao jogar você confirma que a tem. Pais e responsáveis respondem pelo que os menores sob seus cuidados fazem no jogo e pelas compras feitas pela conta deles na loja. Os controles parentais do Google Play e da App Store podem restringir compras e downloads; eles não abrangem a loja web da Geofast (seção 12).",
         },
         {
           type: "p",
@@ -225,15 +225,15 @@ export const pt: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "O jogo tem moedas virtuais (diamantes, moedas e estrelas) e itens virtuais como armas, skins, melhorias e recompensas do Passe de Batalha. Diamantes podem ser comprados com dinheiro real pelo Google Play ou pela App Store; moedas e estrelas são ganhas jogando ou trocadas dentro do jogo. Os preços são mostrados na sua moeda local na loja e no jogo antes de você comprar.",
+          text: "O jogo tem moedas virtuais (diamantes, moedas e estrelas) e itens virtuais como armas, skins, melhorias e recompensas do Passe de Batalha. Diamantes podem ser comprados com dinheiro real pelo Google Play, pela App Store ou pela loja web da Geofast (seção 12); moedas e estrelas são ganhas jogando ou trocadas dentro do jogo. Os preços são mostrados na sua moeda local na loja, na loja web e no jogo antes de você comprar. Os diamantes não expiram.",
         },
         {
           type: "p",
-          text: "Moedas e itens virtuais são licenciados a você para uso no jogo. Eles não são sua propriedade, não têm valor fora do jogo, não podem ser trocados por dinheiro real, bens ou serviços, e não podem ser transferidos para outra conta ou pessoa.",
+          text: "Moedas e itens virtuais são licenciados a você para uso no jogo. Eles não são sua propriedade, não têm valor fora do jogo, não podem ser trocados por dinheiro real, bens ou serviços, e não podem ser transferidos para outra conta ou pessoa. A única exceção é comprar para outro jogador na loja web (seção 12): a compra vai diretamente para a conta desse jogador.",
         },
         {
           type: "p",
-          text: "As compras são entregues imediatamente. Ao comprar, você nos pede para entregar de imediato e reconhece que, uma vez iniciada a entrega, o direito legal de arrependimento de 14 dias deixa de se aplicar. Fora isso, as compras são definitivas, exceto onde a lei lhe der direito a reembolso. Pedidos de reembolso vão para a loja onde você comprou, que processa o pagamento; nunca vemos seus dados de pagamento.",
+          text: "As compras são entregues imediatamente. Ao comprar, você nos pede para entregar de imediato e reconhece que, uma vez iniciada a entrega, o direito legal de arrependimento de 14 dias deixa de se aplicar. Fora isso, as compras são definitivas, exceto onde a lei lhe der direito a reembolso. Pedidos de reembolso vão para a loja onde você comprou ou, no caso da loja web, para a Xsolla (seção 12), que processa o pagamento; nunca vemos seus dados de pagamento.",
         },
         {
           type: "p",
@@ -251,17 +251,51 @@ export const pt: TermsContent = {
       blocks: [
         {
           type: "p",
-          text: "O Passe de Batalha é uma assinatura comprada pelo Google Play ou pela App Store. Ele se renova automaticamente todo mês pelo preço mostrado na loja até você cancelar. Você pode cancelar a qualquer momento nas configurações de assinatura da sua loja; o passe então continua ativo até o fim do período pago, e você mantém as recompensas que resgatou. Alterações de preço valem a partir da próxima renovação, e a loja avisa você antes de elas entrarem em vigor.",
+          text: "Comprado pelo Google Play ou pela App Store, o Passe de Batalha é uma assinatura. Ele se renova automaticamente todo mês pelo preço mostrado na loja até você cancelar. Você pode cancelar a qualquer momento nas configurações de assinatura da sua loja; o passe então continua ativo até o fim do período pago, e você mantém as recompensas que resgatou. Alterações de preço valem a partir da próxima renovação, e a loja avisa você antes de elas entrarem em vigor.",
         },
         {
           type: "p",
-          text: "As recompensas do Passe de Batalha são desbloqueadas jogando durante a temporada; um passe, por si só, não concede todas as recompensas. Reembolsos de assinaturas são tratados pela loja de acordo com suas regras e com a lei.",
+          text: "As recompensas do Passe de Batalha são desbloqueadas jogando durante a temporada; um passe, por si só, não concede todas as recompensas. Reembolsos de assinaturas são tratados pela loja de acordo com suas regras e com a lei. Na loja web, o Passe de Batalha é, em vez disso, um passe único de 30 dias (seção 12).",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "12. A loja web da Geofast",
+      blocks: [
+        {
+          type: "p",
+          text: "Diamantes e um Passe de Batalha de 30 dias também podem ser comprados fora do jogo, na loja web da Geofast. A loja web é operada pela Xsolla, que vende essas compras a você como vendedora (merchant of record) sob seu próprio [Contrato de Licença de Usuário Final](https://xsolla.com/eula) e sua [Política de Reembolso](https://xsolla.com/refund-policy): ela recebe o pagamento, cobra os impostos e trata os reembolsos. A empresa Xsolla que vende para você é indicada no seu recibo. Nós entregamos o que você comprou na conta do jogo e continuamos responsáveis pelo jogo e pelo que a compra lhe dá nele. Estes Termos se aplicam a essa compra como a qualquer outra.",
+        },
+        {
+          type: "p",
+          text: "Você não faz login na loja web: você informa um Código do Jogador. Toda conta tem um, mostrado no perfil do jogador no jogo. A loja web mostra o nome de usuário da conta à qual o código pertence; confira-o antes de pagar. O que você compra é entregue nessa conta, normalmente em poucos minutos. Não podemos transferir uma compra para outra conta depois que ela foi entregue, então uma compra feita para o Código do Jogador errado permanece nessa conta.",
+        },
+        {
+          type: "p",
+          text: "Você pode comprar para outro jogador informando o Código do Jogador dele. A compra passa então a pertencer à conta desse jogador como qualquer outra compra, o comprador não pode tomá-la de volta, e comprá-la não dá ao comprador nenhum direito sobre essa conta. Somente quem pagou pode pedir reembolso à Xsolla. Comprar para outras pessoas não pode ser usado para vender ou trocar itens entre jogadores por dinheiro.",
+        },
+        {
+          type: "p",
+          text: "Na loja web, o Passe de Batalha é um passe único de 30 dias. Ele não se renova e você nunca é cobrado novamente por ele. Cada compra adiciona 30 dias ao fim do passe que você já tem. Se uma assinatura do Passe de Batalha do Google Play ou da App Store estiver ativa quando você comprar, seus 30 dias aguardam e começam quando essa assinatura terminar; até lá, a assinatura lhe dá os mesmos benefícios.",
+        },
+        {
+          type: "p",
+          text: "As compras são entregues imediatamente. Na finalização da compra, a Xsolla pede que você concorde com a entrega imediata e reconheça que, uma vez iniciada a entrega, o direito legal de arrependimento de 14 dias deixa de se aplicar. Reembolsos e dúvidas sobre pagamentos vão para o suporte da Xsolla, indicado por link no seu recibo, de acordo com a Política de Reembolso dela e com a lei. Se algo que você comprou não chegou, entre em contato conosco com o número do pedido ou da transação que consta no seu recibo, e nós faremos a entrega. Entre em contato conosco ou com a Xsolla antes de pedir ao seu banco que estorne um pagamento. Se um pagamento for reembolsado ou estornado, podemos remover da conta o que ele comprou, na medida em que não tenha sido usado.",
+        },
+        {
+          type: "p",
+          text: "A loja web, o Google Play e a App Store são os únicos lugares para comprar diamantes e o Passe de Batalha. Diamantes ou passes obtidos por meio de qualquer outra pessoa, como revendedores ou serviços de contas, podem ser removidos, e as contas envolvidas podem sofrer sanções.",
+        },
+        {
+          type: "p",
+          text: "Se você tiver menos de 18 anos, precisa da permissão de um dos pais ou responsável para comprar na loja web, como em qualquer compra. Os controles parentais do Google Play e da App Store não abrangem a loja web.",
         },
       ],
     },
     {
       id: "programs",
-      title: "12. Recompensas por indicação e programa de criadores",
+      title: "13. Recompensas por indicação e programa de criadores",
       blocks: [
         {
           type: "p",
@@ -275,17 +309,17 @@ export const pt: TermsContent = {
     },
     {
       id: "third-parties",
-      title: "13. Serviços de terceiros",
+      title: "14. Serviços de terceiros",
       blocks: [
         {
           type: "p",
-          text: "O jogo usa o Google Play e a App Store para downloads, pagamentos e assinaturas; Google e Apple para login opcional; Google AdMob para anúncios opcionais com recompensa; e Discord para nosso servidor da comunidade. Seu uso desses serviços é regido pelos termos e políticas de privacidade deles, que não controlamos.",
+          text: "O jogo usa o Google Play e a App Store para downloads, pagamentos e assinaturas, e a Xsolla para a loja web da Geofast; Google e Apple para login opcional; Google AdMob para anúncios opcionais com recompensa; e Discord para nosso servidor da comunidade. Seu uso desses serviços é regido pelos termos e políticas de privacidade deles, que não controlamos.",
         },
       ],
     },
     {
       id: "availability",
-      title: "14. Disponibilidade e alterações no jogo",
+      title: "15. Disponibilidade e alterações no jogo",
       blocks: [
         {
           type: "p",
@@ -299,7 +333,7 @@ export const pt: TermsContent = {
     },
     {
       id: "ending",
-      title: "15. Encerramento do contrato",
+      title: "16. Encerramento do contrato",
       blocks: [
         {
           type: "p",
@@ -317,7 +351,7 @@ export const pt: TermsContent = {
     },
     {
       id: "liability",
-      title: "16. Nossa responsabilidade",
+      title: "17. Nossa responsabilidade",
       blocks: [
         {
           type: "p",
@@ -335,7 +369,7 @@ export const pt: TermsContent = {
     },
     {
       id: "privacy",
-      title: "17. Privacidade",
+      title: "18. Privacidade",
       blocks: [
         {
           type: "p",
@@ -345,7 +379,7 @@ export const pt: TermsContent = {
     },
     {
       id: "changes",
-      title: "18. Alterações destes Termos",
+      title: "19. Alterações destes Termos",
       blocks: [
         {
           type: "p",
@@ -355,7 +389,7 @@ export const pt: TermsContent = {
     },
     {
       id: "law",
-      title: "19. Lei, disputas e reclamações",
+      title: "20. Lei, disputas e reclamações",
       blocks: [
         {
           type: "p",
@@ -369,7 +403,7 @@ export const pt: TermsContent = {
     },
     {
       id: "final",
-      title: "20. Disposições finais",
+      title: "21. Disposições finais",
       blocks: [
         {
           type: "p",
