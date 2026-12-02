@@ -26,7 +26,7 @@ export const zhHant: PrivacyContent = {
     "Geofast: Battle of Nations 收集哪些資料、如何使用、與誰分享，以及如何申請刪除。",
   gameName: "Geofast: Battle of Nations",
   policyName: "隱私政策",
-  lastUpdated: "最後更新：2026年11月25日",
+  lastUpdated: "最後更新：2026年12月2日",
   sectionsLabel: "章節",
   languageLabel: "語言",
   legalBasisLabel: "法律依據：",
@@ -50,7 +50,7 @@ export const zhHant: PrivacyContent = {
         },
         {
           type: "p",
-          text: "本政策適用於iOS和Android上的遊戲以及網站geofastgames.com。它不適用於Discord、App Store、Google Play或您與遊戲一同使用的其他服務；這些服務各有自己的政策，我們在提及之處附有連結。",
+          text: "本政策適用於iOS和Android上的遊戲、網站geofastgames.com，以及您在Geofast網頁商店購買時我們對您資料的處理。它不適用於Discord、App Store、Google Play、Xsolla（經營網頁商店及其付款頁面）或您與遊戲一同使用的其他服務；這些服務各有自己的政策，我們在提及之處附有連結。",
         },
       ],
     },
@@ -83,6 +83,11 @@ export const zhHant: PrivacyContent = {
               "對局紀錄保留30天，首次啟動紀錄保留90天，隨後歸檔；裝置識別碼始終與您的帳戶連結；停權紀錄保留至我們解除停權",
             ],
             [
+              "網頁商店訂單：玩家代碼、所購內容、價格、幣別、國家、退款狀態",
+              "為了發放在網頁商店購買的內容並提供支援",
+              "直到您刪除帳戶",
+            ],
+            [
               "推播通知權杖",
               "為了發送您可以關閉的通知",
               "直到權杖失效（例如解除安裝後）或您刪除帳戶",
@@ -105,7 +110,7 @@ export const zhHant: PrivacyContent = {
           items: [
             "聊天並不私密。訊息最多保留15天（戰鬥聊天）或90天（其他聊天），以便管理員審核檢舉；每則訊息都會經過自動過濾，而當我們啟用該功能時，訊息還會由Google的Gemini服務進行分類。",
             "您遊玩時，我們會記錄您的IP位址和裝置識別碼，以查處作弊並確保停權有效。",
-            "我們的伺服器位於德國法蘭克福。我們使用的少數服務供應商（Google、Apple）在歐盟以外處理資料。",
+            "我們的伺服器位於德國法蘭克福。我們使用的少數服務供應商（Google、Apple、Xsolla）在歐盟以外處理資料。",
             "在我們的線上資料庫中到期的紀錄（戰鬥聊天以外的聊天、對局紀錄、分析資料等）會在法蘭克福歸檔，而非銷毀。請參閱「我們保留資料多久」。",
           ],
         },
@@ -144,11 +149,29 @@ export const zhHant: PrivacyContent = {
         },
         {
           type: "p",
-          text: "付款完全由Google Play或App Store處理。我們永遠不會看到您的信用卡或銀行資料。商店告知我們您購買了什麼，我們儲存該確認資訊，對於戰鬥通行證還會儲存訂閱狀態，以便發放物品、還原購買並提供支援。",
+          text: "付款完全由Google Play或App Store處理，在網頁商店上則由Xsolla處理（見「網頁商店購買」）。我們永遠不會看到您的信用卡或銀行資料。商店告知我們您購買了什麼，我們儲存該確認資訊，對於戰鬥通行證還會儲存訂閱狀態，以便發放物品、還原購買並提供支援。",
         },
         {
           type: "basis",
           text: "履行我們與您之間的契約。我們因會計要求必須保留的購買紀錄，依據法律義務保留。",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "網頁商店購買",
+      blocks: [
+        {
+          type: "p",
+          text: "在由Xsolla經營的Geofast網頁商店上，您輸入玩家代碼而非登入。Xsolla將該代碼傳送給我們，我們回覆它是否屬於某個帳戶，如果屬於，則提供該帳戶的用戶名，網頁商店會顯示該用戶名以便購買者核對。當有人為您購買時也是如此：任何擁有您玩家代碼的人都可以看到您的用戶名，就像其他玩家在遊戲中本來就能看到一樣。",
+        },
+        {
+          type: "p",
+          text: "Xsolla作為獨立的資料控制者，依據其自己的[隱私政策](https://xsolla.com/privacypolicy)銷售這些購買內容並處理付款。我們永遠不會看到您的信用卡或銀行資料。付款後，Xsolla會告知我們玩家代碼、所購內容、價格、幣別和國家、訂單編號和交易編號，之後還會告知付款是否已退款。其訊息中還包含購買者的電子郵件地址、IP位址和郵遞區號；我們不保留這些資訊。我們將訂單紀錄與其發放到的帳戶一起保留，以便發放所購內容、提供支援並處理退款。",
+        },
+        {
+          type: "basis",
+          text: "履行我們與您之間的契約（交付您購買的內容）；對於他人為您進行的購買，我們將其發放到您帳戶的合法利益。",
         },
       ],
     },
@@ -329,6 +352,11 @@ export const zhHant: PrivacyContent = {
               "登入、付款、訂閱和當機報告",
               "依據其各自的政策",
             ],
+            [
+              "Xsolla",
+              "Geofast網頁商店的銷售方和支付處理方，作為獨立的資料控制者；會收到在該處輸入的玩家代碼所對應的用戶名",
+              "美國及其他國家，依據其自己的政策",
+            ],
           ],
         },
         {
@@ -355,7 +383,7 @@ export const zhHant: PrivacyContent = {
           type: "table",
           head: ["資料", "保留期限"],
           rows: [
-            ["帳戶、進度、物品欄、好友、購買確認", "直到您刪除帳戶"],
+            ["帳戶、進度、物品欄、好友、購買確認、網頁商店訂單", "直到您刪除帳戶"],
             [
               "聊天違規和禁言歷史、串通處分歷史",
               "帳戶存續期間（禁言本身是臨時的）",
@@ -439,7 +467,7 @@ export const zhHant: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations*不以13歲以下兒童為對象，我們也不會有意收集他們的個人資料。在比利時，13歲是可以自行同意使用線上服務的年齡。遊戲在每個商店都有反映其線上聊天和選擇性購買的年齡分級；家長可以使用Google Play和App Store的家長監護功能限制購買以及兒童可以安裝的應用程式。",
+          text: "*Geofast: Battle of Nations*不以13歲以下兒童為對象，我們也不會有意收集他們的個人資料。在比利時，13歲是可以自行同意使用線上服務的年齡。遊戲在每個商店都有反映其線上聊天和選擇性購買的年齡分級；家長可以使用Google Play和App Store的家長監護功能限制購買以及兒童可以安裝的應用程式。這些監護功能不適用於Geofast網頁商店，在那裡任何知道玩家代碼的人都可以為該帳戶購買。",
         },
         {
           type: "p",
@@ -463,7 +491,7 @@ export const zhHant: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com不設定Cookie，也不使用任何追蹤或分析指令碼。您造訪時，瀏覽器只會向外送出三項內容：頁面字型從Google Fonts載入，因此Google可見您的IP位址；Discord成員數從Discord的公開API取得；即時統計資料來自我們自己的伺服器。指向應用程式商店的連結帶有推廣標記，以便我們知道某次下載來自本網站，它識別的是網站，而非您。",
+          text: "geofastgames.com不設定Cookie，也不使用任何追蹤或分析指令碼。您造訪時，瀏覽器只會向外送出三項內容：頁面字型從Google Fonts載入，因此Google可見您的IP位址；Discord成員數從Discord的公開API取得；即時統計資料來自我們自己的伺服器。指向應用程式商店的連結帶有推廣標記，以便我們知道某次下載來自本網站，它識別的是網站，而非您。位於shop.geofastgames.com的網頁商店由Xsolla經營，不在本段範圍內：那裡適用Xsolla的隱私政策和Cookie政策。",
         },
         {
           type: "p",

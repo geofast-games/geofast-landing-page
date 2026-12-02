@@ -20,7 +20,7 @@ export const sv: PrivacyContent = {
     "Vilka uppgifter Geofast: Battle of Nations samlar in, hur de används, vem de delas med och hur du begär radering.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Integritetspolicy",
-  lastUpdated: "Senast uppdaterad: 25 november 2026",
+  lastUpdated: "Senast uppdaterad: 2 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   legalBasisLabel: "Rättslig grund:",
@@ -44,7 +44,7 @@ export const sv: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Denna policy omfattar spelet på iOS och Android samt webbplatsen geofastgames.com. Den omfattar inte Discord, App Store, Google Play eller andra tjänster du använder vid sidan av spelet; de har sina egna policyer, som vi länkar till där de nämns.",
+          text: "Denna policy omfattar spelet på iOS och Android, webbplatsen geofastgames.com och vad vi gör med dina uppgifter när du handlar i Geofasts webbutik. Den omfattar inte Discord, App Store, Google Play, Xsolla (som driver webbutiken och dess betalningssidor) eller andra tjänster du använder vid sidan av spelet; de har sina egna policyer, som vi länkar till där de nämns.",
         },
       ],
     },
@@ -77,6 +77,11 @@ export const sv: PrivacyContent = {
               "Matchposter 30 dagar och posten från första starten 90 dagar, därefter arkiverade; enhetsidentifieraren stannar hos ditt konto; en avstängningspost stannar tills vi häver avstängningen",
             ],
             [
+              "Beställningar i webbutiken: Spelarkod, vad som köptes, pris, valuta, land, återbetalningsstatus",
+              "För att leverera köp som gjorts i webbutiken och hjälpa till med support",
+              "Tills du raderar ditt konto",
+            ],
+            [
               "Token för pushnotiser",
               "För att skicka notiser som du kan stänga av",
               "Tills token slutar fungera (till exempel efter att du avinstallerat) eller du raderar ditt konto",
@@ -99,7 +104,7 @@ export const sv: PrivacyContent = {
           items: [
             "Chatten är inte privat. Meddelanden sparas i upp till 15 dagar (stridschatt) eller 90 dagar (övrig chatt) så att moderatorer kan granska anmälningar; varje meddelande passerar ett automatiskt filter, och när vi slår på funktionen klassificeras meddelanden även av Googles tjänst Gemini.",
             "Vi registrerar din IP-adress och en enhetsidentifierare när du spelar, för att upptäcka fusk och få avstängningar att hålla.",
-            "Våra servrar står i Frankfurt, Tyskland. Några leverantörer vi använder (Google, Apple) behandlar uppgifter utanför Europeiska unionen.",
+            "Våra servrar står i Frankfurt, Tyskland. Några leverantörer vi använder (Google, Apple, Xsolla) behandlar uppgifter utanför Europeiska unionen.",
             "Poster som löper ut ur vår aktiva databas (annan chatt än stridschatt, matchposter, analysdata med mera) arkiveras i Frankfurt i stället för att förstöras. Se ”Hur länge vi sparar uppgifter”.",
           ],
         },
@@ -138,11 +143,29 @@ export const sv: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Betalningar hanteras helt av Google Play eller App Store. Vi ser aldrig dina kort- eller bankuppgifter. Butiken meddelar oss vad du har köpt, och vi lagrar den bekräftelsen och, för Battle Pass, prenumerationens status, så att vi kan leverera föremål, återställa köp och hjälpa till med support.",
+          text: "Betalningar hanteras helt av Google Play, App Store eller, i webbutiken, Xsolla (se Köp i webbutiken). Vi ser aldrig dina kort- eller bankuppgifter. Butiken meddelar oss vad du har köpt, och vi lagrar den bekräftelsen och, för Battle Pass, prenumerationens status, så att vi kan leverera föremål, återställa köp och hjälpa till med support.",
         },
         {
           type: "basis",
           text: "fullgörande av vårt avtal med dig. Köpunderlag som vi måste spara för bokföringen sparas enligt våra rättsliga förpliktelser.",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "Köp i webbutiken",
+      blocks: [
+        {
+          type: "p",
+          text: "I Geofasts webbutik, som drivs av Xsolla, anger du en Spelarkod i stället för att logga in. Xsolla skickar koden till oss, och vi svarar om den hör till ett konto och i så fall med kontots användarnamn, som webbutiken visar så att köparen kan kontrollera det. Detta sker också när någon köper åt dig: den som har din Spelarkod kan se ditt användarnamn, precis som andra spelare redan kan i spelet.",
+        },
+        {
+          type: "p",
+          text: "Xsolla säljer dessa köp och hanterar betalningen som självständigt personuppgiftsansvarig, enligt sin egen [integritetspolicy](https://xsolla.com/privacypolicy). Vi ser aldrig dina kort- eller bankuppgifter. Efter en betalning meddelar Xsolla oss Spelarkoden, vad som köptes, pris, valuta och land, order- och transaktionsnummer och senare om betalningen återbetalades. Xsollas meddelanden innehåller även köparens e-postadress, IP-adress och postnummer; dem sparar vi inte. Vi sparar beställningsposten hos det konto den levererades till, så att vi kan leverera köpet, hjälpa till med support och hantera återbetalningar.",
+        },
+        {
+          type: "basis",
+          text: "fullgörande av vårt avtal med dig (leverans av det du har köpt); för ett köp som någon annan har gjort åt dig, vårt berättigade intresse av att leverera det till ditt konto.",
         },
       ],
     },
@@ -323,6 +346,11 @@ export const sv: PrivacyContent = {
               "Inloggning, betalningar, prenumerationer och kraschrapporter",
               "Enligt deras egna policyer",
             ],
+            [
+              "Xsolla",
+              "Säljare och betalningsförmedlare för Geofasts webbutik, som självständigt personuppgiftsansvarig; tar emot användarnamnet för en Spelarkod som anges där",
+              "USA och andra länder, enligt sin egen policy",
+            ],
           ],
         },
         {
@@ -349,7 +377,7 @@ export const sv: PrivacyContent = {
           type: "table",
           head: ["Uppgifter", "Sparas"],
           rows: [
-            ["Konto, framsteg, förråd, vänner, köpbekräftelser", "Tills du raderar ditt konto"],
+            ["Konto, framsteg, förråd, vänner, köpbekräftelser, beställningar i webbutiken", "Tills du raderar ditt konto"],
             [
               "Historik över chattöverträdelser och chattspärrar, historik över påföljder för maskopi",
               "Kontots hela livstid (chattspärrarna i sig är tillfälliga)",
@@ -433,7 +461,7 @@ export const sv: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* riktar sig inte till barn under 13 år, och vi samlar inte medvetet in personuppgifter från dem. I Belgien är 13 den ålder från vilken du själv kan samtycka till onlinetjänster. Spelet har i varje butik en åldersmärkning som speglar dess onlinechatt och valfria köp; föräldrar kan använda föräldrakontrollerna i Google Play och App Store för att begränsa köp och vilka appar ett barn får installera.",
+          text: "*Geofast: Battle of Nations* riktar sig inte till barn under 13 år, och vi samlar inte medvetet in personuppgifter från dem. I Belgien är 13 den ålder från vilken du själv kan samtycka till onlinetjänster. Spelet har i varje butik en åldersmärkning som speglar dess onlinechatt och valfria köp; föräldrar kan använda föräldrakontrollerna i Google Play och App Store för att begränsa köp och vilka appar ett barn får installera. Dessa kontroller omfattar inte Geofasts webbutik, där vem som helst som känner till en Spelarkod kan köpa åt det kontot.",
         },
         {
           type: "p",
@@ -457,7 +485,7 @@ export const sv: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com sätter inga kakor och använder inga spårnings- eller analysskript. Tre saker lämnar din webbläsare när du besöker sidan: sidans typsnitt läses in från Google Fonts, så Google ser din IP-adress; antalet Discord-medlemmar hämtas från Discords publika API; och livestatistiken kommer från vår egen server. Länkarna till appbutikerna bär en kampanjtagg så att vi kan se att en nedladdning kom från den här webbplatsen; den identifierar webbplatsen, inte dig.",
+          text: "geofastgames.com sätter inga kakor och använder inga spårnings- eller analysskript. Tre saker lämnar din webbläsare när du besöker sidan: sidans typsnitt läses in från Google Fonts, så Google ser din IP-adress; antalet Discord-medlemmar hämtas från Discords publika API; och livestatistiken kommer från vår egen server. Länkarna till appbutikerna bär en kampanjtagg så att vi kan se att en nedladdning kom från den här webbplatsen; den identifierar webbplatsen, inte dig. Webbutiken på shop.geofastgames.com drivs av Xsolla och omfattas inte av detta stycke: där gäller Xsollas policyer för integritet och kakor.",
         },
         {
           type: "p",

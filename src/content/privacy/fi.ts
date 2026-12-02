@@ -20,7 +20,7 @@ export const fi: PrivacyContent = {
     "Mitä tietoja Geofast: Battle of Nations kerää, miten niitä käytetään, kenelle niitä luovutetaan ja miten pyydät niiden poistamista.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Tietosuojakäytäntö",
-  lastUpdated: "Päivitetty viimeksi: 25. marraskuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 2. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   legalBasisLabel: "Oikeusperuste:",
@@ -44,7 +44,7 @@ export const fi: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Tämä käytäntö koskee peliä iOS:llä ja Androidilla sekä verkkosivustoa geofastgames.com. Se ei koske Discordia, App Storea, Google Playta tai muita palveluja, joita käytät pelin ohella; niillä on omat käytäntönsä, joihin linkitämme siellä, missä ne tulevat esiin.",
+          text: "Tämä käytäntö koskee peliä iOS:llä ja Androidilla, verkkosivustoa geofastgames.com sekä sitä, mitä teemme tiedoillesi, kun ostat Geofastin verkkokaupasta. Se ei koske Discordia, App Storea, Google Playta, Xsollaa (joka ylläpitää verkkokauppaa ja sen maksusivuja) tai muita palveluja, joita käytät pelin ohella; niillä on omat käytäntönsä, joihin linkitämme siellä, missä ne tulevat esiin.",
         },
       ],
     },
@@ -77,6 +77,11 @@ export const fi: PrivacyContent = {
               "Ottelutietueet 30 päivää ja ensikäynnistyksen tietue 90 päivää, sen jälkeen arkistoidaan; laitetunniste säilyy tililläsi; porttikieltomerkintä säilyy, kunnes poistamme porttikiellon",
             ],
             [
+              "Verkkokaupan tilaukset: Pelaajakoodi, mitä ostettiin, hinta, valuutta, maa, hyvityksen tila",
+              "Verkkokaupassa tehtyjen ostosten toimittamiseen ja tukiasioissa auttamiseen",
+              "Kunnes poistat tilisi",
+            ],
+            [
               "Push-ilmoitusten tunniste (token)",
               "Ilmoitusten lähettämiseen, jotka voit kytkeä pois",
               "Kunnes tunniste lakkaa toimimasta (esimerkiksi pelin poistamisen jälkeen) tai poistat tilisi",
@@ -99,7 +104,7 @@ export const fi: PrivacyContent = {
           items: [
             "Chat ei ole yksityinen. Viestit säilytetään enintään 15 päivää (taistelu-chat) tai 90 päivää (muu chat), jotta moderaattorit voivat käsitellä ilmoituksia; jokainen viesti kulkee automaattisen suodattimen läpi, ja kun otamme toiminnon käyttöön, viestit luokittelee lisäksi Googlen Gemini-palvelu.",
             "Tallennamme IP-osoitteesi ja laitetunnisteen, kun pelaat, huijaamisen havaitsemiseksi ja porttikieltojen pitämiseksi voimassa.",
-            "Palvelimemme sijaitsevat Frankfurtissa, Saksassa. Muutama käyttämämme palveluntarjoaja (Google, Apple) käsittelee tietoja Euroopan unionin ulkopuolella.",
+            "Palvelimemme sijaitsevat Frankfurtissa, Saksassa. Muutama käyttämämme palveluntarjoaja (Google, Apple, Xsolla) käsittelee tietoja Euroopan unionin ulkopuolella.",
             "Tietueet, jotka vanhenevat aktiivisesta tietokannastamme (muu chat kuin taistelu-chat, ottelutietueet, analytiikka ja muut), arkistoidaan Frankfurtissa sen sijaan, että ne tuhottaisiin. Katso ”Kuinka pitkään säilytämme tietoja”.",
           ],
         },
@@ -138,11 +143,29 @@ export const fi: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Maksut hoitaa kokonaan Google Play tai App Store. Emme koskaan näe kortti- tai pankkitietojasi. Kauppa kertoo meille, mitä ostit, ja tallennamme tämän vahvistuksen sekä Taistelupassin osalta tilauksen tilan, jotta voimme toimittaa esineet, palauttaa ostokset ja auttaa tukiasioissa.",
+          text: "Maksut hoitaa kokonaan Google Play, App Store tai verkkokaupassa Xsolla (katso Verkkokaupan ostokset). Emme koskaan näe kortti- tai pankkitietojasi. Kauppa kertoo meille, mitä ostit, ja tallennamme tämän vahvistuksen sekä Taistelupassin osalta tilauksen tilan, jotta voimme toimittaa esineet, palauttaa ostokset ja auttaa tukiasioissa.",
         },
         {
           type: "basis",
           text: "kanssasi tehdyn sopimuksen täyttäminen. Ostotositteet, jotka meidän on säilytettävä kirjanpitoa varten, säilytämme lakisääteisten velvoitteidemme perusteella.",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "Verkkokaupan ostokset",
+      blocks: [
+        {
+          type: "p",
+          text: "Xsollan ylläpitämässä Geofastin verkkokaupassa syötät Pelaajakoodin kirjautumisen sijaan. Xsolla lähettää meille koodin, ja vastaamme, kuuluuko se johonkin tiliin, ja jos kuuluu, kerromme tilin käyttäjänimen, jonka verkkokauppa näyttää, jotta ostaja voi tarkistaa sen. Näin käy myös, kun joku ostaa sinulle: kuka tahansa, jolla on Pelaajakoodisi, voi nähdä käyttäjänimesi, kuten muut pelaajat voivat jo pelissä.",
+        },
+        {
+          type: "p",
+          text: "Xsolla myy nämä ostokset ja hoitaa maksun itsenäisenä rekisterinpitäjänä oman [tietosuojakäytäntönsä](https://xsolla.com/privacypolicy) mukaisesti. Emme koskaan näe kortti- tai pankkitietojasi. Maksun jälkeen Xsolla kertoo meille Pelaajakoodin, mitä ostettiin, hinnan, valuutan ja maan, tilaus- ja tapahtumanumerot sekä myöhemmin sen, hyvitettiinkö maksu. Sen viesteissä on myös ostajan sähköpostiosoite, IP-osoite ja postinumero; emme säilytä niitä. Säilytämme tilaustietueen sen tilin yhteydessä, jolle ostos toimitettiin, jotta voimme toimittaa ostoksen, auttaa tukiasioissa ja käsitellä hyvitykset.",
+        },
+        {
+          type: "basis",
+          text: "kanssasi tehdyn sopimuksen täyttäminen (ostamiesi tuotteiden toimittaminen); kun joku muu on ostanut sinulle, oikeutettu etumme toimittaa ostos tilillesi.",
         },
       ],
     },
@@ -323,6 +346,11 @@ export const fi: PrivacyContent = {
               "Kirjautuminen, maksut, tilaukset ja kaatumisraportit",
               "Niiden omien käytäntöjen mukaisesti",
             ],
+            [
+              "Xsolla",
+              "Geofastin verkkokaupan myyjä ja maksujen käsittelijä itsenäisenä rekisterinpitäjänä; saa siellä syötettyyn Pelaajakoodiin liittyvän käyttäjänimen",
+              "Yhdysvallat ja muut maat, oman käytäntönsä mukaisesti",
+            ],
           ],
         },
         {
@@ -349,7 +377,7 @@ export const fi: PrivacyContent = {
           type: "table",
           head: ["Tiedot", "Säilytysaika"],
           rows: [
-            ["Tili, edistyminen, varasto, kaverit, ostovahvistukset", "Kunnes poistat tilisi"],
+            ["Tili, edistyminen, varasto, kaverit, ostovahvistukset, verkkokaupan tilaukset", "Kunnes poistat tilisi"],
             [
               "Chat-rikkomusten ja mykistysten historia, salaisesta yhteistyöstä annettujen rangaistusten historia",
               "Tilin koko elinkaari (mykistykset itsessään ovat tilapäisiä)",
@@ -433,7 +461,7 @@ export const fi: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* ei ole suunnattu alle 13-vuotiaille lapsille, emmekä tietoisesti kerää heiltä henkilötietoja. Belgiassa 13 vuotta on ikä, josta alkaen voit itse antaa suostumuksen verkkopalveluihin. Pelillä on kussakin kaupassa ikäluokitus, joka kuvaa sen verkkochatia ja vapaaehtoisia ostoksia; vanhemmat voivat rajoittaa ostoksia ja lapsen asennettavia sovelluksia Google Playn ja App Storen lapsilukolla.",
+          text: "*Geofast: Battle of Nations* ei ole suunnattu alle 13-vuotiaille lapsille, emmekä tietoisesti kerää heiltä henkilötietoja. Belgiassa 13 vuotta on ikä, josta alkaen voit itse antaa suostumuksen verkkopalveluihin. Pelillä on kussakin kaupassa ikäluokitus, joka kuvaa sen verkkochatia ja vapaaehtoisia ostoksia; vanhemmat voivat rajoittaa ostoksia ja lapsen asennettavia sovelluksia Google Playn ja App Storen lapsilukolla. Lapsilukko ei koske Geofastin verkkokauppaa, jossa kuka tahansa Pelaajakoodin tietävä voi ostaa kyseiselle tilille.",
         },
         {
           type: "p",
@@ -457,7 +485,7 @@ export const fi: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com ei aseta evästeitä eikä käytä seuranta- tai analytiikkaskriptejä. Vierailusi aikana selaimestasi lähtee kolme asiaa: sivun fontti ladataan Google Fontsista, joten Google näkee IP-osoitteesi; Discord-jäsenmäärä haetaan Discordin julkisesta API:sta; ja live-tilastot tulevat omalta palvelimeltamme. Sovelluskauppoihin johtavissa linkeissä on kampanjatunniste, jotta näemme, että lataus tuli tältä sivustolta; se tunnistaa sivuston, ei sinua.",
+          text: "geofastgames.com ei aseta evästeitä eikä käytä seuranta- tai analytiikkaskriptejä. Vierailusi aikana selaimestasi lähtee kolme asiaa: sivun fontti ladataan Google Fontsista, joten Google näkee IP-osoitteesi; Discord-jäsenmäärä haetaan Discordin julkisesta API:sta; ja live-tilastot tulevat omalta palvelimeltamme. Sovelluskauppoihin johtavissa linkeissä on kampanjatunniste, jotta näemme, että lataus tuli tältä sivustolta; se tunnistaa sivuston, ei sinua. Verkkokauppa osoitteessa shop.geofastgames.com on Xsollan ylläpitämä, eikä tämä kappale koske sitä: siellä sovelletaan Xsollan tietosuoja- ja evästekäytäntöjä.",
         },
         {
           type: "p",

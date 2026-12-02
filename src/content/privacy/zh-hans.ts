@@ -23,7 +23,7 @@ export const zhHans: PrivacyContent = {
     "Geofast: Battle of Nations 收集哪些数据、如何使用、与谁共享，以及如何申请删除。",
   gameName: "Geofast: Battle of Nations",
   policyName: "隐私政策",
-  lastUpdated: "最后更新：2026年11月25日",
+  lastUpdated: "最后更新：2026年12月2日",
   sectionsLabel: "章节",
   languageLabel: "语言",
   legalBasisLabel: "法律依据：",
@@ -47,7 +47,7 @@ export const zhHans: PrivacyContent = {
         },
         {
           type: "p",
-          text: "本政策适用于iOS和Android上的游戏以及网站geofastgames.com。它不适用于Discord、App Store、Google Play或您与游戏一同使用的其他服务；这些服务各有自己的政策，我们在提及之处附有链接。",
+          text: "本政策适用于iOS和Android上的游戏、网站geofastgames.com，以及您在Geofast网页商店购买时我们对您数据的处理。它不适用于Discord、App Store、Google Play、Xsolla（运营网页商店及其付款页面）或您与游戏一同使用的其他服务；这些服务各有自己的政策，我们在提及之处附有链接。",
         },
       ],
     },
@@ -80,6 +80,11 @@ export const zhHans: PrivacyContent = {
               "对局记录保留30天，首次启动记录保留90天，随后归档；设备标识符始终与您的账户关联；封禁记录保留至我们解除封禁",
             ],
             [
+              "网页商店订单：玩家代码、所购内容、价格、币种、国家、退款状态",
+              "为发放在网页商店购买的内容并提供支持",
+              "直至您删除账户",
+            ],
+            [
               "推送通知令牌",
               "为发送您可以关闭的通知",
               "直至令牌失效（例如卸载后）或您删除账户",
@@ -102,7 +107,7 @@ export const zhHans: PrivacyContent = {
           items: [
             "聊天并不私密。消息最多保留15天（战斗聊天）或90天（其他聊天），以便管理员审核举报；每条消息都会经过自动过滤，而当我们启用该功能时，消息还会由Google的Gemini服务进行分类。",
             "您游戏时，我们会记录您的IP地址和设备标识符，以查处作弊并确保封禁有效。",
-            "我们的服务器位于德国法兰克福。我们使用的少数服务提供商（Google、Apple）在欧盟以外处理数据。",
+            "我们的服务器位于德国法兰克福。我们使用的少数服务提供商（Google、Apple、Xsolla）在欧盟以外处理数据。",
             "在我们的在线数据库中到期的记录（战斗聊天以外的聊天、对局记录、分析数据等）会在法兰克福归档，而非销毁。请参阅“我们保留数据多久”。",
           ],
         },
@@ -141,11 +146,29 @@ export const zhHans: PrivacyContent = {
         },
         {
           type: "p",
-          text: "付款完全由Google Play或App Store处理。我们永远不会看到您的银行卡或银行信息。商店告知我们您购买了什么，我们存储该确认信息，对于战斗通行证还会存储订阅状态，以便发放物品、恢复购买并提供支持。",
+          text: "付款完全由Google Play或App Store处理，在网页商店上则由Xsolla处理（见“网页商店购买”）。我们永远不会看到您的银行卡或银行信息。商店告知我们您购买了什么，我们存储该确认信息，对于战斗通行证还会存储订阅状态，以便发放物品、恢复购买并提供支持。",
         },
         {
           type: "basis",
           text: "履行我们与您之间的合同。我们因会计要求必须保留的购买记录，依据法律义务保留。",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "网页商店购买",
+      blocks: [
+        {
+          type: "p",
+          text: "在由Xsolla运营的Geofast网页商店上，您输入玩家代码而非登录。Xsolla将该代码发送给我们，我们回复它是否属于某个账户，如果属于，则提供该账户的用户名，网页商店会显示该用户名以便购买者核对。当有人为您购买时也是如此：任何拥有您玩家代码的人都可以看到您的用户名，就像其他玩家在游戏中本来就能看到一样。",
+        },
+        {
+          type: "p",
+          text: "Xsolla作为独立的数据控制者，依据其自己的[隐私政策](https://xsolla.com/privacypolicy)销售这些购买内容并处理付款。我们永远不会看到您的银行卡或银行信息。付款后，Xsolla会告知我们玩家代码、所购内容、价格、币种和国家、订单号和交易号，之后还会告知付款是否已退款。其消息中还包含购买者的电子邮件地址、IP地址和邮政编码；我们不保留这些信息。我们将订单记录与其发放到的账户一起保留，以便发放所购内容、提供支持并处理退款。",
+        },
+        {
+          type: "basis",
+          text: "履行我们与您之间的合同（交付您购买的内容）；对于他人为您进行的购买，我们将其发放到您账户的合法利益。",
         },
       ],
     },
@@ -326,6 +349,11 @@ export const zhHans: PrivacyContent = {
               "登录、付款、订阅和崩溃报告",
               "依据其各自的政策",
             ],
+            [
+              "Xsolla",
+              "Geofast网页商店的销售方和支付处理方，作为独立的数据控制者；会收到在该处输入的玩家代码所对应的用户名",
+              "美国及其他国家，依据其自己的政策",
+            ],
           ],
         },
         {
@@ -352,7 +380,7 @@ export const zhHans: PrivacyContent = {
           type: "table",
           head: ["数据", "保留期限"],
           rows: [
-            ["账户、进度、库存、好友、购买确认", "直至您删除账户"],
+            ["账户、进度、库存、好友、购买确认、网页商店订单", "直至您删除账户"],
             [
               "聊天违规和禁言历史、串通处罚历史",
               "账户存续期间（禁言本身是临时的）",
@@ -436,7 +464,7 @@ export const zhHans: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations*不面向13岁以下儿童，我们也不会有意收集他们的个人数据。在比利时，13岁是可以自行同意使用在线服务的年龄。游戏在每个商店都有反映其在线聊天和可选购买的年龄分级；家长可以使用Google Play和App Store的家长控制功能限制购买以及儿童可以安装的应用。",
+          text: "*Geofast: Battle of Nations*不面向13岁以下儿童，我们也不会有意收集他们的个人数据。在比利时，13岁是可以自行同意使用在线服务的年龄。游戏在每个商店都有反映其在线聊天和可选购买的年龄分级；家长可以使用Google Play和App Store的家长控制功能限制购买以及儿童可以安装的应用。这些控制功能不适用于Geofast网页商店，在那里任何知道玩家代码的人都可以为该账户购买。",
         },
         {
           type: "p",
@@ -460,7 +488,7 @@ export const zhHans: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com不设置Cookie，也不使用任何跟踪或分析脚本。您访问时，浏览器只会向外发出三项内容：页面字体从Google Fonts加载，因此Google可见您的IP地址；Discord成员数从Discord的公开API获取；实时统计数据来自我们自己的服务器。指向应用商店的链接带有推广标记，以便我们知道某次下载来自本网站，它标识的是网站，而非您。",
+          text: "geofastgames.com不设置Cookie，也不使用任何跟踪或分析脚本。您访问时，浏览器只会向外发出三项内容：页面字体从Google Fonts加载，因此Google可见您的IP地址；Discord成员数从Discord的公开API获取；实时统计数据来自我们自己的服务器。指向应用商店的链接带有推广标记，以便我们知道某次下载来自本网站，它标识的是网站，而非您。位于shop.geofastgames.com的网页商店由Xsolla运营，不在本段范围内：那里适用Xsolla的隐私政策和Cookie政策。",
         },
         {
           type: "p",

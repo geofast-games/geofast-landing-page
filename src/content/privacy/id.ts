@@ -20,7 +20,7 @@ export const id: PrivacyContent = {
     "Data apa yang dikumpulkan Geofast: Battle of Nations, bagaimana data itu digunakan, dengan siapa dibagikan, dan cara meminta penghapusan.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Kebijakan Privasi",
-  lastUpdated: "Terakhir diperbarui: 25 November 2026",
+  lastUpdated: "Terakhir diperbarui: 2 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   legalBasisLabel: "Dasar hukum:",
@@ -44,7 +44,7 @@ export const id: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Kebijakan ini mencakup gim di iOS dan Android serta situs web geofastgames.com. Kebijakan ini tidak mencakup Discord, App Store, Google Play, atau layanan lain yang Anda gunakan bersama gim; masing-masing memiliki kebijakan sendiri, yang tautannya diberikan di tempat layanan itu disebut.",
+          text: "Kebijakan ini mencakup gim di iOS dan Android, situs web geofastgames.com, serta apa yang kami lakukan dengan data Anda saat Anda membeli di toko web Geofast. Kebijakan ini tidak mencakup Discord, App Store, Google Play, Xsolla (yang menjalankan toko web dan halaman pembayarannya), atau layanan lain yang Anda gunakan bersama gim; masing-masing memiliki kebijakan sendiri, yang tautannya diberikan di tempat layanan itu disebut.",
         },
       ],
     },
@@ -77,6 +77,11 @@ export const id: PrivacyContent = {
               "Catatan pertandingan 30 hari dan catatan peluncuran pertama 90 hari, lalu diarsipkan; pengenal perangkat tetap melekat pada akun Anda; catatan pemblokiran tetap ada sampai kami mencabut pemblokiran",
             ],
             [
+              "Pesanan toko web: Kode Pemain, apa yang dibeli, harga, mata uang, negara, status pengembalian dana",
+              "Untuk mengirimkan pembelian yang dilakukan di toko web dan membantu dalam dukungan",
+              "Sampai Anda menghapus akun",
+            ],
+            [
               "Token notifikasi push",
               "Untuk mengirim notifikasi yang dapat Anda matikan",
               "Sampai token berhenti berfungsi (misalnya setelah Anda mencopot pemasangan) atau Anda menghapus akun",
@@ -99,7 +104,7 @@ export const id: PrivacyContent = {
           items: [
             "Obrolan tidak bersifat privat. Pesan disimpan hingga 15 hari (obrolan pertempuran) atau 90 hari (obrolan lainnya) agar moderator dapat meninjau laporan; setiap pesan melewati filter otomatis, dan ketika kami mengaktifkannya, pesan juga diklasifikasikan oleh layanan Gemini dari Google.",
             "Kami mencatat alamat IP Anda dan pengenal perangkat saat Anda bermain, untuk menangkap kecurangan dan membuat pemblokiran tetap berlaku.",
-            "Server kami berada di Frankfurt, Jerman. Beberapa penyedia yang kami gunakan (Google, Apple) memproses data di luar Uni Eropa.",
+            "Server kami berada di Frankfurt, Jerman. Beberapa penyedia yang kami gunakan (Google, Apple, Xsolla) memproses data di luar Uni Eropa.",
             "Catatan yang kedaluwarsa dari basis data aktif kami (obrolan selain obrolan pertempuran, catatan pertandingan, analitik, dan lainnya) diarsipkan di Frankfurt, bukan dihancurkan. Lihat “Berapa lama kami menyimpan data”.",
           ],
         },
@@ -138,11 +143,29 @@ export const id: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Pembayaran ditangani sepenuhnya oleh Google Play atau App Store. Kami tidak pernah melihat data kartu atau rekening bank Anda. Toko memberi tahu kami apa yang Anda beli, dan kami menyimpan konfirmasi itu serta, untuk Battle Pass, status langganan, agar kami dapat mengirimkan item, memulihkan pembelian, dan membantu dalam dukungan.",
+          text: "Pembayaran ditangani sepenuhnya oleh Google Play, App Store, atau, di toko web, Xsolla (lihat Pembelian di toko web). Kami tidak pernah melihat data kartu atau rekening bank Anda. Toko memberi tahu kami apa yang Anda beli, dan kami menyimpan konfirmasi itu serta, untuk Battle Pass, status langganan, agar kami dapat mengirimkan item, memulihkan pembelian, dan membantu dalam dukungan.",
         },
         {
           type: "basis",
           text: "pelaksanaan perjanjian kami dengan Anda. Catatan pembelian yang harus kami simpan untuk pembukuan disimpan berdasarkan kewajiban hukum kami.",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "Pembelian di toko web",
+      blocks: [
+        {
+          type: "p",
+          text: "Di toko web Geofast, yang dijalankan oleh Xsolla, Anda memasukkan Kode Pemain alih-alih masuk ke akun. Xsolla mengirimkan kode tersebut kepada kami, dan kami menjawab apakah kode itu milik suatu akun dan, jika ya, dengan nama pengguna akun tersebut, yang ditampilkan toko web agar pembeli dapat memeriksanya. Hal ini juga terjadi saat seseorang membeli untuk Anda: siapa pun yang memiliki Kode Pemain Anda dapat melihat nama pengguna Anda, sebagaimana pemain lain sudah dapat melihatnya di dalam gim.",
+        },
+        {
+          type: "p",
+          text: "Xsolla menjual pembelian ini dan menangani pembayaran sebagai pengendali data independen, berdasarkan [kebijakan privasi](https://xsolla.com/privacypolicy) miliknya sendiri. Kami tidak pernah melihat data kartu atau rekening bank Anda. Setelah pembayaran, Xsolla memberi tahu kami Kode Pemain, apa yang dibeli, harga, mata uang dan negara, nomor pesanan dan transaksi, dan kemudian apakah pembayaran tersebut dikembalikan. Pesan-pesannya juga berisi alamat email, alamat IP, dan kode pos pembeli; kami tidak menyimpan data tersebut. Kami menyimpan catatan pesanan bersama akun tempat pesanan itu dikirimkan, agar kami dapat mengirimkan pembelian, membantu dalam dukungan, dan menangani pengembalian dana.",
+        },
+        {
+          type: "basis",
+          text: "pelaksanaan perjanjian kami dengan Anda (mengirimkan apa yang Anda beli); untuk pembelian yang dilakukan orang lain untuk Anda, kepentingan yang sah kami dalam mengirimkannya ke akun Anda.",
         },
       ],
     },
@@ -323,6 +346,11 @@ export const id: PrivacyContent = {
               "Masuk, pembayaran, langganan, dan laporan kerusakan",
               "Berdasarkan kebijakan mereka sendiri",
             ],
+            [
+              "Xsolla",
+              "Penjual dan pemroses pembayaran toko web Geofast, sebagai pengendali data independen; menerima nama pengguna untuk Kode Pemain yang dimasukkan di sana",
+              "Amerika Serikat dan negara lain, berdasarkan kebijakannya sendiri",
+            ],
           ],
         },
         {
@@ -349,7 +377,7 @@ export const id: PrivacyContent = {
           type: "table",
           head: ["Data", "Disimpan selama"],
           rows: [
-            ["Akun, kemajuan, inventaris, teman, konfirmasi pembelian", "Sampai Anda menghapus akun"],
+            ["Akun, kemajuan, inventaris, teman, konfirmasi pembelian, pesanan toko web", "Sampai Anda menghapus akun"],
             [
               "Riwayat pelanggaran dan pembisuan obrolan, riwayat sanksi persekongkolan",
               "Sepanjang masa akun (pembisuan itu sendiri bersifat sementara)",
@@ -433,7 +461,7 @@ export const id: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* tidak ditujukan untuk anak-anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi dari mereka. Di Belgia, 13 tahun adalah usia ketika Anda dapat memberikan persetujuan sendiri untuk layanan daring. Gim ini memiliki peringkat usia di setiap toko yang mencerminkan obrolan daring dan pembelian opsionalnya; orang tua dapat menggunakan kontrol orang tua di Google Play dan App Store untuk membatasi pembelian dan aplikasi yang dapat dipasang anak.",
+          text: "*Geofast: Battle of Nations* tidak ditujukan untuk anak-anak di bawah 13 tahun, dan kami tidak dengan sengaja mengumpulkan data pribadi dari mereka. Di Belgia, 13 tahun adalah usia ketika Anda dapat memberikan persetujuan sendiri untuk layanan daring. Gim ini memiliki peringkat usia di setiap toko yang mencerminkan obrolan daring dan pembelian opsionalnya; orang tua dapat menggunakan kontrol orang tua di Google Play dan App Store untuk membatasi pembelian dan aplikasi yang dapat dipasang anak. Kontrol tersebut tidak mencakup toko web Geofast, tempat siapa pun yang mengetahui suatu Kode Pemain dapat membeli untuk akun tersebut.",
         },
         {
           type: "p",
@@ -457,7 +485,7 @@ export const id: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com tidak memasang cookie dan tidak menggunakan skrip pelacakan atau analitik. Tiga hal keluar dari peramban Anda saat berkunjung: fon halaman dimuat dari Google Fonts, sehingga Google melihat alamat IP Anda; jumlah anggota Discord diambil dari API publik Discord; dan statistik langsung berasal dari server kami sendiri. Tautan ke toko aplikasi membawa tag kampanye agar kami dapat melihat bahwa suatu unduhan berasal dari situs ini, yang mengidentifikasi situs, bukan Anda.",
+          text: "geofastgames.com tidak memasang cookie dan tidak menggunakan skrip pelacakan atau analitik. Tiga hal keluar dari peramban Anda saat berkunjung: fon halaman dimuat dari Google Fonts, sehingga Google melihat alamat IP Anda; jumlah anggota Discord diambil dari API publik Discord; dan statistik langsung berasal dari server kami sendiri. Tautan ke toko aplikasi membawa tag kampanye agar kami dapat melihat bahwa suatu unduhan berasal dari situs ini, yang mengidentifikasi situs, bukan Anda. Toko web di shop.geofastgames.com dijalankan oleh Xsolla dan tidak tercakup dalam paragraf ini: kebijakan privasi dan kebijakan cookie Xsolla berlaku di sana.",
         },
         {
           type: "p",

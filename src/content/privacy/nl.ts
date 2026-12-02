@@ -12,7 +12,7 @@ export const nl: PrivacyContent = {
     "Welke gegevens Geofast: Battle of Nations verzamelt, hoe ze worden gebruikt, met wie ze worden gedeeld en hoe je verwijdering aanvraagt.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacyverklaring",
-  lastUpdated: "Laatst bijgewerkt: 25 november 2026",
+  lastUpdated: "Laatst bijgewerkt: 2 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   legalBasisLabel: "Rechtsgrond:",
@@ -36,7 +36,7 @@ export const nl: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Deze verklaring geldt voor de game op iOS en Android en voor de website geofastgames.com. Ze geldt niet voor Discord, de App Store, Google Play of andere diensten die je naast de game gebruikt; die hebben hun eigen beleid, waarnaar we linken waar het ter sprake komt.",
+          text: "Deze verklaring geldt voor de game op iOS en Android, voor de website geofastgames.com en voor wat we met je gegevens doen wanneer je iets koopt in de Geofast-webshop. Ze geldt niet voor Discord, de App Store, Google Play, Xsolla (dat de webshop en de betaalpagina's ervan beheert) of andere diensten die je naast de game gebruikt; die hebben hun eigen beleid, waarnaar we linken waar het ter sprake komt.",
         },
       ],
     },
@@ -69,6 +69,11 @@ export const nl: PrivacyContent = {
               "Gevechtsrecords 30 dagen en record van de eerste start 90 dagen, daarna gearchiveerd; de apparaat-ID blijft bij je account; een banrecord blijft tot we de ban opheffen",
             ],
             [
+              "Webshopbestellingen: Spelerscode, wat er is gekocht, prijs, valuta, land, terugbetalingsstatus",
+              "Om aankopen in de webshop te leveren en je te helpen bij vragen",
+              "Tot je je account verwijdert",
+            ],
+            [
               "Pushmeldingstoken",
               "Om meldingen te sturen die je kunt uitschakelen",
               "Tot het token niet meer werkt (bijvoorbeeld na het verwijderen van de app) of je je account verwijdert",
@@ -91,7 +96,7 @@ export const nl: PrivacyContent = {
           items: [
             "Chat is niet privé. Berichten worden tot 15 dagen (gevechtschat) of 90 dagen (andere chat) bewaard zodat moderators meldingen kunnen bekijken; elk bericht gaat door een automatisch filter, en wanneer we die functie inschakelen, worden berichten ook geclassificeerd door de Gemini-dienst van Google.",
             "We registreren je IP-adres en een apparaat-ID wanneer je speelt, om valsspelen op te sporen en bans te laten standhouden.",
-            "Onze servers staan in Frankfurt, Duitsland. Enkele leveranciers die we gebruiken (Google, Apple) verwerken gegevens buiten de Europese Unie.",
+            "Onze servers staan in Frankfurt, Duitsland. Enkele leveranciers die we gebruiken (Google, Apple, Xsolla) verwerken gegevens buiten de Europese Unie.",
             "Records die uit onze live database verlopen (chat behalve gevechtschat, gevechtsrecords, analysegegevens en meer) worden in Frankfurt gearchiveerd in plaats van vernietigd. Zie 'Hoe lang we gegevens bewaren'.",
           ],
         },
@@ -130,11 +135,29 @@ export const nl: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Betalingen worden volledig afgehandeld door Google Play of de App Store. Wij zien je kaart- of bankgegevens nooit. De store laat ons weten wat je hebt gekocht, en we slaan die bevestiging op en, voor de Battle Pass, de status van het abonnement, zodat we items kunnen leveren, aankopen kunnen herstellen en je kunnen helpen bij vragen.",
+          text: "Betalingen worden volledig afgehandeld door Google Play, de App Store of, in de webshop, Xsolla (zie Aankopen in de webshop). Wij zien je kaart- of bankgegevens nooit. De store laat ons weten wat je hebt gekocht, en we slaan die bevestiging op en, voor de Battle Pass, de status van het abonnement, zodat we items kunnen leveren, aankopen kunnen herstellen en je kunnen helpen bij vragen.",
         },
         {
           type: "basis",
           text: "uitvoering van onze overeenkomst met jou. Aankoopgegevens die we voor de boekhouding moeten bewaren, bewaren we op grond van onze wettelijke verplichtingen.",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "Aankopen in de webshop",
+      blocks: [
+        {
+          type: "p",
+          text: "In de Geofast-webshop, die door Xsolla wordt beheerd, vul je een Spelerscode in in plaats van je aan te melden. Xsolla stuurt ons de code, en wij antwoorden of die bij een account hoort en, zo ja, met de gebruikersnaam van dat account, die de webshop toont zodat de koper kan controleren of die klopt. Dat gebeurt ook wanneer iemand iets voor jou koopt: iedereen die je Spelerscode heeft, kan je gebruikersnaam zien, zoals andere spelers dat in de game al kunnen.",
+        },
+        {
+          type: "p",
+          text: "Xsolla treedt bij deze aankopen op als verkoper en handelt de betaling af als zelfstandige verwerkingsverantwoordelijke, onder zijn eigen [privacybeleid](https://xsolla.com/privacypolicy). Wij zien je kaart- of bankgegevens nooit. Na een betaling laat Xsolla ons de Spelerscode weten, wat er is gekocht, de prijs, de valuta en het land, de bestel- en transactienummers en later of de betaling is terugbetaald. Zijn berichten bevatten ook het e-mailadres, het IP-adres en de postcode van de koper; die bewaren wij niet. We bewaren het bestelrecord bij het account waaraan de aankoop is geleverd, zodat we de aankoop kunnen leveren, je kunnen helpen bij vragen en terugbetalingen kunnen afhandelen.",
+        },
+        {
+          type: "basis",
+          text: "uitvoering van onze overeenkomst met jou (het leveren van wat je hebt gekocht); bij een aankoop die iemand voor jou heeft gedaan, ons gerechtvaardigd belang om die aan je account te leveren.",
         },
       ],
     },
@@ -315,6 +338,11 @@ export const nl: PrivacyContent = {
               "Aanmelden, betalingen, abonnementen en crashrapporten",
               "Onder hun eigen beleid",
             ],
+            [
+              "Xsolla",
+              "Verkoper en betaalverwerker van de Geofast-webshop, als zelfstandige verwerkingsverantwoordelijke; ontvangt de gebruikersnaam bij een Spelerscode die daar wordt ingevuld",
+              "Verenigde Staten en andere landen, onder zijn eigen beleid",
+            ],
           ],
         },
         {
@@ -341,7 +369,7 @@ export const nl: PrivacyContent = {
           type: "table",
           head: ["Gegevens", "Bewaard"],
           rows: [
-            ["Account, voortgang, inventaris, vrienden, aankoopbevestigingen", "Tot je je account verwijdert"],
+            ["Account, voortgang, inventaris, vrienden, aankoopbevestigingen, webshopbestellingen", "Tot je je account verwijdert"],
             [
               "Geschiedenis van chatovertredingen en chatblokkeringen, geschiedenis van straffen voor samenspel",
               "Levensduur van het account (de blokkeringen zelf zijn tijdelijk)",
@@ -425,7 +453,7 @@ export const nl: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* is niet gericht op kinderen onder de 13, en we verzamelen niet bewust persoonsgegevens van hen. In België is 13 de leeftijd waarop je zelf toestemming kunt geven voor onlinediensten. De game draagt in elke store een leeftijdsclassificatie die de onlinechat en de optionele aankopen weerspiegelt; ouders kunnen via het ouderlijk toezicht van Google Play en de App Store aankopen beperken en bepalen welke apps een kind mag installeren.",
+          text: "*Geofast: Battle of Nations* is niet gericht op kinderen onder de 13, en we verzamelen niet bewust persoonsgegevens van hen. In België is 13 de leeftijd waarop je zelf toestemming kunt geven voor onlinediensten. De game draagt in elke store een leeftijdsclassificatie die de onlinechat en de optionele aankopen weerspiegelt; ouders kunnen via het ouderlijk toezicht van Google Play en de App Store aankopen beperken en bepalen welke apps een kind mag installeren. Dat toezicht geldt niet voor de Geofast-webshop, waar iedereen die een Spelerscode kent voor dat account kan kopen.",
         },
         {
           type: "p",
@@ -449,7 +477,7 @@ export const nl: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com plaatst geen cookies en gebruikt geen tracking- of analysescripts. Drie dingen verlaten je browser bij een bezoek: het lettertype van de pagina wordt geladen van Google Fonts, waardoor Google je IP-adres ziet; het ledenaantal van onze Discord wordt opgehaald via de openbare API van Discord; en de livestatistieken komen van onze eigen server. Links naar de app stores dragen een campagnetag zodat we zien dat een download van deze site kwam; die identificeert de site, niet jou.",
+          text: "geofastgames.com plaatst geen cookies en gebruikt geen tracking- of analysescripts. Drie dingen verlaten je browser bij een bezoek: het lettertype van de pagina wordt geladen van Google Fonts, waardoor Google je IP-adres ziet; het ledenaantal van onze Discord wordt opgehaald via de openbare API van Discord; en de livestatistieken komen van onze eigen server. Links naar de app stores dragen een campagnetag zodat we zien dat een download van deze site kwam; die identificeert de site, niet jou. De webshop op shop.geofastgames.com wordt beheerd door Xsolla en valt niet onder deze alinea: daar gelden het privacy- en cookiebeleid van Xsolla.",
         },
         {
           type: "p",

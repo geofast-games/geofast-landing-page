@@ -12,7 +12,7 @@ export const fr: PrivacyContent = {
     "Quelles données Geofast: Battle of Nations collecte, comment elles sont utilisées, avec qui elles sont partagées et comment en demander la suppression.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Politique de confidentialité",
-  lastUpdated: "Dernière mise à jour : 25 novembre 2026",
+  lastUpdated: "Dernière mise à jour : 2 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   legalBasisLabel: "Base légale :",
@@ -36,7 +36,7 @@ export const fr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Cette politique couvre le jeu sur iOS et Android ainsi que le site geofastgames.com. Elle ne couvre pas Discord, l'App Store, Google Play ni les autres services que vous utilisez en marge du jeu ; ceux-ci ont leurs propres politiques, vers lesquelles nous renvoyons lorsqu'ils sont mentionnés.",
+          text: "Cette politique couvre le jeu sur iOS et Android, le site geofastgames.com et ce que nous faisons de vos données lorsque vous achetez sur la boutique web Geofast. Elle ne couvre pas Discord, l'App Store, Google Play, Xsolla (qui exploite la boutique web et ses pages de paiement) ni les autres services que vous utilisez en marge du jeu ; ceux-ci ont leurs propres politiques, vers lesquelles nous renvoyons lorsqu'ils sont mentionnés.",
         },
       ],
     },
@@ -69,6 +69,11 @@ export const fr: PrivacyContent = {
               "Enregistrements de partie 30 jours et enregistrement du premier lancement 90 jours, puis archivés ; l'identifiant d'appareil reste lié à votre compte ; un enregistrement de bannissement reste jusqu'à ce que nous levions le bannissement",
             ],
             [
+              "Commandes de la boutique web : Code Joueur, article acheté, prix, devise, pays, statut de remboursement",
+              "Pour livrer les achats effectués sur la boutique web et vous aider en cas de besoin",
+              "Jusqu'à la suppression de votre compte",
+            ],
+            [
               "Jeton de notification push",
               "Pour envoyer des notifications que vous pouvez désactiver",
               "Jusqu'à ce que le jeton cesse de fonctionner (par exemple après une désinstallation) ou que vous supprimiez votre compte",
@@ -91,7 +96,7 @@ export const fr: PrivacyContent = {
           items: [
             "Le chat n'est pas privé. Les messages sont conservés jusqu'à 15 jours (chat de bataille) ou 90 jours (autres chats) pour que les modérateurs puissent examiner les signalements ; chaque message passe par un filtre automatique et, lorsque nous activons cette fonction, les messages sont aussi classifiés par le service Gemini de Google.",
             "Nous enregistrons votre adresse IP et un identifiant d'appareil lorsque vous jouez, pour repérer la tricherie et faire respecter les bannissements.",
-            "Nos serveurs se trouvent à Francfort, en Allemagne. Quelques prestataires que nous utilisons (Google, Apple) traitent des données en dehors de l'Union européenne.",
+            "Nos serveurs se trouvent à Francfort, en Allemagne. Quelques prestataires que nous utilisons (Google, Apple, Xsolla) traitent des données en dehors de l'Union européenne.",
             "Les enregistrements qui expirent de notre base de données active (chats autres que le chat de bataille, enregistrements de partie, données d'analyse et autres) sont archivés à Francfort plutôt que détruits. Voir « Combien de temps nous conservons les données ».",
           ],
         },
@@ -130,11 +135,29 @@ export const fr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Les paiements sont entièrement gérés par Google Play ou l'App Store. Nous ne voyons jamais vos données de carte ou bancaires. La boutique nous indique ce que vous avez acheté, et nous stockons cette confirmation ainsi que, pour le Battle Pass, le statut de l'abonnement, afin de livrer les objets, restaurer les achats et vous aider en cas de besoin.",
+          text: "Les paiements sont entièrement gérés par Google Play, l'App Store ou, sur la boutique web, Xsolla (voir Achats sur la boutique web). Nous ne voyons jamais vos données de carte ou bancaires. La boutique nous indique ce que vous avez acheté, et nous stockons cette confirmation ainsi que, pour le Battle Pass, le statut de l'abonnement, afin de livrer les objets, restaurer les achats et vous aider en cas de besoin.",
         },
         {
           type: "basis",
           text: "l'exécution de notre contrat avec vous. Les justificatifs d'achat que nous devons conserver pour la comptabilité le sont au titre de nos obligations légales.",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "Achats sur la boutique web",
+      blocks: [
+        {
+          type: "p",
+          text: "Sur la boutique web Geofast, exploitée par Xsolla, vous saisissez un Code Joueur au lieu de vous connecter. Xsolla nous envoie ce code, et nous indiquons s'il correspond à un compte et, le cas échéant, le nom d'utilisateur de ce compte, que la boutique web affiche pour que l'acheteur puisse le vérifier. Cela se produit aussi lorsque quelqu'un achète pour vous : toute personne qui possède votre Code Joueur peut voir votre nom d'utilisateur, comme les autres joueurs le peuvent déjà dans le jeu.",
+        },
+        {
+          type: "p",
+          text: "Xsolla agit comme vendeur de ces achats et gère le paiement en tant que responsable du traitement indépendant, selon sa propre [politique de confidentialité](https://xsolla.com/privacypolicy). Nous ne voyons jamais vos données de carte ou bancaires. Après un paiement, Xsolla nous communique le Code Joueur, ce qui a été acheté, le prix, la devise et le pays, les numéros de commande et de transaction, puis, plus tard, si le paiement a été remboursé. Ses messages contiennent aussi l'adresse e-mail, l'adresse IP et le code postal de l'acheteur ; nous ne les conservons pas. Nous conservons l'enregistrement de la commande avec le compte auquel elle a été livrée, afin de livrer l'achat, de vous aider en cas de besoin et de traiter les remboursements.",
+        },
+        {
+          type: "basis",
+          text: "l'exécution de notre contrat avec vous (la livraison de ce que vous avez acheté) ; pour un achat que quelqu'un a effectué pour vous, notre intérêt légitime à le livrer sur votre compte.",
         },
       ],
     },
@@ -315,6 +338,11 @@ export const fr: PrivacyContent = {
               "Connexion, paiements, abonnements et rapports de plantage",
               "Selon leurs propres politiques",
             ],
+            [
+              "Xsolla",
+              "Vendeur et prestataire de paiement de la boutique web Geofast, en tant que responsable du traitement indépendant ; reçoit le nom d'utilisateur correspondant à un Code Joueur qui y est saisi",
+              "États-Unis et autres pays, selon sa propre politique",
+            ],
           ],
         },
         {
@@ -341,7 +369,7 @@ export const fr: PrivacyContent = {
           type: "table",
           head: ["Données", "Conservées"],
           rows: [
-            ["Compte, progression, inventaire, amis, confirmations d'achat", "Jusqu'à la suppression de votre compte"],
+            ["Compte, progression, inventaire, amis, confirmations d'achat, commandes de la boutique web", "Jusqu'à la suppression de votre compte"],
             [
               "Historique des infractions et réductions au silence dans le chat, historique des sanctions pour collusion",
               "Durée de vie du compte (les réductions au silence elles-mêmes sont temporaires)",
@@ -425,7 +453,7 @@ export const fr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* ne s'adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment de données personnelles les concernant. En Belgique, 13 ans est l'âge à partir duquel on peut consentir soi-même à des services en ligne. Le jeu porte dans chaque boutique une classification par âge qui reflète son chat en ligne et ses achats facultatifs ; les parents peuvent utiliser le contrôle parental de Google Play et de l'App Store pour restreindre les achats et les applications qu'un enfant peut installer.",
+          text: "*Geofast: Battle of Nations* ne s'adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment de données personnelles les concernant. En Belgique, 13 ans est l'âge à partir duquel on peut consentir soi-même à des services en ligne. Le jeu porte dans chaque boutique une classification par âge qui reflète son chat en ligne et ses achats facultatifs ; les parents peuvent utiliser le contrôle parental de Google Play et de l'App Store pour restreindre les achats et les applications qu'un enfant peut installer. Ce contrôle parental ne s'applique pas à la boutique web Geofast, où toute personne qui connaît un Code Joueur peut acheter pour ce compte.",
         },
         {
           type: "p",
@@ -449,7 +477,7 @@ export const fr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com ne dépose aucun cookie et n'utilise aucun script de suivi ou d'analyse. Trois choses quittent votre navigateur lors d'une visite : la police de la page est chargée depuis Google Fonts, de sorte que Google voit votre adresse IP ; le nombre de membres de notre Discord est récupéré via l'API publique de Discord ; et les statistiques en direct proviennent de notre propre serveur. Les liens vers les boutiques d'applications portent une balise de campagne qui nous permet de voir qu'un téléchargement provient de ce site ; elle identifie le site, pas vous.",
+          text: "geofastgames.com ne dépose aucun cookie et n'utilise aucun script de suivi ou d'analyse. Trois choses quittent votre navigateur lors d'une visite : la police de la page est chargée depuis Google Fonts, de sorte que Google voit votre adresse IP ; le nombre de membres de notre Discord est récupéré via l'API publique de Discord ; et les statistiques en direct proviennent de notre propre serveur. Les liens vers les boutiques d'applications portent une balise de campagne qui nous permet de voir qu'un téléchargement provient de ce site ; elle identifie le site, pas vous. La boutique web, à l'adresse shop.geofastgames.com, est exploitée par Xsolla et n'est pas couverte par ce paragraphe : les politiques de confidentialité et de cookies de Xsolla s'y appliquent.",
         },
         {
           type: "p",

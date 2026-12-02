@@ -19,7 +19,7 @@ export const tr: PrivacyContent = {
     "Geofast: Battle of Nations hangi verileri toplar, bunları nasıl kullanır, kimlerle paylaşır ve silinmelerini nasıl talep edebilirsiniz.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Gizlilik Politikası",
-  lastUpdated: "Son güncelleme: 25 Kasım 2026",
+  lastUpdated: "Son güncelleme: 2 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   legalBasisLabel: "Hukuki dayanak:",
@@ -43,7 +43,7 @@ export const tr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Bu politika, iOS ve Android'deki oyunu ve geofastgames.com web sitesini kapsar. Discord'u, App Store'u, Google Play'i veya oyunla birlikte kullandığınız diğer hizmetleri kapsamaz; bunların kendi politikaları vardır ve geçtikleri yerde bağlantıları verilmiştir.",
+          text: "Bu politika, iOS ve Android'deki oyunu, geofastgames.com web sitesini ve Geofast web mağazasından satın aldığınızda verilerinizle ne yaptığımızı kapsar. Discord'u, App Store'u, Google Play'i, Xsolla'yı (web mağazasını ve ödeme sayfalarını işleten şirket) veya oyunla birlikte kullandığınız diğer hizmetleri kapsamaz; bunların kendi politikaları vardır ve geçtikleri yerde bağlantıları verilmiştir.",
         },
       ],
     },
@@ -76,6 +76,11 @@ export const tr: PrivacyContent = {
               "Maç kayıtları 30 gün, ilk açılış kaydı 90 gün, ardından arşivlenir; cihaz tanımlayıcısı hesabınızda kalır; bir yasaklama kaydı, yasağı kaldırmamıza kadar kalır",
             ],
             [
+              "Web mağazası siparişleri: Oyuncu Kodu, satın alınan ürün, fiyat, para birimi, ülke, iade durumu",
+              "Web mağazasında yapılan satın almaları teslim etmek ve destek sağlamak için",
+              "Hesabınızı silene kadar",
+            ],
+            [
               "Anlık bildirim jetonu",
               "Kapatabileceğiniz bildirimler göndermek için",
               "Jeton çalışmayı bırakana (örneğin oyunu kaldırdığınızda) veya hesabınızı silene kadar",
@@ -98,7 +103,7 @@ export const tr: PrivacyContent = {
           items: [
             "Sohbet özel değildir. Mesajlar, moderatörlerin şikâyetleri inceleyebilmesi için en fazla 15 gün (savaş sohbeti) veya 90 gün (diğer sohbetler) saklanır; her mesaj otomatik bir filtreden geçer ve bu özelliği açtığımızda mesajlar ayrıca Google'ın Gemini hizmeti tarafından sınıflandırılır.",
             "Hileyi yakalamak ve yasaklamaların etkili olmasını sağlamak için oynarken IP adresinizi ve bir cihaz tanımlayıcısını kaydediyoruz.",
-            "Sunucularımız Almanya'nın Frankfurt şehrindedir. Kullandığımız birkaç sağlayıcı (Google, Apple) verileri Avrupa Birliği dışında işler.",
+            "Sunucularımız Almanya'nın Frankfurt şehrindedir. Kullandığımız birkaç sağlayıcı (Google, Apple, Xsolla) verileri Avrupa Birliği dışında işler.",
             "Canlı veritabanımızda süresi dolan kayıtlar (savaş sohbeti dışındaki sohbetler, maç kayıtları, analiz verileri ve daha fazlası) yok edilmez, Frankfurt'ta arşivlenir. Bkz. “Verileri ne kadar süre saklıyoruz”.",
           ],
         },
@@ -137,11 +142,29 @@ export const tr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Ödemeler tamamen Google Play veya App Store tarafından yürütülür. Kart veya banka bilgilerinizi hiçbir zaman görmeyiz. Mağaza bize ne satın aldığınızı bildirir; öğeleri teslim edebilmek, satın almaları geri yükleyebilmek ve destek sağlayabilmek için bu onayı ve Savaş Bileti için abonelik durumunu saklarız.",
+          text: "Ödemeler tamamen Google Play, App Store veya web mağazasında Xsolla tarafından yürütülür (bkz. Web mağazası satın almaları). Kart veya banka bilgilerinizi hiçbir zaman görmeyiz. Mağaza bize ne satın aldığınızı bildirir; öğeleri teslim edebilmek, satın almaları geri yükleyebilmek ve destek sağlayabilmek için bu onayı ve Savaş Bileti için abonelik durumunu saklarız.",
         },
         {
           type: "basis",
           text: "sizinle olan sözleşmemizin ifası. Muhasebe için saklamamız gereken satın alma kayıtları, hukuki yükümlülüklerimiz kapsamında saklanır.",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "Web mağazası satın almaları",
+      blocks: [
+        {
+          type: "p",
+          text: "Xsolla tarafından işletilen Geofast web mağazasında giriş yapmak yerine bir Oyuncu Kodu girersiniz. Xsolla kodu bize gönderir; biz de kodun bir hesaba ait olup olmadığını ve aitse o hesabın kullanıcı adını yanıt olarak bildiririz. Web mağazası, alıcının kontrol edebilmesi için bu kullanıcı adını gösterir. Bu, başka biri sizin için satın alma yaptığında da gerçekleşir: Oyuncu Kodunuza sahip olan herkes kullanıcı adınızı görebilir, tıpkı diğer oyuncuların oyunda zaten görebildiği gibi.",
+        },
+        {
+          type: "p",
+          text: "Xsolla bu satın almaları satar ve ödemeyi, kendi [gizlilik politikası](https://xsolla.com/privacypolicy) kapsamında bağımsız bir veri sorumlusu olarak yürütür. Kart veya banka bilgilerinizi hiçbir zaman görmeyiz. Bir ödemenin ardından Xsolla bize Oyuncu Kodunu, satın alınan ürünü, fiyatı, para birimini ve ülkeyi, sipariş ve işlem numaralarını, daha sonra da ödemenin iade edilip edilmediğini bildirir. Xsolla'nın mesajları ayrıca alıcının e-posta adresini, IP adresini ve posta kodunu içerir; bunları saklamayız. Satın almayı teslim edebilmek, destek sağlayabilmek ve iadeleri işleyebilmek için sipariş kaydını, teslim edildiği hesapla birlikte saklarız.",
+        },
+        {
+          type: "basis",
+          text: "sizinle olan sözleşmemizin ifası (satın aldığınız şeyin teslimi); başka birinin sizin için yaptığı bir satın alma için, bunu hesabınıza teslim etmeye ilişkin meşru menfaatimiz.",
         },
       ],
     },
@@ -322,6 +345,11 @@ export const tr: PrivacyContent = {
               "Giriş, ödemeler, abonelikler ve çökme raporları",
               "Kendi politikaları kapsamında",
             ],
+            [
+              "Xsolla",
+              "Bağımsız bir veri sorumlusu olarak Geofast web mağazasının satıcısı ve ödeme işlemcisi; orada girilen bir Oyuncu Kodu için kullanıcı adını alır",
+              "Amerika Birleşik Devletleri ve diğer ülkeler, kendi politikası kapsamında",
+            ],
           ],
         },
         {
@@ -348,7 +376,7 @@ export const tr: PrivacyContent = {
           type: "table",
           head: ["Veri", "Saklama süresi"],
           rows: [
-            ["Hesap, ilerleme, envanter, arkadaşlar, satın alma onayları", "Hesabınızı silene kadar"],
+            ["Hesap, ilerleme, envanter, arkadaşlar, satın alma onayları, web mağazası siparişleri", "Hesabınızı silene kadar"],
             [
               "Sohbet ihlali ve susturma geçmişi, gizli iş birliği ceza geçmişi",
               "Hesabın ömrü boyunca (susturmaların kendisi geçicidir)",
@@ -432,7 +460,7 @@ export const tr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Belçika'da 13, çevrimiçi hizmetlere kendi başınıza rıza verebileceğiniz yaştır. Oyun, her mağazada çevrimiçi sohbetini ve isteğe bağlı satın almalarını yansıtan bir yaş derecelendirmesi taşır; ebeveynler, satın almaları ve bir çocuğun yükleyebileceği uygulamaları kısıtlamak için Google Play ve App Store'un ebeveyn denetimlerini kullanabilir.",
+          text: "*Geofast: Battle of Nations* 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Belçika'da 13, çevrimiçi hizmetlere kendi başınıza rıza verebileceğiniz yaştır. Oyun, her mağazada çevrimiçi sohbetini ve isteğe bağlı satın almalarını yansıtan bir yaş derecelendirmesi taşır; ebeveynler, satın almaları ve bir çocuğun yükleyebileceği uygulamaları kısıtlamak için Google Play ve App Store'un ebeveyn denetimlerini kullanabilir. Bu denetimler, bir Oyuncu Kodunu bilen herkesin o hesap için satın alma yapabildiği Geofast web mağazasını kapsamaz.",
         },
         {
           type: "p",
@@ -456,7 +484,7 @@ export const tr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com çerez yerleştirmez ve takip veya analiz komut dosyaları kullanmaz. Ziyaretinizde tarayıcınızdan üç şey çıkar: sayfa yazı tipi Google Fonts'tan yüklenir, dolayısıyla Google IP adresinizi görür; Discord üye sayısı Discord'un herkese açık API'sinden alınır; canlı istatistikler ise kendi sunucumuzdan gelir. Uygulama mağazalarına giden bağlantılar, bir indirmenin bu siteden geldiğini görebilmemiz için bir kampanya etiketi taşır; bu etiket sizi değil, siteyi tanımlar.",
+          text: "geofastgames.com çerez yerleştirmez ve takip veya analiz komut dosyaları kullanmaz. Ziyaretinizde tarayıcınızdan üç şey çıkar: sayfa yazı tipi Google Fonts'tan yüklenir, dolayısıyla Google IP adresinizi görür; Discord üye sayısı Discord'un herkese açık API'sinden alınır; canlı istatistikler ise kendi sunucumuzdan gelir. Uygulama mağazalarına giden bağlantılar, bir indirmenin bu siteden geldiğini görebilmemiz için bir kampanya etiketi taşır; bu etiket sizi değil, siteyi tanımlar. shop.geofastgames.com adresindeki web mağazası Xsolla tarafından işletilir ve bu paragrafın kapsamında değildir: orada Xsolla'nın gizlilik ve çerez politikaları geçerlidir.",
         },
         {
           type: "p",
