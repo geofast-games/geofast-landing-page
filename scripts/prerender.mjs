@@ -270,8 +270,8 @@ const PAGES = [
   {
     path: "/shop",
     file: "shop.html",
-    title: "Web Shop | Geofast: Battle of Nations",
-    description: "The official Geofast shop: buy diamonds and the 30-day Battle Pass with local payment methods, delivered to your game account with your Player Code.",
+    title: "Geofast Shop | Geofast: Battle of Nations",
+    description: "The official Geofast Shop: buy diamonds and the 30-day Battle Pass with local payment methods, delivered to your game account with your Player Code.",
     expect: "Open the shop",
   },
   {

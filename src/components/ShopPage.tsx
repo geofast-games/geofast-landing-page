@@ -13,7 +13,7 @@ import {
 import { buttonVariants } from "./ui/button";
 import { Reveal } from "./Reveal";
 import { SHOP_URL, diamondPacks, passPerks } from "@/content/shop";
-import battlePass from "../assets/shots/battle_pass.webp";
+import battlePassCard from "../assets/shop/battle_pass_card.webp";
 
 const DISCORD_URL = "https://discord.gg/czV5cM8rux";
 
@@ -57,7 +57,7 @@ const steps = [
 const faqs = [
   {
     q: "Is this the official shop?",
-    a: "Yes. Xsolla runs the shop for Geofast Games and is the seller of these purchases: it handles the payment, taxes and refunds. Geofast Games never sees your card or bank details. The only official places to buy diamonds and the Battle Pass are this shop, Google Play and the App Store; items bought through resellers can be removed.",
+    a: "Yes. Xsolla runs the Geofast Shop for Geofast Games and is the seller of these purchases: it handles the payment, taxes and refunds. Geofast Games never sees your card or bank details. The only official places to buy diamonds and the Battle Pass are this shop, Google Play and the App Store; items bought through resellers can be removed.",
   },
   {
     q: "How is the Battle Pass different here?",
@@ -85,13 +85,13 @@ export default function ShopPage() {
         <div className="container py-20 sm:py-28 text-center">
           <Reveal className="mx-auto max-w-3xl">
             <p className="mb-3 text-sm font-medium uppercase tracking-widest text-brand">
-              Geofast web shop
+              Geofast Shop
             </p>
             <h1 className="text-4xl font-bold md:text-5xl">
               Diamonds and the <span className="text-brand">Battle Pass</span>, outside the app stores
             </h1>
             <p className="pt-5 text-xl text-ink-muted">
-              The official Geofast shop. Pay with the methods you use, in your own currency, and
+              The official Geofast Shop. Pay with the methods you use, in your own currency, and
               everything lands in your game account. No login: just your Player Code.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -132,7 +132,7 @@ export default function ShopPage() {
         </div>
 
         <div className="mx-auto mt-6 flex max-w-5xl flex-col items-center gap-6 rounded-xl border border-border bg-card p-6 sm:flex-row">
-          <img src={battlePass} alt="The Battle Pass in the game" loading="lazy" className="w-40 rounded-lg shadow-md" />
+          <img src={battlePassCard} alt="" loading="lazy" width={160} height={160} className="h-36 w-36 object-contain sm:h-40 sm:w-40" />
           <div>
             <p className="text-xl font-bold">Battle Pass, 30 days</p>
             <ul className="mt-2 grid gap-1 text-muted-foreground sm:grid-cols-2">

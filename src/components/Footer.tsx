@@ -75,7 +75,7 @@ export const Footer = () => {
               to="/shop"
               className="opacity-60 hover:opacity-100"
             >
-              Web shop
+              Geofast Shop
             </Link>
           </div>
           <div>

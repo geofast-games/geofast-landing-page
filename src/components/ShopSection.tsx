@@ -13,12 +13,12 @@ export const ShopSection = () => (
     <div className="container py-24 sm:py-28">
       <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
         <Reveal>
-          <p className="mb-3 text-sm font-medium uppercase tracking-widest text-brand">Web shop</p>
+          <p className="mb-3 text-sm font-medium uppercase tracking-widest text-brand">Geofast Shop</p>
           <h2 className="text-3xl font-bold md:text-4xl">
             Get diamonds and the <span className="text-brand">Battle Pass</span> on the web
           </h2>
           <p className="pt-4 text-xl text-ink-muted">
-            The official Geofast shop: local payment methods, your own currency, and everything
+            The official Geofast Shop: local payment methods, your own currency, and everything
             delivered straight to your game account with your Player Code.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
