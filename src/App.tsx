@@ -17,6 +17,8 @@ import { Navbar } from "./components/Navbar";
 import { Contact } from "./components/Contact";
 import { ScrollToTop } from "./components/ScrollToTop";
 import { Reviews } from "./components/Reviews";
+import { ShopSection } from "./components/ShopSection";
+import ShopPage from "./components/ShopPage";
 import "./App.css";
 import PrivacyPolicy from "./components/PrivacyPolicy";
 import TermsOfService from "./components/TermsOfService";
@@ -40,6 +42,7 @@ function Home() {
       <Hero />
       <GameShowcase />
       <LiveStats />
+      <ShopSection />
       <Reviews />
       <DiscordCommunity />
       <About />
@@ -129,6 +132,7 @@ export function AppShell() {
           path="/report"
           element={<FormPage subject="Player report"><ReportPlayerPage /></FormPage>}
         />
+        <Route path="/shop" element={<ShopPage />} />
         <Route path="/reset-password" element={<ResetPasswordPage />} />
         <Route path="/?/:page" element={<RedirectHandler />} />
       </Routes>

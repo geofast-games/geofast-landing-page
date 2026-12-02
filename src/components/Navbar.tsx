@@ -12,7 +12,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { buttonVariants } from "./ui/button";
-import { Menu } from "lucide-react";
+import { Menu, ShoppingBag } from "lucide-react";
 import { LogoIcon } from "./Icons";
 import { DownloadMenu } from "./DownloadMenu";
 
@@ -35,6 +35,19 @@ const routeList: RouteProps[] = [
     label: "Contact",
   },
 ];
+
+// The web shop's place in the menu: highlighted, next to the download
+// button, leading to the /shop page that explains the Player Code.
+const ShopButton = ({ className = "", onClick }: { className?: string; onClick?: () => void }) => (
+  <a
+    href="/shop"
+    onClick={onClick}
+    className={`${buttonVariants({ variant: "outline" })} gap-2 border-primary text-[17px] font-semibold text-primary hover:text-primary ${className}`}
+  >
+    <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+    Shop
+  </a>
+);
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
@@ -82,6 +95,10 @@ export const Navbar = () => {
                     align="center"
                     onNavigate={() => setIsOpen(false)}
                   />
+                  <ShopButton
+                    className="w-full"
+                    onClick={() => setIsOpen(false)}
+                  />
                   {routeList.map(({ href, label }: RouteProps) => (
                     <a
                       rel="noreferrer noopener"
@@ -115,6 +132,7 @@ export const Navbar = () => {
           </nav>
 
           <div className="hidden md:flex gap-2">
+            <ShopButton />
             <DownloadMenu campaign="navbar" scaleOnHover />
           </div>
         </NavigationMenuList>

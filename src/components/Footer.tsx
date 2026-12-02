@@ -72,6 +72,14 @@ export const Footer = () => {
           <h3 className="font-bold text-lg">Battle of Nations</h3>
           <div>
             <Link
+              to="/shop"
+              className="opacity-60 hover:opacity-100"
+            >
+              Web shop
+            </Link>
+          </div>
+          <div>
+            <Link
               to="/feedback"
               className="opacity-60 hover:opacity-100"
             >
