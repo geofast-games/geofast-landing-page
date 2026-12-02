@@ -13,7 +13,7 @@ export const en: PrivacyContent = {
     "What data Geofast: Battle of Nations collects, how it is used, who it is shared with, and how to request deletion.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacy Policy",
-  lastUpdated: "Last updated: November 25, 2026",
+  lastUpdated: "Last updated: December 2, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   legalBasisLabel: "Legal basis:",
@@ -37,7 +37,7 @@ export const en: PrivacyContent = {
         },
         {
           type: "p",
-          text: "This policy covers the game on iOS and Android and the website geofastgames.com. It does not cover Discord, the App Store, Google Play or other services you use alongside the game; those have their own policies, linked where they come up.",
+          text: "This policy covers the game on iOS and Android, the website geofastgames.com, and what we do with your data when you buy on the Geofast web shop. It does not cover Discord, the App Store, Google Play, Xsolla (which runs the web shop and its payment pages) or other services you use alongside the game; those have their own policies, linked where they come up.",
         },
       ],
     },
@@ -70,6 +70,11 @@ export const en: PrivacyContent = {
               "Match records 30 days and first-launch record 90 days, then archived; the device identifier stays with your account; a ban record stays until we lift the ban",
             ],
             [
+              "Web shop orders: Player Code, what was bought, price, currency, country, refund status",
+              "To deliver purchases made on the web shop and help with support",
+              "Until you delete your account",
+            ],
+            [
               "Push notification token",
               "To send notifications you can switch off",
               "Until the token stops working (for example after you uninstall) or you delete your account",
@@ -92,7 +97,7 @@ export const en: PrivacyContent = {
           items: [
             "Chat is not private. Messages are kept for up to 15 days (battle chat) or 90 days (other chat) so moderators can review reports, every message passes an automated filter, and when we switch it on, messages are also classified by Google's Gemini service.",
             "We record your IP address and a device identifier when you play, to catch cheating and to make bans stick.",
-            "Our servers are in Frankfurt, Germany. A few providers we use (Google, Apple) process data outside the European Union.",
+            "Our servers are in Frankfurt, Germany. A few providers we use (Google, Apple, Xsolla) process data outside the European Union.",
             "Records that expire from our live database (chat other than battle chat, match records, analytics and more) are archived in Frankfurt rather than destroyed. See how long we keep data.",
           ],
         },
@@ -131,11 +136,29 @@ export const en: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Payments are handled entirely by Google Play or the App Store. We never see your card or bank details. The store tells us what you bought, and we store that confirmation and, for the Battle Pass, the subscription status, so we can deliver items, restore purchases and help with support.",
+          text: "Payments are handled entirely by Google Play, the App Store or, on the web shop, Xsolla (see Web shop purchases). We never see your card or bank details. The store tells us what you bought, and we store that confirmation and, for the Battle Pass, the subscription status, so we can deliver items, restore purchases and help with support.",
         },
         {
           type: "basis",
           text: "performance of our contract with you. Purchase records that we must keep for accounting are kept under our legal obligations.",
+        },
+      ],
+    },
+    {
+      id: "webshop",
+      title: "Web shop purchases",
+      blocks: [
+        {
+          type: "p",
+          text: "On the Geofast web shop, run by Xsolla, you enter a Player Code instead of logging in. Xsolla sends us the code, and we answer whether it belongs to an account and, if so, with that account's username, which the web shop shows so the buyer can check it. This also happens when someone buys for you: anyone who has your Player Code can see your username, as other players already can in the game.",
+        },
+        {
+          type: "p",
+          text: "Xsolla sells these purchases and handles the payment as an independent controller, under its own [privacy policy](https://xsolla.com/privacypolicy). We never see your card or bank details. After a payment, Xsolla tells us the Player Code, what was bought, the price, currency and country, the order and transaction numbers, and later whether the payment was refunded. Its messages also contain the buyer's email address, IP address and postal code; we do not keep those. We keep the order record with the account it was delivered to, so we can deliver the purchase, help with support and handle refunds.",
+        },
+        {
+          type: "basis",
+          text: "performance of our contract with you (delivering what you bought); for a purchase someone made for you, our legitimate interest in delivering it to your account.",
         },
       ],
     },
@@ -316,6 +339,11 @@ export const en: PrivacyContent = {
               "Sign-in, payments, subscriptions and crash reports",
               "Under their own policies",
             ],
+            [
+              "Xsolla",
+              "Seller and payment processor of the Geofast web shop, as an independent controller; receives the username for a Player Code entered there",
+              "United States and other countries, under its own policy",
+            ],
           ],
         },
         {
@@ -342,7 +370,7 @@ export const en: PrivacyContent = {
           type: "table",
           head: ["Data", "Kept for"],
           rows: [
-            ["Account, progress, inventory, friends, purchase confirmations", "Until you delete your account"],
+            ["Account, progress, inventory, friends, purchase confirmations, web shop orders", "Until you delete your account"],
             [
               "Chat violation and mute history, collusion penalty history",
               "Life of the account (the mutes themselves are temporary)",
@@ -426,7 +454,7 @@ export const en: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* is not directed at children under 13, and we do not knowingly collect personal data from them. In Belgium, 13 is the age from which you can consent to online services yourself. The game carries an age rating in each store that reflects its online chat and optional purchases; parents can use the parental controls of Google Play and the App Store to restrict purchases and which apps a child can install.",
+          text: "*Geofast: Battle of Nations* is not directed at children under 13, and we do not knowingly collect personal data from them. In Belgium, 13 is the age from which you can consent to online services yourself. The game carries an age rating in each store that reflects its online chat and optional purchases; parents can use the parental controls of Google Play and the App Store to restrict purchases and which apps a child can install. Those controls do not cover the Geofast web shop, where anyone who knows a Player Code can buy for that account.",
         },
         {
           type: "p",
@@ -450,7 +478,7 @@ export const en: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "geofastgames.com sets no cookies and uses no tracking or analytics scripts. Three things do leave your browser when you visit: the page font is loaded from Google Fonts, so Google sees your IP address; the Discord member count is fetched from Discord's public API; and the live statistics come from our own server. Links to the app stores carry a campaign tag so we can see that a download came from this site, which identifies the site, not you.",
+          text: "geofastgames.com sets no cookies and uses no tracking or analytics scripts. Three things do leave your browser when you visit: the page font is loaded from Google Fonts, so Google sees your IP address; the Discord member count is fetched from Discord's public API; and the live statistics come from our own server. Links to the app stores carry a campaign tag so we can see that a download came from this site, which identifies the site, not you. The web shop at shop.geofastgames.com is run by Xsolla and is not covered by this paragraph: Xsolla's privacy and cookie policies apply there.",
         },
         {
           type: "p",
