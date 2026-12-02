@@ -22,7 +22,7 @@ export const zhHant: DataDeletionContent = {
     "如何在遊戲內或透過電子郵件刪除您的 Geofast: Battle of Nations 帳戶和個人資料，哪些內容會被刪除，哪些會被保留，以及需要多長時間。",
   gameName: "Geofast: Battle of Nations",
   docName: "資料刪除請求",
-  lastUpdated: "最後更新：2026年9月25日",
+  lastUpdated: "最後更新：2026年12月2日",
   sectionsLabel: "章節",
   languageLabel: "語言",
   contact: {
@@ -72,7 +72,7 @@ export const zhHant: DataDeletionContent = {
           type: "ul",
           items: [
             "**請先取消您的戰鬥通行證。**訂閱是您與應用程式商店之間的契約，刪除帳戶並不會取消訂閱。請在Google Play或App Store的訂閱設定中取消，否則它會繼續續訂。",
-            "**不予任何退款。**虛擬貨幣、物品和未使用的訂閱時間隨帳戶一同終止，詳見我們的[服務條款](/termsofservice)。",
+            "**不予任何退款。**虛擬貨幣、物品和透過訂閱或網頁商店獲得的未使用戰鬥通行證時間隨帳戶一同終止，詳見我們的[服務條款](/termsofservice)。",
             "**無法復原。**沒有寬限期，也沒有可用於還原的備份。",
             "**適用於每一部裝置。**帳戶會從其連結過的每一部裝置上消失，而不僅僅是您執行刪除的那部裝置。",
           ],
@@ -136,7 +136,7 @@ export const zhHant: DataDeletionContent = {
             "會計法律要求我們保存的購買紀錄，保留期限以該法律規定為準。",
             "不再能識別您身分的統計資料，例如某一天進行的戰鬥數量。",
             "在刪除之前已從線上資料庫轉入我們歸檔的紀錄，詳見隱私政策中的[我們保留資料多久](/privacy#retention)。",
-            "應用程式商店、Google AdMob或Discord依據其各自政策持有的資料。這些不由我們控制；如需移除，請聯絡它們。",
+            "應用程式商店、Xsolla（網頁商店）、Google AdMob或Discord依據其各自政策持有的資料。這些不由我們控制；如需移除，請聯絡它們。",
           ],
         },
         {

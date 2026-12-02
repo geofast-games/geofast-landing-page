@@ -20,7 +20,7 @@ export const zhHans: DataDeletionContent = {
     "如何在游戏内或通过电子邮件删除您的 Geofast: Battle of Nations 账户和个人数据，哪些内容会被删除，哪些会被保留，以及需要多长时间。",
   gameName: "Geofast: Battle of Nations",
   docName: "数据删除请求",
-  lastUpdated: "最后更新：2026年9月25日",
+  lastUpdated: "最后更新：2026年12月2日",
   sectionsLabel: "章节",
   languageLabel: "语言",
   contact: {
@@ -70,7 +70,7 @@ export const zhHans: DataDeletionContent = {
           type: "ul",
           items: [
             "**请先取消您的战斗通行证。**订阅是您与应用商店之间的合约，删除账户并不会取消订阅。请在Google Play或App Store的订阅设置中取消，否则它会继续续订。",
-            "**不予任何退款。**虚拟货币、物品和未使用的订阅时间随账户一同终止，详见我们的[服务条款](/termsofservice)。",
+            "**不予任何退款。**虚拟货币、物品和通过订阅或网页商店获得的未使用战斗通行证时间随账户一同终止，详见我们的[服务条款](/termsofservice)。",
             "**无法撤销。**没有宽限期，也没有可用于恢复的备份。",
             "**适用于每一台设备。**账户会从其关联过的每一台设备上消失，而不仅仅是您执行删除的那台设备。",
           ],
@@ -134,7 +134,7 @@ export const zhHans: DataDeletionContent = {
             "会计法律要求我们保存的购买记录，保留期限以该法律规定为准。",
             "不再能识别您身份的统计数据，例如某一天进行的战斗数量。",
             "在删除之前已从在线数据库转入我们归档的记录，详见隐私政策中的[我们保留数据多久](/privacy#retention)。",
-            "应用商店、Google AdMob或Discord依据其各自政策持有的数据。这些不由我们控制；如需移除，请联系它们。",
+            "应用商店、Xsolla（网页商店）、Google AdMob或Discord依据其各自政策持有的数据。这些不由我们控制；如需移除，请联系它们。",
           ],
         },
         {

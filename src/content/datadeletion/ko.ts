@@ -19,7 +19,7 @@ export const ko: DataDeletionContent = {
     "Geofast: Battle of Nations 계정과 개인정보를 게임 내에서 또는 이메일로 삭제하는 방법, 삭제되는 항목, 유지되는 항목, 소요 기간을 안내합니다.",
   gameName: "Geofast: Battle of Nations",
   docName: "데이터 삭제 요청",
-  lastUpdated: "최종 업데이트: 2026년 9월 25일",
+  lastUpdated: "최종 업데이트: 2026년 12월 2일",
   sectionsLabel: "항목",
   languageLabel: "언어",
   contact: {
@@ -69,7 +69,7 @@ export const ko: DataDeletionContent = {
           type: "ul",
           items: [
             "**먼저 배틀 패스를 해지하세요.** 구독은 앱 스토어와의 계약이며, 계정을 삭제해도 해지되지 않습니다. Google Play 또는 App Store의 구독 설정에서 해지하지 않으면 계속 갱신됩니다.",
-            "**환불되는 것은 없습니다.** 가상 화폐, 아이템, 남은 구독 기간은 [서비스 이용약관](/termsofservice)에 명시된 대로 계정과 함께 종료됩니다.",
+            "**환불되는 것은 없습니다.** 가상 화폐, 아이템, 구독 또는 웹 상점으로 얻은 남은 배틀 패스 기간은 [서비스 이용약관](/termsofservice)에 명시된 대로 계정과 함께 종료됩니다.",
             "**되돌릴 수 없습니다.** 유예 기간도 없고, 복원할 백업도 없습니다.",
             "**모든 기기에 적용됩니다.** 계정은 삭제한 기기뿐 아니라 연결되어 있던 모든 기기에서 사라집니다.",
           ],
@@ -133,7 +133,7 @@ export const ko: DataDeletionContent = {
             "회계 관련 법률이 보존을 요구하는 구매 기록. 해당 법률이 정한 기간 동안 보관합니다.",
             "특정 날짜에 진행된 전투 수와 같이 더 이상 귀하를 식별하지 않는 통계.",
             "삭제 전에 이미 실시간 데이터베이스를 떠나 아카이브로 이동한 기록. 개인정보 처리방침의 [데이터 보관 기간](/privacy#retention)에 설명되어 있습니다.",
-            "앱 스토어, Google AdMob, Discord가 각자의 방침에 따라 보유하는 데이터. 저희가 통제할 수 없으므로, 삭제를 원하시면 해당 업체에 문의하세요.",
+            "앱 스토어, Xsolla(웹 상점), Google AdMob, Discord가 각자의 방침에 따라 보유하는 데이터. 저희가 통제할 수 없으므로, 삭제를 원하시면 해당 업체에 문의하세요.",
           ],
         },
         {
