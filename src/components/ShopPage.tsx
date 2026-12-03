@@ -14,6 +14,7 @@ import { buttonVariants } from "./ui/button";
 import { Reveal } from "./Reveal";
 import { SHOP_URL, diamondPacks, passPerks } from "@/content/shop";
 import battlePassCard from "../assets/shop/battle_pass_card.webp";
+import heroBag from "../assets/shop/diamonds_bag_600.webp";
 
 const DISCORD_URL = "https://discord.gg/czV5cM8rux";
 
@@ -101,13 +102,11 @@ export default function ShopPage() {
                 </a>
               </div>
             </Reveal>
-            {/* The game's own art carries the hero: the Bag of Diamonds and the Battle Pass card. */}
-            <div className="relative mx-auto h-64 w-72 sm:h-80 sm:w-96" aria-hidden="true">
-              <div className="absolute inset-6 rounded-full bg-brand/20 blur-3xl" />
-              <img src={diamondPacks.find((p) => p.name === "Bag of Diamonds")!.image} alt="" width={320} height={320}
-                className="absolute left-0 top-0 h-56 w-56 object-contain drop-shadow-2xl sm:h-72 sm:w-72" />
-              <img src={battlePassCard} alt="" width={200} height={200}
-                className="absolute bottom-0 right-0 h-40 w-40 rotate-6 object-contain drop-shadow-2xl sm:h-48 sm:w-48" />
+            {/* The hero art: the Bag of Diamonds, from the 600 px master so it stays sharp. */}
+            <div className="relative mx-auto flex h-56 w-56 items-center justify-center sm:h-64 sm:w-64" aria-hidden="true">
+              <div className="absolute inset-4 rounded-full bg-brand/20 blur-3xl" />
+              <img src={heroBag} alt="" width={600} height={600}
+                className="relative h-44 w-44 object-contain drop-shadow-2xl sm:h-52 sm:w-52" />
             </div>
           </div>
           <div className="mx-auto mt-14 grid max-w-4xl gap-4 sm:grid-cols-3">
