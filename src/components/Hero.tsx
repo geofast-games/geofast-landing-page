@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { ChevronRight, Star } from "lucide-react";
 import playstoreBadge from "../assets/playstore_badge.svg";
 import appstoreBadge from "../assets/appstore_badge.svg";
@@ -125,6 +126,13 @@ export const Hero = () => {
               <StoreRatingLine store="play" />
             </div>
           </div>
+          {/* For players who already have the game: the way to the Geofast Shop. */}
+          <p className="text-center text-sm text-muted-foreground sm:text-left">
+            Already playing?{" "}
+            <Link to="/shop" className="font-medium text-primary underline-offset-4 hover:underline">
+              Get diamonds in the Geofast Shop →
+            </Link>
+          </p>
         </div>
       </Reveal>
 

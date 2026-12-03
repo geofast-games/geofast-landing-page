@@ -42,10 +42,10 @@ function Home() {
       <Hero />
       <GameShowcase />
       <LiveStats />
-      <ShopSection />
       <Reviews />
       <DiscordCommunity />
       <About />
+      <ShopSection />
       <Contact />
       <ScrollToTop />
     </>

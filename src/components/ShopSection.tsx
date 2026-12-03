@@ -13,13 +13,14 @@ export const ShopSection = () => (
     <div className="container py-24 sm:py-28">
       <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
         <Reveal>
-          <p className="mb-3 text-sm font-medium uppercase tracking-widest text-brand">Geofast Shop</p>
-          <h2 className="text-3xl font-bold md:text-4xl">
-            Get diamonds and the <span className="text-brand">Battle Pass</span> on the web
+          <h2 className="text-4xl font-bold md:text-5xl">
+            Geofast <span className="text-brand">Shop</span>
           </h2>
-          <p className="pt-4 text-xl text-ink-muted">
-            The official Geofast Shop: local payment methods, your own currency, and everything
-            delivered straight to your game account with your Player Code.
+          <p className="pt-4 text-xl text-ink-muted">Pay your way for diamonds and the Battle Pass.</p>
+          {/* The server pays a live event's diamond bonus on web packs as on store packs. */}
+          <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-ink-surface px-4 py-2 text-sm font-semibold text-cream">
+            <span className="rounded-full bg-brand px-2 py-0.5 text-xs font-extrabold text-ink">+%</span>
+            Event bonuses apply here too
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <OpenShopButton />
