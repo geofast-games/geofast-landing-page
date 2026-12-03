@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import {
   ExternalLink,
   ShieldCheck,
-  Globe2,
+  Wallet,
   Zap,
   UserRound,
   Copy,
@@ -32,8 +32,8 @@ export const OpenShopButton = ({ className = "" }: { className?: string }) => (
 
 const promises = [
   { icon: ShieldCheck, title: "Official", text: "Run for Geofast Games by Xsolla, its payment partner." },
-  { icon: Globe2, title: "Pay your way", text: "Cards, wallets and local payment methods, in your own currency." },
-  { icon: Zap, title: "Straight to your account", text: "Usually there within a few minutes." },
+  { icon: Wallet, title: "No card? No problem", text: "Pay with wallets, mobile credit or local methods, in your own currency." },
+  { icon: Zap, title: "Instant delivery", text: "Arrives the moment your payment clears." },
 ];
 
 const steps = [
