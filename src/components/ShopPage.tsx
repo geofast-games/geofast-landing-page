@@ -90,7 +90,7 @@ export default function ShopPage() {
                 Geofast <span className="text-brand">Shop</span>
               </h1>
               <p className="pt-4 text-xl text-ink-muted">
-                Diamonds and the Battle Pass for Geofast: Battle of Nations.
+                Pay the way you prefer for diamonds and the Battle Pass in Geofast: Battle of Nations.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
                 <OpenShopButton />
