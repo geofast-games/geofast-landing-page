@@ -33,7 +33,7 @@ export const OpenShopButton = ({ className = "" }: { className?: string }) => (
 
 const promises = [
   { icon: ShieldCheck, title: "Official", text: "Run for Geofast Games by Xsolla, its payment partner." },
-  { icon: Wallet, title: "Pay how you like", text: "Wide choice of payment methods, including your local ones, in your own currency." },
+  { icon: Wallet, title: "Lots of payment methods", text: "Cards, e-wallets, mobile credit, bank transfer and local methods, in your own currency." },
   { icon: Zap, title: "Instant delivery", text: "Arrives the moment your payment clears." },
 ];
 
