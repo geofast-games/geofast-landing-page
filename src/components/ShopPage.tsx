@@ -106,7 +106,7 @@ export default function ShopPage() {
                 className="relative h-44 w-44 object-contain drop-shadow-2xl sm:h-52 sm:w-52" />
             </div>
           </div>
-          <div className="mx-auto mt-14 grid max-w-4xl gap-4 sm:grid-cols-3">
+          <div className="mx-auto mt-14 grid max-w-5xl gap-4 sm:grid-cols-3">
             {promises.map(({ icon: Icon, title, text }) => (
               <div key={title} className="rounded-xl bg-ink-surface p-5 text-left">
                 <Icon className="mb-2 h-6 w-6 text-brand" aria-hidden="true" />
