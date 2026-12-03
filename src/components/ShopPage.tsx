@@ -9,7 +9,6 @@ import {
   CreditCard,
   Gift,
   MessageCircleQuestion,
-  Sparkles,
 } from "lucide-react";
 import { buttonVariants } from "./ui/button";
 import { Reveal } from "./Reveal";
@@ -83,24 +82,34 @@ export default function ShopPage() {
     <>
       {/* Hero */}
       <section className="bg-ink text-cream">
-        <div className="container py-20 sm:py-28 text-center">
-          <Reveal className="mx-auto max-w-3xl">
-            <p className="mb-3 text-sm font-medium uppercase tracking-widest text-brand">
-              Geofast Shop
-            </p>
-            <h1 className="text-4xl font-bold md:text-5xl">
-              Diamonds and the <span className="text-brand">Battle Pass</span>, your way
-            </h1>
-            <p className="pt-5 text-xl text-ink-muted">
-              The official Geofast Shop: no login, just your Player Code and the payment method you prefer.
-            </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <OpenShopButton />
-              <a href="#how" className={`${buttonVariants({ size: "lg", variant: "outline" })} text-base text-foreground`}>
-                How it works
-              </a>
+        <div className="container py-16 sm:py-24">
+          <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
+            <Reveal className="text-center md:text-left">
+              <p className="mb-3 text-sm font-medium uppercase tracking-widest text-brand">
+                Geofast Shop
+              </p>
+              <h1 className="text-4xl font-bold leading-tight md:text-6xl">
+                Diamonds &amp; <span className="text-brand">Battle Pass</span>
+              </h1>
+              <p className="pt-4 text-xl text-ink-muted">
+                No login. Just your Player Code.
+              </p>
+              <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
+                <OpenShopButton />
+                <a href="#how" className={`${buttonVariants({ size: "lg", variant: "outline" })} text-base text-foreground`}>
+                  How it works
+                </a>
+              </div>
+            </Reveal>
+            {/* The game's own art carries the hero: the biggest pack and the Battle Pass card. */}
+            <div className="relative mx-auto h-64 w-72 sm:h-80 sm:w-96" aria-hidden="true">
+              <div className="absolute inset-6 rounded-full bg-brand/20 blur-3xl" />
+              <img src={diamondPacks[diamondPacks.length - 1].image} alt="" width={320} height={320}
+                className="absolute left-0 top-0 h-56 w-56 object-contain drop-shadow-2xl sm:h-72 sm:w-72" />
+              <img src={battlePassCard} alt="" width={200} height={200}
+                className="absolute bottom-0 right-0 h-40 w-40 rotate-6 object-contain drop-shadow-2xl sm:h-48 sm:w-48" />
             </div>
-          </Reveal>
+          </div>
           <div className="mx-auto mt-14 grid max-w-4xl gap-4 sm:grid-cols-3">
             {promises.map(({ icon: Icon, title, text }) => (
               <div key={title} className="rounded-xl bg-ink-surface p-5 text-left">
@@ -120,29 +129,14 @@ export default function ShopPage() {
           <p className="pt-3 text-lg text-muted-foreground">
             The same diamond packs as in the game. The shop shows each price in your currency.
           </p>
+          {/* The server pays a live event's diamond bonus on web packs as on store packs. */}
+          <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-semibold text-cream">
+            <span className="rounded-full bg-brand px-2 py-0.5 text-xs font-extrabold text-ink">+%</span>
+            Event bonuses apply here too
+          </p>
         </Reveal>
 
-        {/* Event bonuses count here too: the server pays a live event's diamond bonus on web packs
-            exactly as on store packs, decided by when the payment was made. */}
-        <div className="mx-auto mt-10 flex max-w-5xl items-center gap-4 rounded-xl border-2 border-brand bg-ink p-5 text-cream sm:gap-6 sm:p-6">
-          <div
-            className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-brand text-2xl font-extrabold text-ink sm:h-20 sm:w-20 sm:text-3xl"
-            aria-hidden="true"
-          >
-            +%
-          </div>
-          <div className="text-left">
-            <p className="flex items-center gap-2 text-lg font-bold sm:text-xl">
-              <Sparkles className="h-5 w-5 text-brand" aria-hidden="true" />
-              Event bonuses count here too
-            </p>
-            <p className="mt-1 text-ink-muted">
-              When the game runs a diamond bonus event, every pack you buy here gets the same extra diamonds.
-            </p>
-          </div>
-        </div>
-
-        <div className="mx-auto mt-6 grid max-w-5xl grid-cols-2 gap-4 sm:grid-cols-3">
+        <div className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-4 sm:grid-cols-3">
           {diamondPacks.map(({ name, amount, image }) => (
             <div key={name} className="flex flex-col items-center rounded-xl border border-border bg-card p-4 text-center">
               <img src={image} alt="" loading="lazy" width={160} height={160} className="h-28 w-28 object-contain sm:h-36 sm:w-36" />
