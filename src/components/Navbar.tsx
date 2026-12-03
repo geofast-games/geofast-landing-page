@@ -66,8 +66,9 @@ export const Navbar = () => {
             </a>
           </NavigationMenuItem>
 
-          {/* mobile */}
-          <span className="flex md:hidden">
+          {/* mobile: the Shop stays one tap away next to the menu, as on desktop */}
+          <span className="flex items-center gap-1 md:hidden">
+            <ShopButton className="h-9 px-3 text-sm" />
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger className="px-2">
                 {/* The label sits next to the icon, not inside it: a <span>
