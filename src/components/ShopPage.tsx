@@ -32,7 +32,7 @@ export const OpenShopButton = ({ className = "" }: { className?: string }) => (
 );
 
 const promises = [
-  { icon: ShieldCheck, title: "Official", text: "The only place to buy outside the app." },
+  { icon: ShieldCheck, title: "Official", text: "The only place to buy outside the app, with secure payments by Xsolla." },
   { icon: Wallet, title: "Lots of payment methods", text: "Cards, e-wallets, mobile credit, bank transfer and local methods, in your own currency." },
   { icon: Zap, title: "Instant delivery", text: "Arrives the moment your payment clears." },
 ];
