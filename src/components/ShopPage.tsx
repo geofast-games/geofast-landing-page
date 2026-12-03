@@ -92,7 +92,7 @@ export default function ShopPage() {
                 Diamonds &amp; <span className="text-brand">Battle Pass</span>
               </h1>
               <p className="pt-4 text-xl text-ink-muted">
-                No login. Just your Player Code.
+                Pay with your favourite method, in just a few taps.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
                 <OpenShopButton />
