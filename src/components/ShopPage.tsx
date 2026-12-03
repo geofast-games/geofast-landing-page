@@ -49,8 +49,8 @@ const steps = [
   },
   {
     icon: CreditCard,
-    title: "Pay, then play",
-    text: "Diamonds and the Battle Pass arrive in that account. If you do not see them, restart the game.",
+    title: "Pay, then claim",
+    text: "The Battle Pass starts at once. Diamonds wait in the game: open Rewards and tap Claim on each pack.",
   },
 ];
 
@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     q: "My purchase did not arrive",
-    a: "Restart the game first. Still missing? Contact Geofast Games on Discord or by email, with your Player Code and the order number from Xsolla's receipt email.",
+    a: "Diamonds wait in the game's Rewards until you tap Claim, so open Rewards first. Not there? Restart the game and check you are logged in to the account whose Player Code you entered. Still missing? Contact Geofast Games on Discord or by email, with your Player Code and the order number from Xsolla's receipt email.",
   },
   {
     q: "Refunds",
