@@ -131,7 +131,7 @@ export const Hero = () => {
           <div className="flex justify-center pt-2 sm:justify-start">
             <Link to="/shop" className={livePillClass}>
               <ShoppingBag className="h-4 w-4" aria-hidden="true" />
-              Already playing? Get diamonds in the Geofast Shop
+              Get diamonds and the Battle Pass in the Geofast Shop
               <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </div>
