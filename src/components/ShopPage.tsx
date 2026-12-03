@@ -230,15 +230,6 @@ export default function ShopPage() {
           </div>
         </Reveal>
       </section>
-
-      <section className="bg-ink text-cream">
-        <div className="container py-16 text-center">
-          <p className="text-2xl font-bold">Ready?</p>
-          <div className="mt-6">
-            <OpenShopButton />
-          </div>
-        </div>
-      </section>
     </>
   );
 }
