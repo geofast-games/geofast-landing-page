@@ -86,14 +86,11 @@ export default function ShopPage() {
         <div className="container py-16 sm:py-24">
           <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-2">
             <Reveal className="text-center md:text-left">
-              <p className="mb-3 text-sm font-medium uppercase tracking-widest text-brand">
-                Geofast Shop
-              </p>
-              <h1 className="text-4xl font-bold leading-tight md:text-6xl">
-                Diamonds &amp; <span className="text-brand">Battle Pass</span>
+              <h1 className="text-5xl font-bold leading-tight md:text-6xl">
+                Geofast <span className="text-brand">Shop</span>
               </h1>
               <p className="pt-4 text-xl text-ink-muted">
-                The official shop of Geofast: Battle of Nations. Secure payments by Xsolla.
+                Diamonds and the Battle Pass for Geofast: Battle of Nations. The official shop, with secure payments by Xsolla.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
                 <OpenShopButton />
