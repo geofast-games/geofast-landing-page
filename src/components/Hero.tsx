@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ChevronRight, Star } from "lucide-react";
+import { ChevronRight, ShoppingBag, Star } from "lucide-react";
 import playstoreBadge from "../assets/playstore_badge.svg";
 import appstoreBadge from "../assets/appstore_badge.svg";
 import heroShot from "../assets/hero_shot.webp";
@@ -126,13 +126,15 @@ export const Hero = () => {
               <StoreRatingLine store="play" />
             </div>
           </div>
-          {/* For players who already have the game: the way to the Geofast Shop. */}
-          <p className="text-center text-sm text-muted-foreground sm:text-left">
-            Already playing?{" "}
-            <Link to="/shop" className="font-medium text-primary underline-offset-4 hover:underline">
-              Get diamonds in the Geofast Shop →
+          {/* For players who already have the game: the way to the Geofast Shop,
+              in the same pill as the live battles line above. */}
+          <div className="flex justify-center pt-2 sm:justify-start">
+            <Link to="/shop" className={livePillClass}>
+              <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+              Already playing? Get diamonds in the Geofast Shop
+              <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
-          </p>
+          </div>
         </div>
       </Reveal>
 

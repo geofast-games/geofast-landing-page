@@ -28,7 +28,7 @@ export const ShopSection = () => (
               to="/shop"
               className={`${buttonVariants({ size: "lg", variant: "outline" })} text-base text-foreground`}
             >
-              How it works
+              Learn more
             </Link>
           </div>
         </Reveal>
