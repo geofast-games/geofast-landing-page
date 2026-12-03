@@ -162,7 +162,7 @@ export default function ShopPage() {
       </section>
 
       {/* How it works */}
-      <section id="how" className="bg-muted/40">
+      <section id="how">
         <div className="container py-20 sm:py-24">
           <Reveal className="mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-bold md:text-4xl">How it works</h2>
