@@ -61,8 +61,8 @@ const faqs = [
     a: "Yes. Xsolla runs the Geofast Shop for Geofast Games and is the seller of these purchases: it handles the payment, taxes and refunds. Geofast Games never sees your card or bank details. The only official places to buy diamonds and the Battle Pass are this shop, Google Play and the App Store; items bought through resellers can be removed.",
   },
   {
-    q: "How is the Battle Pass different here?",
-    a: "In the shop the Battle Pass is a one-time pass for 30 days. It never renews and you are never charged again. Each purchase adds 30 days. If you already have a Battle Pass subscription from Google Play or the App Store, the 30 days wait and start when that subscription ends.",
+    q: "How is the Battle Pass in the Geofast Shop different from the app?",
+    a: "In the app the Battle Pass is a monthly subscription. In the Geofast Shop it is a one-time pass for 30 days: it never renews and you are never charged again. Each purchase adds 30 days. If you already have a Battle Pass subscription from Google Play or the App Store, the 30 days wait and start when that subscription ends.",
   },
   {
     q: "Can I buy for a friend?",
