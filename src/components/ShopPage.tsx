@@ -9,6 +9,7 @@ import {
   CreditCard,
   Gift,
   MessageCircleQuestion,
+  Sparkles,
 } from "lucide-react";
 import { buttonVariants } from "./ui/button";
 import { Reveal } from "./Reveal";
@@ -88,11 +89,10 @@ export default function ShopPage() {
               Geofast Shop
             </p>
             <h1 className="text-4xl font-bold md:text-5xl">
-              Diamonds and the <span className="text-brand">Battle Pass</span>, outside the app stores
+              Diamonds and the <span className="text-brand">Battle Pass</span>, your way
             </h1>
             <p className="pt-5 text-xl text-ink-muted">
-              The official Geofast Shop. Pay with the methods you use, in your own currency, and
-              everything lands in your game account. No login: just your Player Code.
+              The official Geofast Shop: no login, just your Player Code and the payment method you prefer.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <OpenShopButton />
@@ -121,7 +121,28 @@ export default function ShopPage() {
             The same diamond packs as in the game. The shop shows each price in your currency.
           </p>
         </Reveal>
-        <div className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-4 sm:grid-cols-3">
+
+        {/* Event bonuses count here too: the server pays a live event's diamond bonus on web packs
+            exactly as on store packs, decided by when the payment was made. */}
+        <div className="mx-auto mt-10 flex max-w-5xl items-center gap-4 rounded-xl border-2 border-brand bg-ink p-5 text-cream sm:gap-6 sm:p-6">
+          <div
+            className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-brand text-2xl font-extrabold text-ink sm:h-20 sm:w-20 sm:text-3xl"
+            aria-hidden="true"
+          >
+            +%
+          </div>
+          <div className="text-left">
+            <p className="flex items-center gap-2 text-lg font-bold sm:text-xl">
+              <Sparkles className="h-5 w-5 text-brand" aria-hidden="true" />
+              Event bonuses count here too
+            </p>
+            <p className="mt-1 text-ink-muted">
+              When the game runs a diamond bonus event, every pack you buy here gets the same extra diamonds.
+            </p>
+          </div>
+        </div>
+
+        <div className="mx-auto mt-6 grid max-w-5xl grid-cols-2 gap-4 sm:grid-cols-3">
           {diamondPacks.map(({ name, amount, image }) => (
             <div key={name} className="flex flex-col items-center rounded-xl border border-border bg-card p-4 text-center">
               <img src={image} alt="" loading="lazy" width={160} height={160} className="h-28 w-28 object-contain sm:h-36 sm:w-36" />
