@@ -92,7 +92,7 @@ export default function ShopPage() {
                 Diamonds &amp; <span className="text-brand">Battle Pass</span>
               </h1>
               <p className="pt-4 text-xl text-ink-muted">
-                Your payment method. Done in seconds.
+                The official shop of Geofast: Battle of Nations. Secure payments by Xsolla.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
                 <OpenShopButton />
@@ -101,10 +101,10 @@ export default function ShopPage() {
                 </a>
               </div>
             </Reveal>
-            {/* The game's own art carries the hero: the biggest pack and the Battle Pass card. */}
+            {/* The game's own art carries the hero: the Bag of Diamonds and the Battle Pass card. */}
             <div className="relative mx-auto h-64 w-72 sm:h-80 sm:w-96" aria-hidden="true">
               <div className="absolute inset-6 rounded-full bg-brand/20 blur-3xl" />
-              <img src={diamondPacks[diamondPacks.length - 1].image} alt="" width={320} height={320}
+              <img src={diamondPacks.find((p) => p.name === "Bag of Diamonds")!.image} alt="" width={320} height={320}
                 className="absolute left-0 top-0 h-56 w-56 object-contain drop-shadow-2xl sm:h-72 sm:w-72" />
               <img src={battlePassCard} alt="" width={200} height={200}
                 className="absolute bottom-0 right-0 h-40 w-40 rotate-6 object-contain drop-shadow-2xl sm:h-48 sm:w-48" />
