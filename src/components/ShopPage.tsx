@@ -92,7 +92,7 @@ export default function ShopPage() {
                 Diamonds &amp; <span className="text-brand">Battle Pass</span>
               </h1>
               <p className="pt-4 text-xl text-ink-muted">
-                Your payment method, your currency. Done in seconds.
+                Your payment method. Done in seconds.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
                 <OpenShopButton />
