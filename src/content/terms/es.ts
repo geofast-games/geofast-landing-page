@@ -23,7 +23,7 @@ export const es: TermsContent = {
     "Las reglas para jugar a Geofast: Battle of Nations: cuentas, conducta, moderación y reclamaciones, compras, Pase de Batalla y tienda web, cambios y tus derechos.",
   gameName: "Geofast: Battle of Nations",
   docName: "Condiciones del servicio",
-  lastUpdated: "Última actualización: 2 de diciembre de 2026",
+  lastUpdated: "Última actualización: 4 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   contact: {
@@ -268,7 +268,7 @@ export const es: TermsContent = {
         },
         {
           type: "p",
-          text: "No inicias sesión en la tienda web: introduces un Código de Jugador. Cada cuenta tiene uno, que se muestra en el perfil del jugador en el juego. La tienda web muestra el nombre de usuario de la cuenta a la que pertenece el código; compruébalo antes de pagar. Lo que compras se entrega en esa cuenta, normalmente en pocos minutos. No podemos trasladar una compra a otra cuenta una vez entregada, así que una compra hecha con un Código de Jugador equivocado se queda en esa cuenta.",
+          text: "No inicias sesión en la tienda web: introduces un Código de Jugador. Cada cuenta tiene uno, que se muestra en el perfil del jugador en el juego. La tienda web muestra el nombre de usuario de la cuenta a la que pertenece el código; compruébalo antes de pagar. Lo que compras se entrega en esa cuenta, normalmente en pocos minutos: el Pase de Batalla empieza al instante y los diamantes esperan en la sección «Recompensas» del juego hasta que los reclames. No podemos trasladar una compra a otra cuenta una vez entregada, así que una compra hecha con un Código de Jugador equivocado se queda en esa cuenta.",
         },
         {
           type: "p",

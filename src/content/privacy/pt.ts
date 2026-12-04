@@ -20,7 +20,7 @@ export const pt: PrivacyContent = {
     "Quais dados o Geofast: Battle of Nations coleta, como são usados, com quem são compartilhados e como solicitar a exclusão.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Política de Privacidade",
-  lastUpdated: "Última atualização: 2 de dezembro de 2026",
+  lastUpdated: "Última atualização: 4 de dezembro de 2026",
   sectionsLabel: "Seções",
   languageLabel: "Idioma",
   legalBasisLabel: "Base legal:",
@@ -161,7 +161,7 @@ export const pt: PrivacyContent = {
         },
         {
           type: "p",
-          text: "A Xsolla vende essas compras e processa o pagamento como controladora independente, sob sua própria [política de privacidade](https://xsolla.com/privacypolicy). Nunca vemos os dados do seu cartão ou da sua conta bancária. Após um pagamento, a Xsolla nos informa o Código do Jogador, o que foi comprado, o preço, a moeda e o país, os números do pedido e da transação e, posteriormente, se o pagamento foi reembolsado. As mensagens dela também contêm o endereço de e-mail, o endereço IP e o código postal do comprador; não guardamos esses dados. Guardamos o registro do pedido junto com a conta para a qual ele foi entregue, para poder entregar a compra, ajudar no suporte e tratar reembolsos.",
+          text: "A Xsolla vende essas compras e processa o pagamento como controladora independente, sob sua própria [política de privacidade](https://xsolla.com/privacypolicy). Nunca vemos os dados do seu cartão ou da sua conta bancária. Após um pagamento, a Xsolla nos informa o Código do Jogador, o que foi comprado, o preço, a moeda e o país, os números do pedido e da transação e, posteriormente, se o pagamento foi reembolsado. As mensagens dela também contêm o endereço IP e o código postal do comprador; não guardamos esses dados. Guardamos o registro do pedido junto com a conta para a qual ele foi entregue, para poder entregar a compra, ajudar no suporte e tratar reembolsos.",
         },
         {
           type: "basis",

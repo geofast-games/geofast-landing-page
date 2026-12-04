@@ -23,7 +23,7 @@ export const zhHans: PrivacyContent = {
     "Geofast: Battle of Nations 收集哪些数据、如何使用、与谁共享，以及如何申请删除。",
   gameName: "Geofast: Battle of Nations",
   policyName: "隐私政策",
-  lastUpdated: "最后更新：2026年12月2日",
+  lastUpdated: "最后更新：2026年12月4日",
   sectionsLabel: "章节",
   languageLabel: "语言",
   legalBasisLabel: "法律依据：",
@@ -164,7 +164,7 @@ export const zhHans: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla作为独立的数据控制者，依据其自己的[隐私政策](https://xsolla.com/privacypolicy)销售这些购买内容并处理付款。我们永远不会看到您的银行卡或银行信息。付款后，Xsolla会告知我们玩家代码、所购内容、价格、币种和国家、订单号和交易号，之后还会告知付款是否已退款。其消息中还包含购买者的电子邮件地址、IP地址和邮政编码；我们不保留这些信息。我们将订单记录与其发放到的账户一起保留，以便发放所购内容、提供支持并处理退款。",
+          text: "Xsolla作为独立的数据控制者，依据其自己的[隐私政策](https://xsolla.com/privacypolicy)销售这些购买内容并处理付款。我们永远不会看到您的银行卡或银行信息。付款后，Xsolla会告知我们玩家代码、所购内容、价格、币种和国家、订单号和交易号，之后还会告知付款是否已退款。其消息中还包含购买者的IP地址和邮政编码；我们不保留这些信息。我们将订单记录与其发放到的账户一起保留，以便发放所购内容、提供支持并处理退款。",
         },
         {
           type: "basis",

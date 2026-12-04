@@ -20,7 +20,7 @@ export const fi: PrivacyContent = {
     "Mitä tietoja Geofast: Battle of Nations kerää, miten niitä käytetään, kenelle niitä luovutetaan ja miten pyydät niiden poistamista.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Tietosuojakäytäntö",
-  lastUpdated: "Päivitetty viimeksi: 2. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 4. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   legalBasisLabel: "Oikeusperuste:",
@@ -161,7 +161,7 @@ export const fi: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla myy nämä ostokset ja hoitaa maksun itsenäisenä rekisterinpitäjänä oman [tietosuojakäytäntönsä](https://xsolla.com/privacypolicy) mukaisesti. Emme koskaan näe kortti- tai pankkitietojasi. Maksun jälkeen Xsolla kertoo meille Pelaajakoodin, mitä ostettiin, hinnan, valuutan ja maan, tilaus- ja tapahtumanumerot sekä myöhemmin sen, hyvitettiinkö maksu. Sen viesteissä on myös ostajan sähköpostiosoite, IP-osoite ja postinumero; emme säilytä niitä. Säilytämme tilaustietueen sen tilin yhteydessä, jolle ostos toimitettiin, jotta voimme toimittaa ostoksen, auttaa tukiasioissa ja käsitellä hyvitykset.",
+          text: "Xsolla myy nämä ostokset ja hoitaa maksun itsenäisenä rekisterinpitäjänä oman [tietosuojakäytäntönsä](https://xsolla.com/privacypolicy) mukaisesti. Emme koskaan näe kortti- tai pankkitietojasi. Maksun jälkeen Xsolla kertoo meille Pelaajakoodin, mitä ostettiin, hinnan, valuutan ja maan, tilaus- ja tapahtumanumerot sekä myöhemmin sen, hyvitettiinkö maksu. Sen viesteissä on myös ostajan IP-osoite ja postinumero; emme säilytä niitä. Säilytämme tilaustietueen sen tilin yhteydessä, jolle ostos toimitettiin, jotta voimme toimittaa ostoksen, auttaa tukiasioissa ja käsitellä hyvitykset.",
         },
         {
           type: "basis",

@@ -22,7 +22,7 @@ export const pl: TermsContent = {
     "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy, Przepustka Bitewna i sklep internetowy, zmiany oraz Twoje prawa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Regulamin",
-  lastUpdated: "Ostatnia aktualizacja: 2 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 4 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {
@@ -267,7 +267,7 @@ export const pl: TermsContent = {
         },
         {
           type: "p",
-          text: "Nie logujesz się w sklepie internetowym: wpisujesz Kod gracza. Każde konto ma swój kod, widoczny w profilu gracza w grze. Sklep internetowy wyświetla nazwę użytkownika konta, do którego należy kod; sprawdź ją przed zapłatą. To, co kupisz, jest dostarczane na to konto, zwykle w ciągu kilku minut. Po dostarczeniu nie możemy przenieść zakupu na inne konto, więc zakup dokonany dla niewłaściwego Kodu gracza pozostaje na tamtym koncie.",
+          text: "Nie logujesz się w sklepie internetowym: wpisujesz Kod gracza. Każde konto ma swój kod, widoczny w profilu gracza w grze. Sklep internetowy wyświetla nazwę użytkownika konta, do którego należy kod; sprawdź ją przed zapłatą. To, co kupisz, jest dostarczane na to konto, zwykle w ciągu kilku minut: Przepustka Bitewna zaczyna działać od razu, a diamenty czekają w sekcji „Nagrody” w grze, aż je odbierzesz. Po dostarczeniu nie możemy przenieść zakupu na inne konto, więc zakup dokonany dla niewłaściwego Kodu gracza pozostaje na tamtym koncie.",
         },
         {
           type: "p",

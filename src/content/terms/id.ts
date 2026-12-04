@@ -21,7 +21,7 @@ export const id: TermsContent = {
     "Aturan bermain Geofast: Battle of Nations: akun, perilaku, moderasi dan banding, pembelian, Battle Pass, dan toko web, perubahan, serta hak Anda.",
   gameName: "Geofast: Battle of Nations",
   docName: "Ketentuan Layanan",
-  lastUpdated: "Terakhir diperbarui: 2 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 4 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {
@@ -266,7 +266,7 @@ export const id: TermsContent = {
         },
         {
           type: "p",
-          text: "Anda tidak masuk ke akun di toko web: Anda memasukkan Kode Pemain. Setiap akun memiliki satu kode, yang ditampilkan di profil pemain di dalam gim. Toko web menampilkan nama pengguna akun pemilik kode tersebut; periksalah sebelum Anda membayar. Apa yang Anda beli diserahkan ke akun tersebut, biasanya dalam beberapa menit. Kami tidak dapat memindahkan pembelian ke akun lain setelah diserahkan, sehingga pembelian yang dilakukan untuk Kode Pemain yang salah tetap berada di akun tersebut.",
+          text: "Anda tidak masuk ke akun di toko web: Anda memasukkan Kode Pemain. Setiap akun memiliki satu kode, yang ditampilkan di profil pemain di dalam gim. Toko web menampilkan nama pengguna akun pemilik kode tersebut; periksalah sebelum Anda membayar. Apa yang Anda beli diserahkan ke akun tersebut, biasanya dalam beberapa menit: Battle Pass langsung dimulai, dan berlian menunggu di “Hadiah” dalam gim sampai Anda mengklaimnya. Kami tidak dapat memindahkan pembelian ke akun lain setelah diserahkan, sehingga pembelian yang dilakukan untuk Kode Pemain yang salah tetap berada di akun tersebut.",
         },
         {
           type: "p",

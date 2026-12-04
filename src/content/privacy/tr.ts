@@ -19,7 +19,7 @@ export const tr: PrivacyContent = {
     "Geofast: Battle of Nations hangi verileri toplar, bunları nasıl kullanır, kimlerle paylaşır ve silinmelerini nasıl talep edebilirsiniz.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Gizlilik Politikası",
-  lastUpdated: "Son güncelleme: 2 Aralık 2026",
+  lastUpdated: "Son güncelleme: 4 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   legalBasisLabel: "Hukuki dayanak:",
@@ -160,7 +160,7 @@ export const tr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla bu satın almaları satar ve ödemeyi, kendi [gizlilik politikası](https://xsolla.com/privacypolicy) kapsamında bağımsız bir veri sorumlusu olarak yürütür. Kart veya banka bilgilerinizi hiçbir zaman görmeyiz. Bir ödemenin ardından Xsolla bize Oyuncu Kodunu, satın alınan ürünü, fiyatı, para birimini ve ülkeyi, sipariş ve işlem numaralarını, daha sonra da ödemenin iade edilip edilmediğini bildirir. Xsolla'nın mesajları ayrıca alıcının e-posta adresini, IP adresini ve posta kodunu içerir; bunları saklamayız. Satın almayı teslim edebilmek, destek sağlayabilmek ve iadeleri işleyebilmek için sipariş kaydını, teslim edildiği hesapla birlikte saklarız.",
+          text: "Xsolla bu satın almaları satar ve ödemeyi, kendi [gizlilik politikası](https://xsolla.com/privacypolicy) kapsamında bağımsız bir veri sorumlusu olarak yürütür. Kart veya banka bilgilerinizi hiçbir zaman görmeyiz. Bir ödemenin ardından Xsolla bize Oyuncu Kodunu, satın alınan ürünü, fiyatı, para birimini ve ülkeyi, sipariş ve işlem numaralarını, daha sonra da ödemenin iade edilip edilmediğini bildirir. Xsolla'nın mesajları ayrıca alıcının IP adresini ve posta kodunu içerir; bunları saklamayız. Satın almayı teslim edebilmek, destek sağlayabilmek ve iadeleri işleyebilmek için sipariş kaydını, teslim edildiği hesapla birlikte saklarız.",
         },
         {
           type: "basis",

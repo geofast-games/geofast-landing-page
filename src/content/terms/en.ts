@@ -15,7 +15,7 @@ export const en: TermsContent = {
     "The rules for playing Geofast: Battle of Nations: accounts, conduct, moderation and appeals, purchases, the Battle Pass and the web shop, changes, and your rights.",
   gameName: "Geofast: Battle of Nations",
   docName: "Terms of Service",
-  lastUpdated: "Last updated: December 2, 2026",
+  lastUpdated: "Last updated: December 4, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   contact: {
@@ -260,7 +260,7 @@ export const en: TermsContent = {
         },
         {
           type: "p",
-          text: "You do not log in to the web shop: you enter a Player Code. Every account has one, shown on the player's profile in the game. The web shop shows the username of the account the code belongs to; check it before you pay. What you buy is delivered to that account, normally within a few minutes. We cannot move a purchase to another account once it has been delivered, so a purchase made for the wrong Player Code stays on that account.",
+          text: "You do not log in to the web shop: you enter a Player Code. Every account has one, shown on the player's profile in the game. The web shop shows the username of the account the code belongs to; check it before you pay. What you buy is delivered to that account, normally within a few minutes: the Battle Pass starts at once, and diamonds wait in the game's Rewards until you claim them. We cannot move a purchase to another account once it has been delivered, so a purchase made for the wrong Player Code stays on that account.",
         },
         {
           type: "p",

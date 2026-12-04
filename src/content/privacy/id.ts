@@ -20,7 +20,7 @@ export const id: PrivacyContent = {
     "Data apa yang dikumpulkan Geofast: Battle of Nations, bagaimana data itu digunakan, dengan siapa dibagikan, dan cara meminta penghapusan.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Kebijakan Privasi",
-  lastUpdated: "Terakhir diperbarui: 2 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 4 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   legalBasisLabel: "Dasar hukum:",
@@ -161,7 +161,7 @@ export const id: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla menjual pembelian ini dan menangani pembayaran sebagai pengendali data independen, berdasarkan [kebijakan privasi](https://xsolla.com/privacypolicy) miliknya sendiri. Kami tidak pernah melihat data kartu atau rekening bank Anda. Setelah pembayaran, Xsolla memberi tahu kami Kode Pemain, apa yang dibeli, harga, mata uang dan negara, nomor pesanan dan transaksi, dan kemudian apakah pembayaran tersebut dikembalikan. Pesan-pesannya juga berisi alamat email, alamat IP, dan kode pos pembeli; kami tidak menyimpan data tersebut. Kami menyimpan catatan pesanan bersama akun tempat pesanan itu dikirimkan, agar kami dapat mengirimkan pembelian, membantu dalam dukungan, dan menangani pengembalian dana.",
+          text: "Xsolla menjual pembelian ini dan menangani pembayaran sebagai pengendali data independen, berdasarkan [kebijakan privasi](https://xsolla.com/privacypolicy) miliknya sendiri. Kami tidak pernah melihat data kartu atau rekening bank Anda. Setelah pembayaran, Xsolla memberi tahu kami Kode Pemain, apa yang dibeli, harga, mata uang dan negara, nomor pesanan dan transaksi, dan kemudian apakah pembayaran tersebut dikembalikan. Pesan-pesannya juga berisi alamat IP dan kode pos pembeli; kami tidak menyimpan data tersebut. Kami menyimpan catatan pesanan bersama akun tempat pesanan itu dikirimkan, agar kami dapat mengirimkan pembelian, membantu dalam dukungan, dan menangani pengembalian dana.",
         },
         {
           type: "basis",

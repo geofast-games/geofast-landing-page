@@ -25,7 +25,7 @@ export const tr: TermsContent = {
     "Geofast: Battle of Nations oynama kuralları: hesaplar, davranış, moderasyon ve itiraz, satın almalar, Savaş Bileti ve web mağazası, değişiklikler ve haklarınız.",
   gameName: "Geofast: Battle of Nations",
   docName: "Hizmet Şartları",
-  lastUpdated: "Son güncelleme: 2 Aralık 2026",
+  lastUpdated: "Son güncelleme: 4 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {
@@ -270,7 +270,7 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
-          text: "Web mağazasına giriş yapmazsınız: bir Oyuncu Kodu girersiniz. Her hesabın, oyunda oyuncunun profilinde gösterilen bir Oyuncu Kodu vardır. Web mağazası, kodun ait olduğu hesabın kullanıcı adını gösterir; ödeme yapmadan önce bunu kontrol edin. Satın aldığınız şey, genellikle birkaç dakika içinde o hesaba teslim edilir. Bir satın alma teslim edildikten sonra onu başka bir hesaba taşıyamayız; bu nedenle yanlış Oyuncu Kodu için yapılan bir satın alma o hesapta kalır.",
+          text: "Web mağazasına giriş yapmazsınız: bir Oyuncu Kodu girersiniz. Her hesabın, oyunda oyuncunun profilinde gösterilen bir Oyuncu Kodu vardır. Web mağazası, kodun ait olduğu hesabın kullanıcı adını gösterir; ödeme yapmadan önce bunu kontrol edin. Satın aldığınız şey, genellikle birkaç dakika içinde o hesaba teslim edilir: Savaş Bileti hemen başlar, elmaslar ise siz talep edene kadar oyundaki “Ödüller” bölümünde bekler. Bir satın alma teslim edildikten sonra onu başka bir hesaba taşıyamayız; bu nedenle yanlış Oyuncu Kodu için yapılan bir satın alma o hesapta kalır.",
         },
         {
           type: "p",

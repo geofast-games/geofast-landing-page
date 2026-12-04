@@ -21,7 +21,7 @@ export const nl: TermsContent = {
     "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen, de Battle Pass en de webshop, wijzigingen en je rechten.",
   gameName: "Geofast: Battle of Nations",
   docName: "Gebruiksvoorwaarden",
-  lastUpdated: "Laatst bijgewerkt: 2 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 4 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {
@@ -266,7 +266,7 @@ export const nl: TermsContent = {
         },
         {
           type: "p",
-          text: "Je meldt je niet aan in de webshop: je vult een Spelerscode in. Elk account heeft er een, die in de game op het profiel van de speler staat. De webshop toont de gebruikersnaam van het account waarbij de code hoort; controleer die voordat je betaalt. Wat je koopt, wordt aan dat account geleverd, normaal gezien binnen enkele minuten. We kunnen een aankoop niet naar een ander account verplaatsen nadat ze is geleverd, dus een aankoop voor een verkeerde Spelerscode blijft op dat account.",
+          text: "Je meldt je niet aan in de webshop: je vult een Spelerscode in. Elk account heeft er een, die in de game op het profiel van de speler staat. De webshop toont de gebruikersnaam van het account waarbij de code hoort; controleer die voordat je betaalt. Wat je koopt, wordt aan dat account geleverd, normaal gezien binnen enkele minuten: de Battle Pass gaat meteen in en diamanten wachten in de game onder 'Beloningen' tot je ze claimt. We kunnen een aankoop niet naar een ander account verplaatsen nadat ze is geleverd, dus een aankoop voor een verkeerde Spelerscode blijft op dat account.",
         },
         {
           type: "p",

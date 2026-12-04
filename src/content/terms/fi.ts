@@ -23,7 +23,7 @@ export const fi: TermsContent = {
     "Säännöt Geofast: Battle of Nations -pelin pelaamiseen: tilit, käytös, moderointi ja valitukset, ostokset, Taistelupassi ja verkkokauppa, muutokset ja oikeutesi.",
   gameName: "Geofast: Battle of Nations",
   docName: "Käyttöehdot",
-  lastUpdated: "Päivitetty viimeksi: 2. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 4. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
@@ -268,7 +268,7 @@ export const fi: TermsContent = {
         },
         {
           type: "p",
-          text: "Verkkokauppaan ei kirjauduta: syötät Pelaajakoodin. Jokaisella tilillä on oma koodinsa, joka näkyy pelaajan profiilissa pelissä. Verkkokauppa näyttää sen tilin käyttäjänimen, jolle koodi kuuluu; tarkista se ennen maksamista. Ostamasi toimitetaan tälle tilille, yleensä muutamassa minuutissa. Emme voi siirtää ostosta toiselle tilille sen jälkeen, kun se on toimitettu, joten väärälle Pelaajakoodille tehty ostos jää kyseiselle tilille.",
+          text: "Verkkokauppaan ei kirjauduta: syötät Pelaajakoodin. Jokaisella tilillä on oma koodinsa, joka näkyy pelaajan profiilissa pelissä. Verkkokauppa näyttää sen tilin käyttäjänimen, jolle koodi kuuluu; tarkista se ennen maksamista. Ostamasi toimitetaan tälle tilille, yleensä muutamassa minuutissa: Taistelupassi alkaa heti, ja timantit odottavat pelin ”Palkinnot”-osiossa, kunnes lunastat ne. Emme voi siirtää ostosta toiselle tilille sen jälkeen, kun se on toimitettu, joten väärälle Pelaajakoodille tehty ostos jää kyseiselle tilille.",
         },
         {
           type: "p",

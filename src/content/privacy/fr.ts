@@ -12,7 +12,7 @@ export const fr: PrivacyContent = {
     "Quelles données Geofast: Battle of Nations collecte, comment elles sont utilisées, avec qui elles sont partagées et comment en demander la suppression.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Politique de confidentialité",
-  lastUpdated: "Dernière mise à jour : 2 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 4 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   legalBasisLabel: "Base légale :",
@@ -153,7 +153,7 @@ export const fr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla agit comme vendeur de ces achats et gère le paiement en tant que responsable du traitement indépendant, selon sa propre [politique de confidentialité](https://xsolla.com/privacypolicy). Nous ne voyons jamais vos données de carte ou bancaires. Après un paiement, Xsolla nous communique le Code Joueur, ce qui a été acheté, le prix, la devise et le pays, les numéros de commande et de transaction, puis, plus tard, si le paiement a été remboursé. Ses messages contiennent aussi l'adresse e-mail, l'adresse IP et le code postal de l'acheteur ; nous ne les conservons pas. Nous conservons l'enregistrement de la commande avec le compte auquel elle a été livrée, afin de livrer l'achat, de vous aider en cas de besoin et de traiter les remboursements.",
+          text: "Xsolla agit comme vendeur de ces achats et gère le paiement en tant que responsable du traitement indépendant, selon sa propre [politique de confidentialité](https://xsolla.com/privacypolicy). Nous ne voyons jamais vos données de carte ou bancaires. Après un paiement, Xsolla nous communique le Code Joueur, ce qui a été acheté, le prix, la devise et le pays, les numéros de commande et de transaction, puis, plus tard, si le paiement a été remboursé. Ses messages contiennent aussi l'adresse IP et le code postal de l'acheteur ; nous ne les conservons pas. Nous conservons l'enregistrement de la commande avec le compte auquel elle a été livrée, afin de livrer l'achat, de vous aider en cas de besoin et de traiter les remboursements.",
         },
         {
           type: "basis",

@@ -21,7 +21,7 @@ export const sv: TermsContent = {
     "Reglerna för att spela Geofast: Battle of Nations: konton, uppförande, moderering och överklaganden, köp, Battle Pass och webbutiken, ändringar och dina rättigheter.",
   gameName: "Geofast: Battle of Nations",
   docName: "Användarvillkor",
-  lastUpdated: "Senast uppdaterad: 2 december 2026",
+  lastUpdated: "Senast uppdaterad: 4 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {
@@ -266,7 +266,7 @@ export const sv: TermsContent = {
         },
         {
           type: "p",
-          text: "Du loggar inte in i webbutiken: du anger en Spelarkod. Varje konto har en, och den visas på spelarens profil i spelet. Webbutiken visar användarnamnet för det konto som koden hör till; kontrollera det innan du betalar. Det du köper levereras till det kontot, normalt inom några minuter. Vi kan inte flytta ett köp till ett annat konto när det väl har levererats, så ett köp som gjorts till fel Spelarkod stannar på det kontot.",
+          text: "Du loggar inte in i webbutiken: du anger en Spelarkod. Varje konto har en, och den visas på spelarens profil i spelet. Webbutiken visar användarnamnet för det konto som koden hör till; kontrollera det innan du betalar. Det du köper levereras till det kontot, normalt inom några minuter: Battle Pass börjar gälla direkt, och diamanter väntar under ”Belöningar” i spelet tills du hämtar dem. Vi kan inte flytta ett köp till ett annat konto när det väl har levererats, så ett köp som gjorts till fel Spelarkod stannar på det kontot.",
         },
         {
           type: "p",

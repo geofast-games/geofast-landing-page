@@ -15,6 +15,7 @@ import { buttonVariants } from "./ui/button";
 import { Menu, ShoppingBag } from "lucide-react";
 import { LogoIcon } from "./Icons";
 import { DownloadMenu } from "./DownloadMenu";
+import { SHOP_URL } from "@/content/shop";
 
 interface RouteProps {
   href: string;
@@ -37,10 +38,14 @@ const routeList: RouteProps[] = [
 ];
 
 // The Geofast Shop's place in the menu: highlighted, next to the download
-// button, leading to the /shop page that explains the Player Code.
+// button, opening the shop itself in a new tab (Val, 2026-12-04). The /shop
+// page that explains the Player Code stays one tap away: the home page's shop
+// section ("Learn more") and the footer link lead there.
 const ShopButton = ({ className = "", onClick }: { className?: string; onClick?: () => void }) => (
   <a
-    href="/shop"
+    href={SHOP_URL}
+    target="_blank"
+    rel="noopener"
     onClick={onClick}
     className={`${buttonVariants({ variant: "outline" })} gap-2 border-primary text-[17px] font-semibold text-primary hover:text-primary ${className}`}
   >

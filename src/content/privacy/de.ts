@@ -11,7 +11,7 @@ export const de: PrivacyContent = {
     "Welche Daten Geofast: Battle of Nations erhebt, wie sie verwendet werden, mit wem sie geteilt werden und wie Sie ihre Löschung beantragen.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Datenschutzerklärung",
-  lastUpdated: "Zuletzt aktualisiert: 2. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 4. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   legalBasisLabel: "Rechtsgrundlage:",
@@ -152,7 +152,7 @@ export const de: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla tritt bei diesen Käufen als Verkäufer auf und wickelt die Zahlung als eigenständiger Verantwortlicher ab, gemäß seiner eigenen [Datenschutzerklärung](https://xsolla.com/privacypolicy). Wir sehen Ihre Karten- oder Bankdaten nie. Nach einer Zahlung teilt Xsolla uns den Spieler-Code mit, was gekauft wurde, den Preis, die Währung und das Land, die Bestell- und Transaktionsnummern und später, ob die Zahlung erstattet wurde. Seine Nachrichten enthalten außerdem die E-Mail-Adresse, die IP-Adresse und die Postleitzahl des Käufers; diese speichern wir nicht. Wir bewahren den Bestelleintrag bei dem Konto auf, an das geliefert wurde, damit wir den Kauf liefern, beim Support helfen und Erstattungen bearbeiten können.",
+          text: "Xsolla tritt bei diesen Käufen als Verkäufer auf und wickelt die Zahlung als eigenständiger Verantwortlicher ab, gemäß seiner eigenen [Datenschutzerklärung](https://xsolla.com/privacypolicy). Wir sehen Ihre Karten- oder Bankdaten nie. Nach einer Zahlung teilt Xsolla uns den Spieler-Code mit, was gekauft wurde, den Preis, die Währung und das Land, die Bestell- und Transaktionsnummern und später, ob die Zahlung erstattet wurde. Seine Nachrichten enthalten außerdem die IP-Adresse und die Postleitzahl des Käufers; diese speichern wir nicht. Wir bewahren den Bestelleintrag bei dem Konto auf, an das geliefert wurde, damit wir den Kauf liefern, beim Support helfen und Erstattungen bearbeiten können.",
         },
         {
           type: "basis",

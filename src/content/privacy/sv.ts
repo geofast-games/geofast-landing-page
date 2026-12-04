@@ -20,7 +20,7 @@ export const sv: PrivacyContent = {
     "Vilka uppgifter Geofast: Battle of Nations samlar in, hur de används, vem de delas med och hur du begär radering.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Integritetspolicy",
-  lastUpdated: "Senast uppdaterad: 2 december 2026",
+  lastUpdated: "Senast uppdaterad: 4 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   legalBasisLabel: "Rättslig grund:",
@@ -161,7 +161,7 @@ export const sv: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla säljer dessa köp och hanterar betalningen som självständigt personuppgiftsansvarig, enligt sin egen [integritetspolicy](https://xsolla.com/privacypolicy). Vi ser aldrig dina kort- eller bankuppgifter. Efter en betalning meddelar Xsolla oss Spelarkoden, vad som köptes, pris, valuta och land, order- och transaktionsnummer och senare om betalningen återbetalades. Xsollas meddelanden innehåller även köparens e-postadress, IP-adress och postnummer; dem sparar vi inte. Vi sparar beställningsposten hos det konto den levererades till, så att vi kan leverera köpet, hjälpa till med support och hantera återbetalningar.",
+          text: "Xsolla säljer dessa köp och hanterar betalningen som självständigt personuppgiftsansvarig, enligt sin egen [integritetspolicy](https://xsolla.com/privacypolicy). Vi ser aldrig dina kort- eller bankuppgifter. Efter en betalning meddelar Xsolla oss Spelarkoden, vad som köptes, pris, valuta och land, order- och transaktionsnummer och senare om betalningen återbetalades. Xsollas meddelanden innehåller även köparens IP-adress och postnummer; dem sparar vi inte. Vi sparar beställningsposten hos det konto den levererades till, så att vi kan leverera köpet, hjälpa till med support och hantera återbetalningar.",
         },
         {
           type: "basis",

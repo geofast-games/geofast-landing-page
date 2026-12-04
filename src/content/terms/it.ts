@@ -21,7 +21,7 @@ export const it: TermsContent = {
     "Le regole per giocare a Geofast: Battle of Nations: account, condotta, moderazione e reclami, acquisti, Battle Pass e negozio online, modifiche e i tuoi diritti.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termini di servizio",
-  lastUpdated: "Ultimo aggiornamento: 2 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 4 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   contact: {
@@ -266,7 +266,7 @@ export const it: TermsContent = {
         },
         {
           type: "p",
-          text: "Sul negozio online non accedi: inserisci un Codice Giocatore. Ogni account ne ha uno, mostrato nel profilo del giocatore nel gioco. Il negozio online mostra il nome utente dell'account a cui appartiene il codice; controllalo prima di pagare. Ciò che acquisti viene consegnato su quell'account, di norma entro pochi minuti. Non possiamo spostare un acquisto su un altro account dopo che è stato consegnato, quindi un acquisto fatto per il Codice Giocatore sbagliato resta su quell'account.",
+          text: "Sul negozio online non accedi: inserisci un Codice Giocatore. Ogni account ne ha uno, mostrato nel profilo del giocatore nel gioco. Il negozio online mostra il nome utente dell'account a cui appartiene il codice; controllalo prima di pagare. Ciò che acquisti viene consegnato su quell'account, di norma entro pochi minuti: il Battle Pass parte subito e i diamanti attendono nella sezione «Ricompense» del gioco finché non li riscatti. Non possiamo spostare un acquisto su un altro account dopo che è stato consegnato, quindi un acquisto fatto per il Codice Giocatore sbagliato resta su quell'account.",
         },
         {
           type: "p",

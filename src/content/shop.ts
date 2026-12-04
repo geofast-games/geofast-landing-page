@@ -3,11 +3,10 @@
 // record (Terms of Service section 12). Every link to the shop on this site
 // comes from SHOP_URL.
 //
-// The address: shop.geofastgames.com is the shop's own domain, set in DNS but
-// switched on in Xsolla only once the shop is published. Until then it shows a
-// certificate warning, so the site links to Xsolla's address, which keeps
-// working afterwards too. Switch to the own domain once it serves the shop.
-export const SHOP_URL = "https://geofast-battle-of-nations-store.xsolla.site";
+// The address: shop.geofastgames.com, the shop's own domain. It serves the
+// shop once the shop is published and the domain switched on in Xsolla (launch
+// day); this branch is merged only after that.
+export const SHOP_URL = "https://shop.geofastgames.com";
 
 import handful from "@/assets/shop/diamonds_handful.webp";
 import pouch from "@/assets/shop/diamonds_pouch.webp";

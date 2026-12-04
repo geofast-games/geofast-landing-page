@@ -19,7 +19,7 @@ export const it: PrivacyContent = {
     "Quali dati raccoglie Geofast: Battle of Nations, come vengono usati, con chi vengono condivisi e come chiederne la cancellazione.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Informativa sulla privacy",
-  lastUpdated: "Ultimo aggiornamento: 2 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 4 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   legalBasisLabel: "Base giuridica:",
@@ -160,7 +160,7 @@ export const it: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla agisce come venditore di questi acquisti e gestisce il pagamento come titolare autonomo del trattamento, secondo la propria [informativa sulla privacy](https://xsolla.com/privacypolicy). Non vediamo mai i dati della tua carta o del tuo conto. Dopo un pagamento, Xsolla ci comunica il Codice Giocatore, cosa è stato acquistato, il prezzo, la valuta e il paese, i numeri dell'ordine e della transazione e, in seguito, se il pagamento è stato rimborsato. I suoi messaggi contengono anche l'indirizzo e-mail, l'indirizzo IP e il codice postale dell'acquirente; questi dati non li conserviamo. Conserviamo il registro dell'ordine insieme all'account a cui è stato consegnato, per poter consegnare l'acquisto, aiutarti con l'assistenza e gestire i rimborsi.",
+          text: "Xsolla agisce come venditore di questi acquisti e gestisce il pagamento come titolare autonomo del trattamento, secondo la propria [informativa sulla privacy](https://xsolla.com/privacypolicy). Non vediamo mai i dati della tua carta o del tuo conto. Dopo un pagamento, Xsolla ci comunica il Codice Giocatore, cosa è stato acquistato, il prezzo, la valuta e il paese, i numeri dell'ordine e della transazione e, in seguito, se il pagamento è stato rimborsato. I suoi messaggi contengono anche l'indirizzo IP e il codice postale dell'acquirente; questi dati non li conserviamo. Conserviamo il registro dell'ordine insieme all'account a cui è stato consegnato, per poter consegnare l'acquisto, aiutarti con l'assistenza e gestire i rimborsi.",
         },
         {
           type: "basis",

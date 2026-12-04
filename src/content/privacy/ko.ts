@@ -23,7 +23,7 @@ export const ko: PrivacyContent = {
     "Geofast: Battle of Nations가 수집하는 데이터, 그 이용 방법, 공유 대상, 삭제 요청 방법을 안내합니다.",
   gameName: "Geofast: Battle of Nations",
   policyName: "개인정보 처리방침",
-  lastUpdated: "최종 업데이트: 2026년 12월 2일",
+  lastUpdated: "최종 업데이트: 2026년 12월 4일",
   sectionsLabel: "항목",
   languageLabel: "언어",
   legalBasisLabel: "법적 근거:",
@@ -164,7 +164,7 @@ export const ko: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla는 자체 [개인정보처리방침](https://xsolla.com/privacypolicy)에 따라 독립적인 컨트롤러로서 이러한 구매 상품을 판매하고 결제를 처리합니다. 저희는 카드나 은행 정보를 전혀 보지 않습니다. 결제 후 Xsolla는 플레이어 코드, 구매 품목, 가격, 통화, 국가, 주문 번호와 거래 번호를 저희에게 알려 주고, 나중에 결제가 환불되었는지도 알려 줍니다. Xsolla의 메시지에는 구매자의 이메일 주소, IP 주소, 우편번호도 포함되어 있지만 저희는 이를 보관하지 않습니다. 구매를 지급하고 고객 지원을 제공하며 환불을 처리할 수 있도록, 주문 기록을 지급된 계정과 함께 보관합니다.",
+          text: "Xsolla는 자체 [개인정보처리방침](https://xsolla.com/privacypolicy)에 따라 독립적인 컨트롤러로서 이러한 구매 상품을 판매하고 결제를 처리합니다. 저희는 카드나 은행 정보를 전혀 보지 않습니다. 결제 후 Xsolla는 플레이어 코드, 구매 품목, 가격, 통화, 국가, 주문 번호와 거래 번호를 저희에게 알려 주고, 나중에 결제가 환불되었는지도 알려 줍니다. Xsolla의 메시지에는 구매자의 IP 주소와 우편번호도 포함되어 있지만 저희는 이를 보관하지 않습니다. 구매를 지급하고 고객 지원을 제공하며 환불을 처리할 수 있도록, 주문 기록을 지급된 계정과 함께 보관합니다.",
         },
         {
           type: "basis",

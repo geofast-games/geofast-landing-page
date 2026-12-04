@@ -12,7 +12,7 @@ export const nl: PrivacyContent = {
     "Welke gegevens Geofast: Battle of Nations verzamelt, hoe ze worden gebruikt, met wie ze worden gedeeld en hoe je verwijdering aanvraagt.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacyverklaring",
-  lastUpdated: "Laatst bijgewerkt: 2 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 4 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   legalBasisLabel: "Rechtsgrond:",
@@ -153,7 +153,7 @@ export const nl: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla treedt bij deze aankopen op als verkoper en handelt de betaling af als zelfstandige verwerkingsverantwoordelijke, onder zijn eigen [privacybeleid](https://xsolla.com/privacypolicy). Wij zien je kaart- of bankgegevens nooit. Na een betaling laat Xsolla ons de Spelerscode weten, wat er is gekocht, de prijs, de valuta en het land, de bestel- en transactienummers en later of de betaling is terugbetaald. Zijn berichten bevatten ook het e-mailadres, het IP-adres en de postcode van de koper; die bewaren wij niet. We bewaren het bestelrecord bij het account waaraan de aankoop is geleverd, zodat we de aankoop kunnen leveren, je kunnen helpen bij vragen en terugbetalingen kunnen afhandelen.",
+          text: "Xsolla treedt bij deze aankopen op als verkoper en handelt de betaling af als zelfstandige verwerkingsverantwoordelijke, onder zijn eigen [privacybeleid](https://xsolla.com/privacypolicy). Wij zien je kaart- of bankgegevens nooit. Na een betaling laat Xsolla ons de Spelerscode weten, wat er is gekocht, de prijs, de valuta en het land, de bestel- en transactienummers en later of de betaling is terugbetaald. Zijn berichten bevatten ook het IP-adres en de postcode van de koper; die bewaren wij niet. We bewaren het bestelrecord bij het account waaraan de aankoop is geleverd, zodat we de aankoop kunnen leveren, je kunnen helpen bij vragen en terugbetalingen kunnen afhandelen.",
         },
         {
           type: "basis",

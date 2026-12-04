@@ -18,7 +18,7 @@ export const es: PrivacyContent = {
     "Qué datos recoge Geofast: Battle of Nations, cómo se usan, con quién se comparten y cómo solicitar su supresión.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Política de privacidad",
-  lastUpdated: "Última actualización: 2 de diciembre de 2026",
+  lastUpdated: "Última actualización: 4 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   legalBasisLabel: "Base jurídica:",
@@ -159,7 +159,7 @@ export const es: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Xsolla vende estas compras y gestiona el pago como responsable del tratamiento independiente, conforme a su propia [política de privacidad](https://xsolla.com/privacypolicy). Nunca vemos los datos de tu tarjeta ni de tu banco. Tras un pago, Xsolla nos comunica el Código de Jugador, qué se compró, el precio, la divisa y el país, los números de pedido y de transacción y, más adelante, si el pago se reembolsó. Sus mensajes también contienen la dirección de correo electrónico, la dirección IP y el código postal del comprador; no los conservamos. Conservamos el registro del pedido junto con la cuenta a la que se entregó, para poder entregar la compra, ayudarte con el soporte y gestionar los reembolsos.",
+          text: "Xsolla vende estas compras y gestiona el pago como responsable del tratamiento independiente, conforme a su propia [política de privacidad](https://xsolla.com/privacypolicy). Nunca vemos los datos de tu tarjeta ni de tu banco. Tras un pago, Xsolla nos comunica el Código de Jugador, qué se compró, el precio, la divisa y el país, los números de pedido y de transacción y, más adelante, si el pago se reembolsó. Sus mensajes también contienen la dirección IP y el código postal del comprador; no los conservamos. Conservamos el registro del pedido junto con la cuenta a la que se entregó, para poder entregar la compra, ayudarte con el soporte y gestionar los reembolsos.",
         },
         {
           type: "basis",
