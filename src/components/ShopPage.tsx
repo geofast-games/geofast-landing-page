@@ -14,7 +14,7 @@ import { buttonVariants } from "./ui/button";
 import { Reveal } from "./Reveal";
 import { SHOP_URL, diamondPacks, passPerks } from "@/content/shop";
 import battlePassCard from "../assets/shop/battle_pass_card.webp";
-import heroBag from "../assets/shop/diamonds_bag_600.webp";
+import heroChest from "../assets/shop/diamonds_chest_600.webp";
 
 const DISCORD_URL = "https://discord.gg/czV5cM8rux";
 
@@ -99,10 +99,10 @@ export default function ShopPage() {
                 </a>
               </div>
             </Reveal>
-            {/* The hero art: the Bag of Diamonds, from the 600 px master so it stays sharp. */}
+            {/* The hero art: the Chest of Diamonds, as on the home page and the Discord banner, from the 600 px master so it stays sharp. */}
             <div className="relative mx-auto flex h-56 w-56 items-center justify-center sm:h-64 sm:w-64" aria-hidden="true">
               <div className="absolute inset-4 rounded-full bg-brand/20 blur-3xl" />
-              <img src={heroBag} alt="" width={600} height={600}
+              <img src={heroChest} alt="" width={600} height={600}
                 className="relative h-44 w-44 object-contain drop-shadow-2xl sm:h-52 sm:w-52" />
             </div>
           </div>
