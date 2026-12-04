@@ -6,7 +6,8 @@ import { diamondPacks } from "@/content/shop";
 
 // The home page's Geofast Shop block: the packs at a glance, the shop button, and
 // the way to the /shop page that explains the Player Code.
-const shown = [diamondPacks[1], diamondPacks[3], diamondPacks[5]];
+// The Chest of Diamonds alone, as on the Discord shop's banner (Val, 2026-12-04).
+const chest = diamondPacks[3];
 
 export const ShopSection = () => (
   <section id="shop" className="bg-ink text-cream">
@@ -32,14 +33,15 @@ export const ShopSection = () => (
             </Link>
           </div>
         </Reveal>
-        <div className="flex items-end justify-center gap-2 sm:gap-4">
-          {shown.map(({ name, amount, image }) => (
-            <div key={name} className="flex flex-col items-center text-center">
-              <img src={image} alt="" loading="lazy" width={160} height={160} className="h-24 w-24 object-contain sm:h-36 sm:w-36" />
-              <p className="mt-1 text-sm font-semibold">{amount.toLocaleString("en-US")}</p>
-              <p className="text-xs text-ink-muted">diamonds</p>
-            </div>
-          ))}
+        <div className="flex justify-center">
+          <img
+            src={chest.image}
+            alt={chest.name}
+            loading="lazy"
+            width={288}
+            height={288}
+            className="h-48 w-48 object-contain drop-shadow-[0_0_40px_rgba(76,252,151,0.25)] sm:h-72 sm:w-72"
+          />
         </div>
       </div>
     </div>
