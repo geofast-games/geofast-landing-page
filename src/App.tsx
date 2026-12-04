@@ -41,11 +41,13 @@ function Home() {
     <>
       <Hero />
       <GameShowcase />
+      {/* Right after the game itself: first what the game is, then where to
+          get diamonds and the Battle Pass (Val, 2026-12-04). */}
+      <ShopSection />
       <LiveStats />
       <Reviews />
       <DiscordCommunity />
       <About />
-      <ShopSection />
       <Contact />
       <ScrollToTop />
     </>
