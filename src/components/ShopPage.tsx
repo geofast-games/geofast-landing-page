@@ -223,7 +223,7 @@ export default function ShopPage() {
               <a href={DISCORD_URL} target="_blank" rel="noopener" className={buttonVariants({ variant: "outline" })}>
                 Ask on Discord
               </a>
-              <a href="mailto:contact@geofastgames.com?subject=Web%20shop" className={buttonVariants({ variant: "outline" })}>
+              <a href="mailto:contact@geofastgames.com?subject=Geofast%20Shop" className={buttonVariants({ variant: "outline" })}>
                 Email us
               </a>
             </div>
