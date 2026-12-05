@@ -21,7 +21,7 @@ export const sv: TermsContent = {
     "Reglerna för att spela Geofast: Battle of Nations: konton, uppförande, moderering och överklaganden, köp, Battle Pass och webbutiken, ändringar och dina rättigheter.",
   gameName: "Geofast: Battle of Nations",
   docName: "Användarvillkor",
-  lastUpdated: "Senast uppdaterad: 5 december 2026",
+  lastUpdated: "Senast uppdaterad: 4 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {
@@ -297,10 +297,6 @@ export const sv: TermsContent = {
         {
           type: "p",
           text: "Spelet belönar dig när en ny spelare går med via din rekommendationskod, och belönar även den spelaren. Rekommendationsbelöningar är avsedda för verkliga nya spelare. Att rekommendera dig själv, dina egna andra konton eller konton som skapats enbart för att hämta belöningen är inte tillåtet, och belöningar som erhållits på det sättet tas bort.",
-        },
-        {
-          type: "p",
-          text: "Geofasts webbutik har ett eget rekommendationsprogram. När du har angett din Spelarkod där får du en länk att dela. När en spelare som följer länken gör sitt första köp i webbutiken får ni båda en belöning i spelet, för närvarande 30 diamanter var. Den nya spelarens belöning ges en gång, med det första köpet. Din egen belöning för varje sådan spelare samlar du in i webbutiken och hämtar sedan i spelet. Belöningarna är gratis och har inget penningvärde: de återbetalas inte och kan inte bytas, och om köpet som gav dem återbetalas eller återkallas kan de tas bort. Regeln ovan mot att rekommendera dig själv, dina egna andra konton eller konton som skapats för att hämta belöningen gäller även här, och antalet belöningar per spelare kan begränsas. Vi kan när som helst ändra eller avsluta programmet; belöningar som redan tagits emot behålls.",
         },
         {
           type: "p",

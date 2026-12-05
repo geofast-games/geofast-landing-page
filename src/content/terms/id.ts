@@ -21,7 +21,7 @@ export const id: TermsContent = {
     "Aturan bermain Geofast: Battle of Nations: akun, perilaku, moderasi dan banding, pembelian, Battle Pass, dan toko web, perubahan, serta hak Anda.",
   gameName: "Geofast: Battle of Nations",
   docName: "Ketentuan Layanan",
-  lastUpdated: "Terakhir diperbarui: 5 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 4 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {
@@ -297,10 +297,6 @@ export const id: TermsContent = {
         {
           type: "p",
           text: "Gim memberi Anda hadiah ketika pemain baru bergabung dengan kode referensi Anda, dan memberi mereka hadiah juga. Hadiah referensi ditujukan bagi pemain baru yang sungguhan. Mereferensikan diri Anda sendiri, akun Anda yang lain, atau akun yang dibuat hanya untuk mengambil hadiah tidak diperbolehkan, dan hadiah yang diperoleh dengan cara itu dihapus.",
-        },
-        {
-          type: "p",
-          text: "Toko web Geofast memiliki program referensinya sendiri. Setelah Anda memasukkan Kode Pemain Anda di sana, Anda mendapatkan tautan untuk dibagikan. Ketika pemain yang mengikuti tautan tersebut melakukan pembelian pertamanya di toko web, Anda berdua menerima hadiah di dalam gim, saat ini masing-masing 30 berlian. Hadiah pemain baru diberikan satu kali, bersama pembelian pertama tersebut. Anda mengambil hadiah Anda untuk setiap pemain seperti itu di toko web, lalu mengklaimnya di dalam gim. Hadiah ini gratis dan tidak memiliki nilai uang: hadiah tidak dikembalikan dananya atau ditukar, dan jika pembelian yang menghasilkannya dikembalikan atau dibatalkan, hadiah tersebut dapat dihapus. Aturan di atas yang melarang mereferensikan diri Anda sendiri, akun Anda yang lain, atau akun yang dibuat untuk mengambil hadiah juga berlaku di sini, dan jumlah hadiah per pemain dapat dibatasi. Kami dapat mengubah atau mengakhiri program ini kapan saja; hadiah yang sudah diterima tetap Anda simpan.",
         },
         {
           type: "p",

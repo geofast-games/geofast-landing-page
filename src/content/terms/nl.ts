@@ -21,7 +21,7 @@ export const nl: TermsContent = {
     "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen, de Battle Pass en de webshop, wijzigingen en je rechten.",
   gameName: "Geofast: Battle of Nations",
   docName: "Gebruiksvoorwaarden",
-  lastUpdated: "Laatst bijgewerkt: 5 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 4 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {
@@ -297,10 +297,6 @@ export const nl: TermsContent = {
         {
           type: "p",
           text: "De game beloont je wanneer een nieuwe speler zich aansluit met je verwijzingscode, en beloont die speler ook. Verwijzingsbeloningen zijn bedoeld voor echte nieuwe spelers. Jezelf, je eigen andere accounts of accounts die alleen zijn aangemaakt om de beloning op te strijken doorverwijzen, is niet toegestaan, en beloningen die zo zijn verkregen, worden verwijderd.",
-        },
-        {
-          type: "p",
-          text: "De Geofast-webshop heeft een eigen verwijzingsprogramma. Zodra je daar je Spelerscode hebt ingevuld, krijg je een link om te delen. Doet een speler die deze link volgt zijn eerste aankoop in de webshop, dan krijgen jullie allebei een beloning in de game, momenteel elk 30 diamanten. De beloning van de nieuwe speler komt één keer, met die eerste aankoop. Jouw beloning haal je voor elk van die spelers op in de webshop en claim je daarna in de game. Beloningen zijn gratis en hebben geen geldwaarde: ze worden niet terugbetaald of geruild, en als de aankoop waarmee ze zijn verdiend wordt terugbetaald of teruggedraaid, kunnen ze worden verwijderd. De regel hierboven tegen het doorverwijzen van jezelf, je eigen andere accounts of accounts die zijn aangemaakt om de beloning op te strijken, geldt ook hier, en het aantal beloningen per speler kan worden beperkt. We kunnen het programma op elk moment wijzigen of beëindigen; beloningen die je al hebt ontvangen, mag je houden.",
         },
         {
           type: "p",

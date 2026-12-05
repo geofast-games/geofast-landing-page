@@ -25,7 +25,7 @@ export const tr: TermsContent = {
     "Geofast: Battle of Nations oynama kuralları: hesaplar, davranış, moderasyon ve itiraz, satın almalar, Savaş Bileti ve web mağazası, değişiklikler ve haklarınız.",
   gameName: "Geofast: Battle of Nations",
   docName: "Hizmet Şartları",
-  lastUpdated: "Son güncelleme: 5 Aralık 2026",
+  lastUpdated: "Son güncelleme: 4 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {
@@ -301,10 +301,6 @@ export const tr: TermsContent = {
         {
           type: "p",
           text: "Yeni bir oyuncu referans kodunuzla katıldığında oyun sizi ödüllendirir ve o oyuncuyu da ödüllendirir. Referans ödülleri gerçek yeni oyuncular içindir. Kendinizi, kendi diğer hesaplarınızı veya yalnızca ödülü almak için açılan hesapları referans göstermek izinli değildir ve bu yolla elde edilen ödüller kaldırılır.",
-        },
-        {
-          type: "p",
-          text: "Geofast web mağazasının kendi referans programı vardır. Oyuncu Kodunuzu orada girdikten sonra paylaşabileceğiniz bir bağlantı alırsınız. Bu bağlantıyı takip eden bir oyuncu web mağazasında ilk satın almasını yaptığında ikiniz de oyunda bir ödül alırsınız; bu ödül şu anda her biriniz için 30 elmastır. Yeni oyuncunun ödülü, o ilk satın almayla birlikte bir kez verilir. Kendi ödülünüzü bu şekilde katılan her oyuncu için web mağazasında alır, ardından oyunda talep edersiniz. Ödüller ücretsizdir ve parasal değeri yoktur: iade edilmez veya başka bir şeyle değiştirilmez; onları kazandıran satın alma iade edilir veya geri alınırsa ödüller kaldırılabilir. Kendinizi, kendi diğer hesaplarınızı veya ödülü almak için açılan hesapları referans göstermeyi yasaklayan yukarıdaki kural burada da geçerlidir ve oyuncu başına verilen ödül sayısı sınırlandırılabilir. Programı istediğimiz zaman değiştirebilir veya sonlandırabiliriz; daha önce alınmış ödüller korunur.",
         },
         {
           type: "p",

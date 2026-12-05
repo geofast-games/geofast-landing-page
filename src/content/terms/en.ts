@@ -15,7 +15,7 @@ export const en: TermsContent = {
     "The rules for playing Geofast: Battle of Nations: accounts, conduct, moderation and appeals, purchases, the Battle Pass and the web shop, changes, and your rights.",
   gameName: "Geofast: Battle of Nations",
   docName: "Terms of Service",
-  lastUpdated: "Last updated: December 5, 2026",
+  lastUpdated: "Last updated: December 4, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   contact: {
@@ -291,10 +291,6 @@ export const en: TermsContent = {
         {
           type: "p",
           text: "The game rewards you when a new player joins with your referral code, and rewards them too. Referral rewards are for genuine new players. Referring yourself, your own other accounts, or accounts created only to collect the reward is not allowed, and rewards obtained that way are removed.",
-        },
-        {
-          type: "p",
-          text: "The Geofast web shop has its own referral program. Once you have entered your Player Code there, you get a link to share. When a player who follows it makes their first purchase on the web shop, you both receive a reward in the game, currently 30 diamonds each. The new player's reward comes once, with that first purchase. You collect yours for each such player in the web shop, then claim it in the game. Rewards are free and have no money value: they are not refunded or exchanged, and if the purchase that earned them is refunded or reversed, they can be removed. The rule above against referring yourself, your own other accounts or accounts created to collect the reward applies here too, and the number of rewards per player can be limited. We may change or end the program at any time; rewards already received are kept.",
         },
         {
           type: "p",
