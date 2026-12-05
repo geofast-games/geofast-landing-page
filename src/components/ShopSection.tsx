@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { buttonVariants } from "./ui/button";
 import { Reveal } from "./Reveal";
 import { OpenShopButton } from "./ShopPage";
-import { diamondPacks } from "@/content/shop";
+import { REFERRAL_DIAMONDS, diamondPacks } from "@/content/shop";
 
 // The home page's Geofast Shop block: the packs at a glance, the shop button, and
 // the way to the /shop page that explains the Player Code.
@@ -19,10 +19,19 @@ export const ShopSection = () => (
           </h2>
           <p className="pt-4 text-xl text-ink-muted">Pay your way for diamonds and the Battle Pass.</p>
           {/* The server pays a live event's diamond bonus on web packs as on store packs. */}
-          <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-ink-surface px-4 py-2 text-sm font-semibold text-cream">
-            <span className="rounded-full bg-brand px-2 py-0.5 text-xs font-extrabold text-ink">+%</span>
-            Event bonuses apply here too
-          </p>
+          <div className="mt-5 flex flex-col items-start gap-3">
+            <p className="inline-flex items-center gap-2 rounded-full bg-ink-surface px-4 py-2 text-sm font-semibold text-cream">
+              <span className="rounded-full bg-brand px-2 py-0.5 text-xs font-extrabold text-ink">+%</span>
+              Event bonuses apply here too
+            </p>
+            <Link
+              to="/shop#invite"
+              className="inline-flex items-center gap-2 rounded-full bg-ink-surface px-4 py-2 text-sm font-semibold text-cream transition-colors hover:bg-ink-surface/70"
+            >
+              <span className="rounded-full bg-brand px-2 py-0.5 text-xs font-extrabold text-ink">+{REFERRAL_DIAMONDS}</span>
+              Bring a friend: you both get {REFERRAL_DIAMONDS} diamonds
+            </Link>
+          </div>
           <div className="mt-8 flex flex-wrap gap-3">
             <OpenShopButton />
             <Link

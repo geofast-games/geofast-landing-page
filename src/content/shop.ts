@@ -26,6 +26,11 @@ export const diamondPacks = [
   { name: "Treasury of Diamonds", amount: 14000, image: treasury },
 ];
 
+// The Geofast Shop's referral programme (Xsolla's): a friend's first purchase in
+// the shop gives the friend and the player who invited them this many diamonds
+// each (the server's ReferralDiamonds).
+export const REFERRAL_DIAMONDS = 30;
+
 export const passPerks = [
   "Premium season rewards",
   "Medal Boost and Coin Boost",
