@@ -22,7 +22,7 @@ export const fr: TermsContent = {
     "Les règles du jeu Geofast: Battle of Nations : comptes, conduite, modération et recours, achats, Battle Pass et boutique web, modifications et vos droits.",
   gameName: "Geofast: Battle of Nations",
   docName: "Conditions d'utilisation",
-  lastUpdated: "Dernière mise à jour : 4 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 5 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   contact: {
@@ -298,6 +298,10 @@ export const fr: TermsContent = {
         {
           type: "p",
           text: "Le jeu vous récompense lorsqu'un nouveau joueur rejoint le jeu avec votre code de parrainage, et le récompense aussi. Les récompenses de parrainage sont destinées à de véritables nouveaux joueurs. Vous parrainer vous-même, parrainer vos autres comptes ou des comptes créés uniquement pour empocher la récompense n'est pas autorisé, et les récompenses obtenues de cette manière sont retirées.",
+        },
+        {
+          type: "p",
+          text: "La boutique web Geofast a son propre programme de parrainage. Une fois que vous y avez saisi votre Code Joueur, vous obtenez un lien à partager. Lorsqu'un joueur qui suit ce lien effectue son premier achat sur la boutique web, vous recevez tous les deux une récompense dans le jeu, actuellement 30 diamants chacun. La récompense du nouveau joueur est accordée une seule fois, avec ce premier achat. Vous récupérez la vôtre pour chacun de ces joueurs sur la boutique web, puis vous la réclamez dans le jeu. Les récompenses sont gratuites et n'ont aucune valeur monétaire : elles ne sont ni remboursées ni échangées, et si l'achat qui les a fait gagner est remboursé ou annulé, elles peuvent être retirées. La règle ci-dessus interdisant de vous parrainer vous-même, de parrainer vos autres comptes ou des comptes créés pour empocher la récompense s'applique également ici, et le nombre de récompenses par joueur peut être limité. Nous pouvons modifier ou arrêter le programme à tout moment ; les récompenses déjà reçues sont conservées.",
         },
         {
           type: "p",

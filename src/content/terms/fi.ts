@@ -23,7 +23,7 @@ export const fi: TermsContent = {
     "Säännöt Geofast: Battle of Nations -pelin pelaamiseen: tilit, käytös, moderointi ja valitukset, ostokset, Taistelupassi ja verkkokauppa, muutokset ja oikeutesi.",
   gameName: "Geofast: Battle of Nations",
   docName: "Käyttöehdot",
-  lastUpdated: "Päivitetty viimeksi: 4. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 5. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
@@ -299,6 +299,10 @@ export const fi: TermsContent = {
         {
           type: "p",
           text: "Peli palkitsee sinut, kun uusi pelaaja liittyy suosittelukoodillasi, ja palkitsee myös hänet. Suosittelupalkinnot on tarkoitettu aidoille uusille pelaajille. Itsesi, omien lisätiliesi tai vain palkinnon keräämiseksi luotujen tilien suositteleminen ei ole sallittua, ja näin saadut palkinnot poistetaan.",
+        },
+        {
+          type: "p",
+          text: "Geofastin verkkokaupalla on oma suositteluohjelmansa. Kun olet syöttänyt Pelaajakoodisi verkkokauppaan, saat jaettavan linkin. Kun linkkiä seurannut pelaaja tekee ensimmäisen ostoksensa verkkokaupassa, saatte molemmat palkinnon pelissä, tällä hetkellä 30 timanttia kumpikin. Uuden pelaajan palkinto annetaan kerran, tuon ensimmäisen ostoksen yhteydessä. Oman palkintosi keräät jokaisesta tällaisesta pelaajasta verkkokaupassa ja lunastat sen sitten pelissä. Palkinnot ovat ilmaisia, eikä niillä ole rahallista arvoa: niitä ei hyvitetä eikä vaihdeta, ja jos ostos, jolla ne ansaittiin, hyvitetään tai peruutetaan, ne voidaan poistaa. Yllä oleva sääntö, joka kieltää itsesi, omien lisätiliesi tai palkinnon keräämiseksi luotujen tilien suosittelemisen, koskee myös tätä ohjelmaa, ja palkintojen määrää pelaajaa kohden voidaan rajoittaa. Voimme muuttaa ohjelmaa tai lopettaa sen milloin tahansa; jo saadut palkinnot säilyvät.",
         },
         {
           type: "p",

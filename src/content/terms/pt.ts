@@ -24,7 +24,7 @@ export const pt: TermsContent = {
     "As regras para jogar Geofast: Battle of Nations: contas, conduta, moderação e recursos, compras, Passe de Batalha e loja web, alterações e seus direitos.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termos de Serviço",
-  lastUpdated: "Última atualização: 4 de dezembro de 2026",
+  lastUpdated: "Última atualização: 5 de dezembro de 2026",
   sectionsLabel: "Seções",
   languageLabel: "Idioma",
   contact: {
@@ -300,6 +300,10 @@ export const pt: TermsContent = {
         {
           type: "p",
           text: "O jogo recompensa você quando um novo jogador entra com o seu código de indicação, e também o recompensa. As recompensas por indicação são para novos jogadores de verdade. Indicar a si mesmo, suas outras contas ou contas criadas só para coletar a recompensa não é permitido, e as recompensas obtidas dessa forma são removidas.",
+        },
+        {
+          type: "p",
+          text: "A loja web da Geofast tem seu próprio programa de indicação. Depois de informar ali o seu Código do Jogador, você recebe um link para compartilhar. Quando um jogador que segue esse link faz sua primeira compra na loja web, vocês dois recebem uma recompensa no jogo, atualmente 30 diamantes cada um. A recompensa do novo jogador vem uma única vez, com essa primeira compra. Você coleta a sua na loja web para cada um desses jogadores e depois a reivindica no jogo. As recompensas são gratuitas e não têm valor em dinheiro: não são reembolsadas nem trocadas e, se a compra que as gerou for reembolsada ou estornada, podem ser removidas. A regra acima contra indicar a si mesmo, suas outras contas ou contas criadas para coletar a recompensa também se aplica aqui, e o número de recompensas por jogador pode ser limitado. Podemos alterar ou encerrar o programa a qualquer momento; as recompensas já recebidas são mantidas.",
         },
         {
           type: "p",

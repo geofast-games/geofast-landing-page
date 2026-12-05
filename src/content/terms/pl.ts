@@ -22,7 +22,7 @@ export const pl: TermsContent = {
     "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy, Przepustka Bitewna i sklep internetowy, zmiany oraz Twoje prawa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Regulamin",
-  lastUpdated: "Ostatnia aktualizacja: 4 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 5 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {
@@ -298,6 +298,10 @@ export const pl: TermsContent = {
         {
           type: "p",
           text: "Gra nagradza Cię, gdy nowy gracz dołączy z Twoim kodem polecającym, i nagradza również jego. Nagrody za polecenia są przeznaczone dla prawdziwych nowych graczy. Polecanie samego siebie, własnych dodatkowych kont lub kont założonych tylko po to, by zgarnąć nagrodę, jest niedozwolone, a tak zdobyte nagrody są odbierane.",
+        },
+        {
+          type: "p",
+          text: "Sklep internetowy Geofast ma własny program poleceń. Po wpisaniu tam swojego Kodu gracza otrzymujesz link do udostępnienia. Gdy gracz, który wejdzie przez ten link, dokona pierwszego zakupu w sklepie internetowym, oboje otrzymujecie nagrodę w grze, obecnie po 30 diamentów. Nowy gracz otrzymuje swoją nagrodę jeden raz, wraz z tym pierwszym zakupem. Swoją nagrodę za każdego takiego gracza zgarniasz w sklepie internetowym, a następnie odbierasz ją w grze. Nagrody są darmowe i nie mają wartości pieniężnej: nie podlegają zwrotowi ani wymianie, a jeśli zakup, dzięki któremu je zdobyto, zostanie zwrócony lub cofnięty, mogą zostać odebrane. Obowiązuje tu również powyższa zasada zakazująca polecania samego siebie, własnych dodatkowych kont lub kont założonych po to, by zgarnąć nagrodę, a liczba nagród na jednego gracza może być ograniczona. Możemy w każdej chwili zmienić lub zakończyć program; nagrody już otrzymane zostają zachowane.",
         },
         {
           type: "p",

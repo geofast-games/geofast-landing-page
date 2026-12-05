@@ -21,7 +21,7 @@ export const it: TermsContent = {
     "Le regole per giocare a Geofast: Battle of Nations: account, condotta, moderazione e reclami, acquisti, Battle Pass e negozio online, modifiche e i tuoi diritti.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termini di servizio",
-  lastUpdated: "Ultimo aggiornamento: 4 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 5 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   contact: {
@@ -297,6 +297,10 @@ export const it: TermsContent = {
         {
           type: "p",
           text: "Il gioco ti ricompensa quando un nuovo giocatore si unisce con il tuo codice di riferimento, e ricompensa anche lui. Le ricompense per inviti sono per veri nuovi giocatori. Invitare te stesso, i tuoi altri account o account creati solo per incassare la ricompensa non è consentito, e le ricompense ottenute in questo modo vengono rimosse.",
+        },
+        {
+          type: "p",
+          text: "Il negozio online di Geofast ha un proprio programma di inviti. Dopo aver inserito lì il tuo Codice Giocatore, ottieni un link da condividere. Quando un giocatore che lo segue effettua il suo primo acquisto sul negozio online, ricevete entrambi una ricompensa nel gioco, attualmente 30 diamanti ciascuno. La ricompensa del nuovo giocatore arriva una sola volta, con quel primo acquisto. La tua la raccogli sul negozio online per ciascuno di questi giocatori, poi la riscatti nel gioco. Le ricompense sono gratuite e non hanno valore monetario: non vengono rimborsate né scambiate, e se l'acquisto che le ha fatte ottenere viene rimborsato o stornato, possono essere rimosse. La regola precedente che vieta di invitare te stesso, i tuoi altri account o account creati per incassare la ricompensa si applica anche qui, e il numero di ricompense per giocatore può essere limitato. Possiamo modificare o terminare il programma in qualsiasi momento; le ricompense già ricevute vengono mantenute.",
         },
         {
           type: "p",
