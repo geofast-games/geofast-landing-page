@@ -92,11 +92,11 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
-          text: "Bir baskının sıralamasının tek bir oyuncunun yaptıklarını göstermesi için Dünya Savaşı baskılarında daha sıkı bir cihaz kuralı geçerlidir. Hesabınız bir baskıdaki ilk madalyasını kazandığı anda, madalyanın kazanıldığı cihaz o baskı için hesabın cihazı olur. Baskı sona erene kadar hesap başka hiçbir cihazdan açılamaz. Bir baskıdaki ilk madalyanızdan önce ve bir sonraki baskının başlangıcından itibaren yeniden, istediğiniz cihazı kullanabilirsiniz.",
+          text: "Bir dönemin sıralamasının tek bir oyuncunun yaptıklarını göstermesi için Dünya Savaşı dönemlerinde daha sıkı bir cihaz kuralı geçerlidir. Hesabınız bir dönemdeki ilk madalyasını kazandığı anda, madalyanın kazanıldığı cihaz o dönem için hesabın cihazı olur. Dönem sona erene kadar hesap başka hiçbir cihazdan açılamaz. Bir dönemdeki ilk madalyanızdan önce ve bir sonraki dönemin başlangıcından itibaren yeniden, istediğiniz cihazı kullanabilirsiniz.",
         },
         {
           type: "p",
-          text: "Bir baskı sırasında cihazınız kaybolur, bozulur veya değiştirilirse ya da cihaz değiştirmek için başka haklı bir nedeniniz varsa, bize [contact@geofastgames.com](mailto:contact@geofastgames.com) adresinden veya Discord'da yazın ve ne olduğunu açıklayın. Ekibimizden bir kişi hesabın kayıtlarını inceler ve talebin gerçek olduğu durumlarda hesabı yeni cihazınıza taşır. Her durumu ayrı ayrı değerlendirerek karar veririz; kural, adil oyuncuları dışarıda bırakmak için değil, paylaşılan hesapları önlemek için vardır.",
+          text: "Bir dönem sırasında cihazınız kaybolur, bozulur veya değiştirilirse ya da cihaz değiştirmek için başka haklı bir nedeniniz varsa, bize [contact@geofastgames.com](mailto:contact@geofastgames.com) adresinden veya Discord'da yazın ve ne olduğunu açıklayın. Ekibimizden bir kişi hesabın kayıtlarını inceler ve talebin gerçek olduğu durumlarda hesabı yeni cihazınıza taşır. Her durumu ayrı ayrı değerlendirerek karar veririz; kural, adil oyuncuları dışarıda bırakmak için değil, paylaşılan hesapları önlemek için vardır.",
         },
         {
           type: "p",
@@ -210,7 +210,7 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
-          text: "Hesap paylaşımı, bir hesaba giriş yapılan ve hesabın oynandığı cihazların kayıtları üzerinden denetlenir. Dünya Savaşı baskılarının cihaz kuralı (3. bölüm) otomatik olarak uygulanır. Buna ek olarak, bir baskı sona ermeden önce ekibimiz önde gelen hesapları inceler. Kayıtlar bir hesapta birden fazla kişinin oynadığını gösteriyorsa, bu şekilde elde edilen madalyaları, sıralamadaki yeri, unvanları ve ödülleri kaldırabilir ve hesabı o baskının ödüllerinin dışında bırakabiliriz. Tekrarlanan hesap paylaşımı yukarıda açıklanan kademelerle cezalandırılır. Bu kararları otomatik bir kontrol değil, bir kişi verir.",
+          text: "Hesap paylaşımı, bir hesaba giriş yapılan ve hesabın oynandığı cihazların kayıtları üzerinden denetlenir. Dünya Savaşı dönemlerinin cihaz kuralı (3. bölüm) otomatik olarak uygulanır. Buna ek olarak, bir dönem sona ermeden önce ekibimiz önde gelen hesapları inceler. Kayıtlar bir hesapta birden fazla kişinin oynadığını gösteriyorsa, bu şekilde elde edilen madalyaları, sıralamadaki yeri, unvanları ve ödülleri kaldırabilir ve hesabı o dönemin ödüllerinin dışında bırakabiliriz. Tekrarlanan hesap paylaşımı yukarıda açıklanan kademelerle cezalandırılır. Bu kararları otomatik bir kontrol değil, bir kişi verir.",
         },
         {
           type: "p",

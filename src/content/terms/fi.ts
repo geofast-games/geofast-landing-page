@@ -90,11 +90,11 @@ export const fi: TermsContent = {
         },
         {
           type: "p",
-          text: "Maailmansodan painoksissa on tiukempi laitesääntö, jotta painoksen sijoitukset osoittavat, mitä yksi pelaaja on saanut aikaan. Heti kun tilisi voittaa ensimmäisen mitalinsa painoksessa, laitteesta, jolla se voitettiin, tulee tilin laite kyseisen painoksen ajaksi. Tiliä ei voi avata millään muulla laitteella ennen painoksen päättymistä. Ennen painoksen ensimmäistä mitaliasi ja jälleen seuraavan painoksen alusta lähtien voit käyttää mitä tahansa laitetta.",
+          text: "Maailmansodan kierroksilla on tiukempi laitesääntö, jotta kierroksen sijoitukset osoittavat, mitä yksi pelaaja on saanut aikaan. Heti kun tilisi voittaa ensimmäisen mitalinsa kierroksella, laitteesta, jolla se voitettiin, tulee tilin laite kyseisen kierroksen ajaksi. Tiliä ei voi avata millään muulla laitteella ennen kierroksen päättymistä. Ennen kierroksen ensimmäistä mitaliasi ja jälleen seuraavan kierroksen alusta lähtien voit käyttää mitä tahansa laitetta.",
         },
         {
           type: "p",
-          text: "Jos laitteesi katoaa, rikkoutuu tai vaihdetaan painoksen aikana tai sinulla on muu hyvä syy vaihtaa laitetta, kirjoita meille osoitteeseen [contact@geofastgames.com](mailto:contact@geofastgames.com) tai Discordissa ja kerro, mitä tapahtui. Henkilökuntamme jäsen käy läpi tilin tietueet ja siirtää tilin uuteen laitteeseesi, jos pyyntö on aito. Ratkaisemme asian tapauskohtaisesti; säännön tarkoitus on estää jaetut tilit, ei sulkea reiluja pelaajia ulos.",
+          text: "Jos laitteesi katoaa, rikkoutuu tai vaihdetaan kierroksen aikana tai sinulla on muu hyvä syy vaihtaa laitetta, kirjoita meille osoitteeseen [contact@geofastgames.com](mailto:contact@geofastgames.com) tai Discordissa ja kerro, mitä tapahtui. Henkilökuntamme jäsen käy läpi tilin tietueet ja siirtää tilin uuteen laitteeseesi, jos pyyntö on aito. Ratkaisemme asian tapauskohtaisesti; säännön tarkoitus on estää jaetut tilit, ei sulkea reiluja pelaajia ulos.",
         },
         {
           type: "p",
@@ -208,7 +208,7 @@ export const fi: TermsContent = {
         },
         {
           type: "p",
-          text: "Tilien jakamista valvotaan niiden laitteiden tietueiden avulla, joilta tilille kirjaudutaan ja joilla sillä pelataan. Maailmansodan painosten laitesääntöä (osio 3) sovelletaan automaattisesti. Lisäksi henkilökuntamme tarkastaa kärkisijoilla olevat tilit ennen painoksen päättymistä. Jos tietueet osoittavat, että tilillä on pelannut useampi kuin yksi henkilö, voimme poistaa tällä tavoin saadut mitalit, sijoituksen, tittelit ja palkinnot ja sulkea tilin kyseisen painoksen palkintojen ulkopuolelle. Toistuvasta tilin jakamisesta rangaistaan edellä kuvatuin portain. Nämä päätökset tekee ihminen, ei automaattinen tarkistus.",
+          text: "Tilien jakamista valvotaan niiden laitteiden tietueiden avulla, joilta tilille kirjaudutaan ja joilla sillä pelataan. Maailmansodan kierrosten laitesääntöä (osio 3) sovelletaan automaattisesti. Lisäksi henkilökuntamme tarkastaa kärkisijoilla olevat tilit ennen kierroksen päättymistä. Jos tietueet osoittavat, että tilillä on pelannut useampi kuin yksi henkilö, voimme poistaa tällä tavoin saadut mitalit, sijoituksen, tittelit ja palkinnot ja sulkea tilin kyseisen kierroksen palkintojen ulkopuolelle. Toistuvasta tilin jakamisesta rangaistaan edellä kuvatuin portain. Nämä päätökset tekee ihminen, ei automaattinen tarkistus.",
         },
         {
           type: "p",
