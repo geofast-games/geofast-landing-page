@@ -19,7 +19,7 @@ export const tr: PrivacyContent = {
     "Geofast: Battle of Nations hangi verileri toplar, bunları nasıl kullanır, kimlerle paylaşır ve silinmelerini nasıl talep edebilirsiniz.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Gizlilik Politikası",
-  lastUpdated: "Son güncelleme: 4 Aralık 2026",
+  lastUpdated: "Son güncelleme: 8 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   legalBasisLabel: "Hukuki dayanak:",
@@ -72,8 +72,8 @@ export const tr: PrivacyContent = {
             ],
             [
               "IP adresi, cihaz tanımlayıcısı, telefon modeli",
-              "Hile ve gizli iş birliğini tespit etmek ve yasaklamaları uygulamak için",
-              "Maç kayıtları 30 gün, ilk açılış kaydı 90 gün, ardından arşivlenir; cihaz tanımlayıcısı hesabınızda kalır; bir yasaklama kaydı, yasağı kaldırmamıza kadar kalır",
+              "Hileyi, gizli iş birliğini ve hesap paylaşımını tespit etmek, Dünya Savaşı baskılarının tek cihaz kuralını uygulamak ve yasaklamaları uygulamak için",
+              "Maç kayıtları 30 gün, giriş ve ilk açılış kayıtları 90 gün, ardından arşivlenir; cihaz tanımlayıcısı hesabınızda kalır; bir yasaklama kaydı, yasağı kaldırmamıza kadar kalır",
             ],
             [
               "Web mağazası siparişleri: Oyuncu Kodu, satın alınan ürün, fiyat, para birimi, ülke, iade durumu",
@@ -102,7 +102,7 @@ export const tr: PrivacyContent = {
           type: "ul",
           items: [
             "Sohbet özel değildir. Mesajlar, moderatörlerin şikâyetleri inceleyebilmesi için en fazla 15 gün (savaş sohbeti) veya 90 gün (diğer sohbetler) saklanır; her mesaj otomatik bir filtreden geçer ve bu özelliği açtığımızda mesajlar ayrıca Google'ın Gemini hizmeti tarafından sınıflandırılır.",
-            "Hileyi yakalamak ve yasaklamaların etkili olmasını sağlamak için oynarken IP adresinizi ve bir cihaz tanımlayıcısını kaydediyoruz.",
+            "Hileyi ve hesap paylaşımını yakalamak ve yasaklamaların etkili olmasını sağlamak için giriş yaptığınızda ve oynarken IP adresinizi ve bir cihaz tanımlayıcısını kaydediyoruz.",
             "Sunucularımız Almanya'nın Frankfurt şehrindedir. Kullandığımız birkaç sağlayıcı (Google, Apple, Xsolla) verileri Avrupa Birliği dışında işler.",
             "Canlı veritabanımızda süresi dolan kayıtlar (savaş sohbeti dışındaki sohbetler, maç kayıtları, analiz verileri ve daha fazlası) yok edilmez, Frankfurt'ta arşivlenir. Bkz. “Verileri ne kadar süre saklıyoruz”.",
           ],
@@ -206,7 +206,8 @@ export const tr: PrivacyContent = {
           type: "ul",
           items: [
             "Oyunu ilk kez açtığınızda cihaz tanımlayıcınızı, telefon modelinizi, platformu ve IP adresinizi, tamamladığınız eğitim adımlarıyla birlikte kaydederiz. Bu kayıt 90 gün sonra canlı veritabanından çıkar ve arşivlenir.",
-            "Her çevrimiçi maç için hangi hesapların katıldığını, cihaz tanımlayıcıları ve IP adresleriyle birlikte kaydederiz. Otomatik bir kontrol, son kayıtları düzenli olarak tarayıp aynı maçlara rastlantının izin verdiğinden çok daha sık düşen oyuncu çiftlerini arar. Maç kayıtları 30 gün sonra canlı veritabanından çıkar ve arşivlenir.",
+            "Her çevrimiçi maç için hangi hesapların katıldığını, cihaz tanımlayıcıları ve IP adresleriyle birlikte kaydederiz. Otomatik bir kontrol, son kayıtları düzenli olarak tarayıp aynı maçlara rastlantının izin verdiğinden çok daha sık düşen oyuncu çiftlerini arar. Ekibimiz bu kayıtları, bir hesabın birkaç cihazdan veya birkaç kişi tarafından oynanıp oynanmadığını görmek için de kullanır; Şartlarımız buna izin vermez. Maç kayıtları 30 gün sonra canlı veritabanından çıkar ve arşivlenir.",
+            "Hesabınıza her giriş yapıldığında saati, cihaz tanımlayıcınızı, telefon modelinizi, platformu ve IP adresinizi kaydederiz. Bu kaydı, Şartlarımızda belirtilen Dünya Savaşı baskılarının tek cihaz kuralını uygulamak, bir hesabın birden fazla kişi tarafından kullanılıp kullanılmadığını görmek ve bir hesabı yeni bir cihaza taşıma taleplerini denetlemek için kullanırız. Bu kayıt 90 gün sonra canlı veritabanından çıkar ve arşivlenir.",
             "Tespit edilen hile, [Hizmet Şartlarımızda](/termsofservice) belirtildiği gibi yasaklamaya varan cezalara yol açar. Ceza geçmişi hesabınızda kalır ve herhangi bir cezanın bir kişi tarafından incelenmesini isteyebilirsiniz.",
             "Bir cihaz yasağı, o cihazdan açılan yeni hesapları da engeller. Yasaklama kayıtlarının bitiş tarihi yoktur; bir inceleme yasağın hatalı olduğunu gösterdiğinde bunları kaldırırız.",
           ],
@@ -389,6 +390,7 @@ export const tr: PrivacyContent = {
               "90 gün (XP geçmişi: son etkinliğinizden 90 gün sonra), ardından arşivlenir",
             ],
             ["IP adresi ve telefon modeli içeren ilk açılış kaydı", "90 gün, ardından arşivlenir"],
+            ["IP adresi, cihaz tanımlayıcısı ve telefon modeli içeren giriş kayıtları", "90 gün, ardından arşivlenir"],
             [
               "IP adresi ve cihaz tanımlayıcısı içeren maç başına katılımcı kayıtları",
               "30 gün, ardından arşivlenir",

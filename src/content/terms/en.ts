@@ -15,7 +15,7 @@ export const en: TermsContent = {
     "The rules for playing Geofast: Battle of Nations: accounts, conduct, moderation and appeals, purchases, the Battle Pass and the web shop, changes, and your rights.",
   gameName: "Geofast: Battle of Nations",
   docName: "Terms of Service",
-  lastUpdated: "Last updated: December 4, 2026",
+  lastUpdated: "Last updated: December 8, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   contact: {
@@ -78,7 +78,15 @@ export const en: TermsContent = {
         },
         {
           type: "p",
-          text: "Sharing an account with another person is not allowed, because it gives an unfair advantage in leaderboards and rankings. Having more than one account is allowed, as long as none of them is used to gain an unfair advantage, to fix matches, or to get around a sanction on another account. Accounts and what they contain cannot be sold, bought, traded or given away.",
+          text: "An account is for one person. Letting anyone else play on your account, or playing on someone else's, is not allowed, whoever it is (a friend, a family member, a teammate or a paid service) and whichever device is used, because it gives an unfair advantage in leaderboards and rankings. Having more than one account is allowed, as long as none of them is used to gain an unfair advantage, to fix matches, or to get around a sanction on another account. Accounts and what they contain cannot be sold, bought, traded or given away.",
+        },
+        {
+          type: "p",
+          text: "World War editions have a stricter device rule, so that an edition's ranking shows what one player did. As soon as your account wins its first medal in an edition, the device it was won on becomes the account's device for that edition. Until the edition ends, the account cannot be opened from any other device. Before your first medal of an edition, and again from the start of the next edition, you can use any device.",
+        },
+        {
+          type: "p",
+          text: "If your device is lost, broken or replaced during an edition, or you have another good reason to change device, write to us at [contact@geofastgames.com](mailto:contact@geofastgames.com) or on Discord and explain what happened. A member of our staff looks at the account's records and, where the request is genuine, moves the account to your new device. We decide case by case; the rule is there to stop shared accounts, not to keep fair players out.",
         },
         {
           type: "p",
@@ -119,7 +127,7 @@ export const en: TermsContent = {
             "use cheats, exploits, bots, automation, modified clients, or any tool that interferes with the game or its servers;",
             "exploit bugs to gain an advantage instead of reporting them;",
             "collude with other players, fix matches, trade wins, or otherwise manipulate rankings, leaderboards or rewards, including with additional accounts;",
-            "share, sell, buy or transfer accounts, or trade virtual items outside the game;",
+            "share, sell, buy or transfer accounts, play on someone else's account or let someone else play on yours, or trade virtual items outside the game;",
             "harass, threaten, insult or bully other players, or post hateful, sexual, violent or otherwise abusive content;",
             "impersonate other players, our staff, or any person or organisation;",
             "spam, advertise, or share links to harmful content;",
@@ -189,6 +197,10 @@ export const en: TermsContent = {
         {
           type: "p",
           text: "Cheating and collusion are punished in steps. A player is warned first, once. Penalties escalate only when there is new evidence after the warning and with time between steps: resets of rankings and currencies, then a full reset of progress, and finally a permanent ban of the device, which also blocks new accounts created from it. Accounts involved in serious or repeated cheating can be closed. Before applying a reset we save a snapshot of the account, so that a penalty which turns out to be wrong can be reversed. The record of penalties stays on your account.",
+        },
+        {
+          type: "p",
+          text: "Account sharing is checked through the records of the devices an account logs in and plays from. The device rule of World War editions (section 3) is applied automatically. In addition, before an edition ends our staff review the leading accounts. Where the records show that an account was played by more than one person, we can remove the medals, rank, titles and prizes obtained that way and exclude the account from that edition's prizes. Repeated account sharing is punished in the steps described above. These decisions are made by a person, not by an automated check.",
         },
         {
           type: "p",

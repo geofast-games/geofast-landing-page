@@ -23,7 +23,7 @@ export const fi: TermsContent = {
     "Säännöt Geofast: Battle of Nations -pelin pelaamiseen: tilit, käytös, moderointi ja valitukset, ostokset, Taistelupassi ja verkkokauppa, muutokset ja oikeutesi.",
   gameName: "Geofast: Battle of Nations",
   docName: "Käyttöehdot",
-  lastUpdated: "Päivitetty viimeksi: 4. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 8. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
@@ -86,7 +86,15 @@ export const fi: TermsContent = {
         },
         {
           type: "p",
-          text: "Tilin jakaminen toisen henkilön kanssa ei ole sallittua, koska se antaa epäreilun edun tulostaulukoissa ja sijoituksissa. Useamman kuin yhden tilin pitäminen on sallittua, kunhan mitään niistä ei käytetä epäreilun edun hankkimiseen, otteluiden sopimiseen tai toiselle tilille määrätyn seuraamuksen kiertämiseen. Tilejä ja niiden sisältöä ei voi myydä, ostaa, vaihtaa eikä antaa pois.",
+          text: "Tili on yhtä henkilöä varten. Kenenkään muun päästäminen pelaamaan tililläsi tai jonkun toisen tilillä pelaaminen ei ole sallittua, olipa kyseessä kuka tahansa (ystävä, perheenjäsen, joukkuetoveri tai maksullinen palvelu) ja käytettiinpä mitä laitetta tahansa, koska se antaa epäreilun edun tulostaulukoissa ja sijoituksissa. Useamman kuin yhden tilin pitäminen on sallittua, kunhan mitään niistä ei käytetä epäreilun edun hankkimiseen, otteluiden sopimiseen tai toiselle tilille määrätyn seuraamuksen kiertämiseen. Tilejä ja niiden sisältöä ei voi myydä, ostaa, vaihtaa eikä antaa pois.",
+        },
+        {
+          type: "p",
+          text: "Maailmansodan painoksissa on tiukempi laitesääntö, jotta painoksen sijoitukset osoittavat, mitä yksi pelaaja on saanut aikaan. Heti kun tilisi voittaa ensimmäisen mitalinsa painoksessa, laitteesta, jolla se voitettiin, tulee tilin laite kyseisen painoksen ajaksi. Tiliä ei voi avata millään muulla laitteella ennen painoksen päättymistä. Ennen painoksen ensimmäistä mitaliasi ja jälleen seuraavan painoksen alusta lähtien voit käyttää mitä tahansa laitetta.",
+        },
+        {
+          type: "p",
+          text: "Jos laitteesi katoaa, rikkoutuu tai vaihdetaan painoksen aikana tai sinulla on muu hyvä syy vaihtaa laitetta, kirjoita meille osoitteeseen [contact@geofastgames.com](mailto:contact@geofastgames.com) tai Discordissa ja kerro, mitä tapahtui. Henkilökuntamme jäsen käy läpi tilin tietueet ja siirtää tilin uuteen laitteeseesi, jos pyyntö on aito. Ratkaisemme asian tapauskohtaisesti; säännön tarkoitus on estää jaetut tilit, ei sulkea reiluja pelaajia ulos.",
         },
         {
           type: "p",
@@ -127,7 +135,7 @@ export const fi: TermsContent = {
             "käyttää huijauksia, hyväksikäytettäviä virheitä, botteja, automaatiota, muokattuja asiakasohjelmia tai mitään työkalua, joka häiritsee peliä tai sen palvelimia;",
             "hyödyntää virheitä edun saamiseksi sen sijaan, että ilmoittaisit niistä;",
             "tehdä salaista yhteistyötä muiden pelaajien kanssa, sopia otteluita, vaihtaa voittoja tai muutoin manipuloida sijoituksia, tulostaulukoita tai palkintoja, myös lisätilien avulla;",
-            "jakaa, myydä, ostaa tai siirtää tilejä tai käydä kauppaa virtuaaliesineillä pelin ulkopuolella;",
+            "jakaa, myydä, ostaa tai siirtää tilejä, pelata jonkun toisen tilillä tai antaa jonkun toisen pelata omallasi tai käydä kauppaa virtuaaliesineillä pelin ulkopuolella;",
             "häiritä, uhkailla, loukata tai kiusata muita pelaajia tai julkaista vihamielistä, seksuaalista, väkivaltaista tai muutoin hyväksikäyttävää sisältöä;",
             "esiintyä muina pelaajina, henkilökuntanamme tai minään henkilönä tai organisaationa;",
             "roskapostittaa, mainostaa tai jakaa linkkejä haitalliseen sisältöön;",
@@ -197,6 +205,10 @@ export const fi: TermsContent = {
         {
           type: "p",
           text: "Huijaamisesta ja salaisesta yhteistyöstä rangaistaan portaittain. Pelaajaa varoitetaan ensin, kerran. Rangaistukset kovenevat vain, kun varoituksen jälkeen ilmenee uutta näyttöä, ja portaiden välillä on aikaa: sijoitusten ja valuuttojen nollaus, sitten edistymisen täydellinen nollaus ja lopuksi laitteen pysyvä porttikielto, joka estää myös siitä luodut uudet tilit. Vakavaan tai toistuvaan huijaamiseen osallistuneet tilit voidaan sulkea. Ennen nollauksen tekemistä tallennamme tilistä tilannekuvan, jotta vääräksi osoittautuva rangaistus voidaan perua. Merkintä rangaistuksista säilyy tililläsi.",
+        },
+        {
+          type: "p",
+          text: "Tilien jakamista valvotaan niiden laitteiden tietueiden avulla, joilta tilille kirjaudutaan ja joilla sillä pelataan. Maailmansodan painosten laitesääntöä (osio 3) sovelletaan automaattisesti. Lisäksi henkilökuntamme tarkastaa kärkisijoilla olevat tilit ennen painoksen päättymistä. Jos tietueet osoittavat, että tilillä on pelannut useampi kuin yksi henkilö, voimme poistaa tällä tavoin saadut mitalit, sijoituksen, tittelit ja palkinnot ja sulkea tilin kyseisen painoksen palkintojen ulkopuolelle. Toistuvasta tilin jakamisesta rangaistaan edellä kuvatuin portain. Nämä päätökset tekee ihminen, ei automaattinen tarkistus.",
         },
         {
           type: "p",

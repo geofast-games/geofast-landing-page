@@ -12,7 +12,7 @@ export const nl: PrivacyContent = {
     "Welke gegevens Geofast: Battle of Nations verzamelt, hoe ze worden gebruikt, met wie ze worden gedeeld en hoe je verwijdering aanvraagt.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacyverklaring",
-  lastUpdated: "Laatst bijgewerkt: 4 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 8 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   legalBasisLabel: "Rechtsgrond:",
@@ -65,8 +65,8 @@ export const nl: PrivacyContent = {
             ],
             [
               "IP-adres, apparaat-ID, telefoonmodel",
-              "Om valsspelen en samenspel op te sporen en bans af te dwingen",
-              "Gevechtsrecords 30 dagen en record van de eerste start 90 dagen, daarna gearchiveerd; de apparaat-ID blijft bij je account; een banrecord blijft tot we de ban opheffen",
+              "Om valsspelen, samenspel en het delen van accounts op te sporen, de één-apparaatregel van de edities van de Wereldoorlog toe te passen en bans af te dwingen",
+              "Gevechtsrecords 30 dagen, inlogrecords en record van de eerste start 90 dagen, daarna gearchiveerd; de apparaat-ID blijft bij je account; een banrecord blijft tot we de ban opheffen",
             ],
             [
               "Webshopbestellingen: Spelerscode, wat er is gekocht, prijs, valuta, land, terugbetalingsstatus",
@@ -95,7 +95,7 @@ export const nl: PrivacyContent = {
           type: "ul",
           items: [
             "Chat is niet privé. Berichten worden tot 15 dagen (gevechtschat) of 90 dagen (andere chat) bewaard zodat moderators meldingen kunnen bekijken; elk bericht gaat door een automatisch filter, en wanneer we die functie inschakelen, worden berichten ook geclassificeerd door de Gemini-dienst van Google.",
-            "We registreren je IP-adres en een apparaat-ID wanneer je speelt, om valsspelen op te sporen en bans te laten standhouden.",
+            "We registreren je IP-adres en een apparaat-ID wanneer je inlogt en wanneer je speelt, om valsspelen en het delen van accounts op te sporen en bans te laten standhouden.",
             "Onze servers staan in Frankfurt, Duitsland. Enkele leveranciers die we gebruiken (Google, Apple, Xsolla) verwerken gegevens buiten de Europese Unie.",
             "Records die uit onze live database verlopen (chat behalve gevechtschat, gevechtsrecords, analysegegevens en meer) worden in Frankfurt gearchiveerd in plaats van vernietigd. Zie 'Hoe lang we gegevens bewaren'.",
           ],
@@ -199,7 +199,8 @@ export const nl: PrivacyContent = {
           type: "ul",
           items: [
             "Bij de eerste start van de game registreren we je apparaat-ID, telefoonmodel, platform en IP-adres, samen met de stappen van de tutorial die je voltooit. Dit record verlaat de live database na 90 dagen en wordt gearchiveerd.",
-            "Van elk onlinegevecht registreren we welke accounts meededen, met hun apparaat-ID en IP-adres. Een automatische controle doorzoekt regelmatig recente records op paren spelers die veel vaker in dezelfde gevechten terechtkomen dan het toeval toelaat. Gevechtsrecords verlaten de live database na 30 dagen en worden gearchiveerd.",
+            "Van elk onlinegevecht registreren we welke accounts meededen, met hun apparaat-ID en IP-adres. Een automatische controle doorzoekt regelmatig recente records op paren spelers die veel vaker in dezelfde gevechten terechtkomen dan het toeval toelaat. Onze medewerkers gebruiken deze records ook om na te gaan of op een account vanaf meerdere apparaten of door meerdere personen wordt gespeeld, wat onze gebruiksvoorwaarden niet toestaan. Gevechtsrecords verlaten de live database na 30 dagen en worden gearchiveerd.",
+            "Telkens wanneer je account inlogt, registreren we het tijdstip, je apparaat-ID, telefoonmodel, platform en IP-adres. We gebruiken dit record om de in onze gebruiksvoorwaarden vastgelegde één-apparaatregel van de edities van de Wereldoorlog toe te passen, om na te gaan of een account door meer dan één persoon wordt gebruikt, en om verzoeken te controleren om een account naar een nieuw apparaat over te zetten. Het verlaat de live database na 90 dagen en wordt gearchiveerd.",
             "Vastgesteld valsspelen leidt tot straffen, tot en met een ban, zoals beschreven in onze [gebruiksvoorwaarden](/termsofservice). De strafgeschiedenis blijft bij je account, en je kunt elke straf door een mens laten beoordelen.",
             "Een apparaatban blokkeert ook nieuwe accounts vanaf dat apparaat. Banrecords hebben geen einddatum; we verwijderen ze wanneer een beoordeling aantoont dat de ban onterecht was.",
           ],
@@ -382,6 +383,7 @@ export const nl: PrivacyContent = {
               "90 dagen (XP-geschiedenis: 90 dagen na je laatste activiteit), daarna gearchiveerd",
             ],
             ["Record van de eerste start met IP-adres en telefoonmodel", "90 dagen, daarna gearchiveerd"],
+            ["Inlogrecords met IP-adres, apparaat-ID en telefoonmodel", "90 dagen, daarna gearchiveerd"],
             [
               "Deelnemersrecords per gevecht met IP-adres en apparaat-ID",
               "30 dagen, daarna gearchiveerd",

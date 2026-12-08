@@ -12,7 +12,7 @@ export const fr: PrivacyContent = {
     "Quelles données Geofast: Battle of Nations collecte, comment elles sont utilisées, avec qui elles sont partagées et comment en demander la suppression.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Politique de confidentialité",
-  lastUpdated: "Dernière mise à jour : 4 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 8 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   legalBasisLabel: "Base légale :",
@@ -65,8 +65,8 @@ export const fr: PrivacyContent = {
             ],
             [
               "Adresse IP, identifiant d'appareil, modèle de téléphone",
-              "Pour détecter la tricherie et la collusion et faire respecter les bannissements",
-              "Enregistrements de partie 30 jours et enregistrement du premier lancement 90 jours, puis archivés ; l'identifiant d'appareil reste lié à votre compte ; un enregistrement de bannissement reste jusqu'à ce que nous levions le bannissement",
+              "Pour détecter la tricherie, la collusion et le partage de compte, appliquer la règle de l'appareil unique des éditions de la Guerre mondiale et faire respecter les bannissements",
+              "Enregistrements de partie 30 jours, enregistrements de connexion et du premier lancement 90 jours, puis archivés ; l'identifiant d'appareil reste lié à votre compte ; un enregistrement de bannissement reste jusqu'à ce que nous levions le bannissement",
             ],
             [
               "Commandes de la boutique web : Code Joueur, article acheté, prix, devise, pays, statut de remboursement",
@@ -95,7 +95,7 @@ export const fr: PrivacyContent = {
           type: "ul",
           items: [
             "Le chat n'est pas privé. Les messages sont conservés jusqu'à 15 jours (chat de bataille) ou 90 jours (autres chats) pour que les modérateurs puissent examiner les signalements ; chaque message passe par un filtre automatique et, lorsque nous activons cette fonction, les messages sont aussi classifiés par le service Gemini de Google.",
-            "Nous enregistrons votre adresse IP et un identifiant d'appareil lorsque vous jouez, pour repérer la tricherie et faire respecter les bannissements.",
+            "Nous enregistrons votre adresse IP et un identifiant d'appareil lorsque vous vous connectez et lorsque vous jouez, pour repérer la tricherie et le partage de compte et faire respecter les bannissements.",
             "Nos serveurs se trouvent à Francfort, en Allemagne. Quelques prestataires que nous utilisons (Google, Apple, Xsolla) traitent des données en dehors de l'Union européenne.",
             "Les enregistrements qui expirent de notre base de données active (chats autres que le chat de bataille, enregistrements de partie, données d'analyse et autres) sont archivés à Francfort plutôt que détruits. Voir « Combien de temps nous conservons les données ».",
           ],
@@ -199,7 +199,8 @@ export const fr: PrivacyContent = {
           type: "ul",
           items: [
             "Au premier lancement du jeu, nous enregistrons votre identifiant d'appareil, votre modèle de téléphone, la plateforme et votre adresse IP, ainsi que les étapes du tutoriel que vous terminez. Cet enregistrement quitte la base de données active après 90 jours et est archivé.",
-            "Pour chaque partie en ligne, nous enregistrons les comptes qui y ont participé, avec leur identifiant d'appareil et leur adresse IP. Une vérification automatique parcourt régulièrement les enregistrements récents à la recherche de paires de joueurs qui se retrouvent dans les mêmes parties bien plus souvent que le hasard ne le permet. Les enregistrements de partie quittent la base de données active après 30 jours et sont archivés.",
+            "Pour chaque partie en ligne, nous enregistrons les comptes qui y ont participé, avec leur identifiant d'appareil et leur adresse IP. Une vérification automatique parcourt régulièrement les enregistrements récents à la recherche de paires de joueurs qui se retrouvent dans les mêmes parties bien plus souvent que le hasard ne le permet. Notre équipe utilise aussi ces enregistrements pour voir si un compte est utilisé pour jouer depuis plusieurs appareils ou par plusieurs personnes, ce que nos conditions d'utilisation n'autorisent pas. Les enregistrements de partie quittent la base de données active après 30 jours et sont archivés.",
+            "Chaque fois que votre compte se connecte, nous enregistrons l'heure, votre identifiant d'appareil, votre modèle de téléphone, la plateforme et votre adresse IP. Nous utilisons cet enregistrement pour appliquer la règle de l'appareil unique des éditions de la Guerre mondiale prévue par nos conditions d'utilisation, pour voir si un compte est utilisé par plus d'une personne et pour vérifier les demandes de transfert d'un compte vers un nouvel appareil. Il quitte la base de données active après 90 jours et est archivé.",
             "La tricherie détectée entraîne des sanctions, pouvant aller jusqu'au bannissement, comme le précisent nos [conditions d'utilisation](/termsofservice). L'historique des sanctions reste lié à votre compte, et vous pouvez demander à une personne de réexaminer toute sanction.",
             "Un bannissement d'appareil bloque aussi les nouveaux comptes créés depuis cet appareil. Les enregistrements de bannissement n'ont pas de date de fin ; nous les retirons lorsqu'un réexamen montre que le bannissement était erroné.",
           ],
@@ -382,6 +383,7 @@ export const fr: PrivacyContent = {
               "90 jours (historique d'XP : 90 jours après votre dernière activité), puis archivé",
             ],
             ["Enregistrement du premier lancement avec adresse IP et modèle de téléphone", "90 jours, puis archivé"],
+            ["Enregistrements de connexion avec adresse IP, identifiant d'appareil et modèle de téléphone", "90 jours, puis archivés"],
             [
               "Enregistrements des participants par partie avec adresse IP et identifiant d'appareil",
               "30 jours, puis archivés",

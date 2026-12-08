@@ -13,7 +13,7 @@ export const en: PrivacyContent = {
     "What data Geofast: Battle of Nations collects, how it is used, who it is shared with, and how to request deletion.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacy Policy",
-  lastUpdated: "Last updated: December 4, 2026",
+  lastUpdated: "Last updated: December 8, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   legalBasisLabel: "Legal basis:",
@@ -66,8 +66,8 @@ export const en: PrivacyContent = {
             ],
             [
               "IP address, device identifier, phone model",
-              "To detect cheating and collusion and to enforce bans",
-              "Match records 30 days and first-launch record 90 days, then archived; the device identifier stays with your account; a ban record stays until we lift the ban",
+              "To detect cheating, collusion and account sharing, to apply the one-device rule of World War editions, and to enforce bans",
+              "Match records 30 days, login and first-launch records 90 days, then archived; the device identifier stays with your account; a ban record stays until we lift the ban",
             ],
             [
               "Web shop orders: Player Code, what was bought, price, currency, country, refund status",
@@ -96,7 +96,7 @@ export const en: PrivacyContent = {
           type: "ul",
           items: [
             "Chat is not private. Messages are kept for up to 15 days (battle chat) or 90 days (other chat) so moderators can review reports, every message passes an automated filter, and when we switch it on, messages are also classified by Google's Gemini service.",
-            "We record your IP address and a device identifier when you play, to catch cheating and to make bans stick.",
+            "We record your IP address and a device identifier when you log in and when you play, to catch cheating and account sharing and to make bans stick.",
             "Our servers are in Frankfurt, Germany. A few providers we use (Google, Apple, Xsolla) process data outside the European Union.",
             "Records that expire from our live database (chat other than battle chat, match records, analytics and more) are archived in Frankfurt rather than destroyed. See how long we keep data.",
           ],
@@ -200,7 +200,8 @@ export const en: PrivacyContent = {
           type: "ul",
           items: [
             "When you first launch the game, we record your device identifier, phone model, platform and IP address, together with the steps of the tutorial you complete. This record leaves the live database after 90 days and is archived.",
-            "For every online match we record which accounts took part, with their device identifier and IP address. An automated check regularly looks through recent records for pairs of players who land in the same matches far more often than chance allows. Match records leave the live database after 30 days and are archived.",
+            "For every online match we record which accounts took part, with their device identifier and IP address. An automated check regularly looks through recent records for pairs of players who land in the same matches far more often than chance allows. Our staff also use these records to see whether an account is played from several devices or by several people, which our Terms do not allow. Match records leave the live database after 30 days and are archived.",
+            "Each time your account logs in, we record the time, your device identifier, phone model, platform and IP address. We use this record to apply the one-device rule of World War editions set out in our Terms, to see whether an account is used by more than one person, and to check requests to move an account to a new device. It leaves the live database after 90 days and is archived.",
             "Detected cheating leads to penalties, up to a ban, as set out in our [Terms of Service](/termsofservice). The penalty history stays on your account, and you can ask a person to review any penalty.",
             "A device ban also blocks new accounts from that device. Ban records have no end date; we remove them when a review shows the ban was wrong.",
           ],
@@ -383,6 +384,7 @@ export const en: PrivacyContent = {
               "90 days (XP history: 90 days after your last activity), then archived",
             ],
             ["First-launch record with IP address and phone model", "90 days, then archived"],
+            ["Login records with IP address, device identifier and phone model", "90 days, then archived"],
             [
               "Per-match participant records with IP address and device identifier",
               "30 days, then archived",

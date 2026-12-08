@@ -19,7 +19,7 @@ export const pl: PrivacyContent = {
     "Jakie dane zbiera Geofast: Battle of Nations, jak są wykorzystywane, komu są udostępniane i jak zażądać ich usunięcia.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Polityka prywatności",
-  lastUpdated: "Ostatnia aktualizacja: 4 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 8 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   legalBasisLabel: "Podstawa prawna:",
@@ -72,8 +72,8 @@ export const pl: PrivacyContent = {
             ],
             [
               "Adres IP, identyfikator urządzenia, model telefonu",
-              "Aby wykrywać oszustwa i zmowy oraz egzekwować blokady",
-              "Zapisy meczów 30 dni, a zapis pierwszego uruchomienia 90 dni, następnie archiwizowane; identyfikator urządzenia pozostaje przy Twoim koncie; wpis o blokadzie pozostaje do czasu jej zdjęcia przez nas",
+              "Aby wykrywać oszustwa, zmowy i współdzielenie kont, stosować zasadę jednego urządzenia w edycjach Wojny Światowej oraz egzekwować blokady",
+              "Zapisy meczów 30 dni, zapisy logowań i pierwszego uruchomienia 90 dni, następnie archiwizowane; identyfikator urządzenia pozostaje przy Twoim koncie; wpis o blokadzie pozostaje do czasu jej zdjęcia przez nas",
             ],
             [
               "Zamówienia ze sklepu internetowego: Kod gracza, co zostało kupione, cena, waluta, kraj, status zwrotu",
@@ -102,7 +102,7 @@ export const pl: PrivacyContent = {
           type: "ul",
           items: [
             "Czat nie jest prywatny. Wiadomości są przechowywane do 15 dni (czat bitewny) lub 90 dni (pozostały czat), aby moderatorzy mogli rozpatrywać zgłoszenia; każda wiadomość przechodzi przez automatyczny filtr, a gdy włączymy tę funkcję, wiadomości będą dodatkowo klasyfikowane przez usługę Gemini firmy Google.",
-            "Gdy grasz, zapisujemy Twój adres IP i identyfikator urządzenia, aby wykrywać oszustwa i skutecznie egzekwować blokady.",
+            "Gdy się logujesz i gdy grasz, zapisujemy Twój adres IP i identyfikator urządzenia, aby wykrywać oszustwa i współdzielenie kont oraz skutecznie egzekwować blokady.",
             "Nasze serwery znajdują się we Frankfurcie w Niemczech. Kilku dostawców, z których korzystamy (Google, Apple, Xsolla), przetwarza dane poza Unią Europejską.",
             "Wpisy, które wygasają w naszej bazie produkcyjnej (czat inny niż bitewny, zapisy meczów, dane analityczne i inne), są archiwizowane we Frankfurcie, a nie niszczone. Zobacz „Jak długo przechowujemy dane”.",
           ],
@@ -206,7 +206,8 @@ export const pl: PrivacyContent = {
           type: "ul",
           items: [
             "Przy pierwszym uruchomieniu gry zapisujemy identyfikator Twojego urządzenia, model telefonu, platformę i adres IP wraz z ukończonymi przez Ciebie krokami samouczka. Ten wpis opuszcza bazę produkcyjną po 90 dniach i jest archiwizowany.",
-            "Dla każdego meczu online zapisujemy, które konta w nim uczestniczyły, wraz z ich identyfikatorem urządzenia i adresem IP. Automatyczna kontrola regularnie przegląda ostatnie wpisy w poszukiwaniu par graczy, którzy trafiają do tych samych meczów znacznie częściej, niż pozwalałby na to przypadek. Zapisy meczów opuszczają bazę produkcyjną po 30 dniach i są archiwizowane.",
+            "Dla każdego meczu online zapisujemy, które konta w nim uczestniczyły, wraz z ich identyfikatorem urządzenia i adresem IP. Automatyczna kontrola regularnie przegląda ostatnie wpisy w poszukiwaniu par graczy, którzy trafiają do tych samych meczów znacznie częściej, niż pozwalałby na to przypadek. Nasz zespół korzysta z tych wpisów także po to, by sprawdzić, czy na koncie gra się z kilku urządzeń lub czy gra na nim kilka osób, na co nasz Regulamin nie pozwala. Zapisy meczów opuszczają bazę produkcyjną po 30 dniach i są archiwizowane.",
+            "Przy każdym logowaniu na Twoje konto zapisujemy czas, identyfikator Twojego urządzenia, model telefonu, platformę i adres IP. Używamy tego wpisu, aby stosować zasadę jednego urządzenia w edycjach Wojny Światowej określoną w naszym Regulaminie, aby sprawdzić, czy z konta korzysta więcej niż jedna osoba, oraz aby weryfikować prośby o przeniesienie konta na nowe urządzenie. Wpis opuszcza bazę produkcyjną po 90 dniach i jest archiwizowany.",
             "Wykryte oszustwa skutkują karami, aż do blokady, zgodnie z naszym [Regulaminem](/termsofservice). Historia kar pozostaje przy Twoim koncie, a każdą karę możesz poddać weryfikacji przez człowieka.",
             "Blokada urządzenia blokuje również nowe konta zakładane z tego urządzenia. Wpisy o blokadach nie mają daty końcowej; usuwamy je, gdy weryfikacja wykaże, że blokada była błędna.",
           ],
@@ -389,6 +390,7 @@ export const pl: PrivacyContent = {
               "90 dni (historia XP: 90 dni od Twojej ostatniej aktywności), następnie archiwizowana",
             ],
             ["Zapis pierwszego uruchomienia z adresem IP i modelem telefonu", "90 dni, następnie archiwizowany"],
+            ["Zapisy logowań z adresem IP, identyfikatorem urządzenia i modelem telefonu", "90 dni, następnie archiwizowane"],
             [
               "Zapisy uczestników poszczególnych meczów z adresem IP i identyfikatorem urządzenia",
               "30 dni, następnie archiwizowane",

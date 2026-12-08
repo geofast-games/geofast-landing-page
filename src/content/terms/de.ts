@@ -20,7 +20,7 @@ export const de: TermsContent = {
     "Die Regeln für das Spielen von Geofast: Battle of Nations: Konto, Verhalten, Moderation und Einspruch, Käufe, Battle Pass und Webshop, Änderungen und Ihre Rechte.",
   gameName: "Geofast: Battle of Nations",
   docName: "Nutzungsbedingungen",
-  lastUpdated: "Zuletzt aktualisiert: 4. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 8. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   contact: {
@@ -83,7 +83,15 @@ export const de: TermsContent = {
         },
         {
           type: "p",
-          text: "Ein Konto mit einer anderen Person zu teilen ist nicht erlaubt, weil es in Ranglisten und Wertungen einen unfairen Vorteil verschafft. Mehr als ein Konto zu haben ist erlaubt, solange keines davon genutzt wird, um sich einen unfairen Vorteil zu verschaffen, Partien zu manipulieren oder eine Sanktion gegen ein anderes Konto zu umgehen. Konten und ihr Inhalt können nicht verkauft, gekauft, getauscht oder verschenkt werden.",
+          text: "Ein Konto ist für eine einzige Person bestimmt. Jemand anderen auf Ihrem Konto spielen zu lassen oder auf dem Konto eines anderen zu spielen ist nicht erlaubt, ganz gleich, um wen es sich handelt (einen Freund, ein Familienmitglied, einen Teamkollegen oder einen bezahlten Dienst) und welches Gerät verwendet wird, weil es in Ranglisten und Wertungen einen unfairen Vorteil verschafft. Mehr als ein Konto zu haben ist erlaubt, solange keines davon genutzt wird, um sich einen unfairen Vorteil zu verschaffen, Partien zu manipulieren oder eine Sanktion gegen ein anderes Konto zu umgehen. Konten und ihr Inhalt können nicht verkauft, gekauft, getauscht oder verschenkt werden.",
+        },
+        {
+          type: "p",
+          text: "Für Weltkrieg-Ausgaben gilt eine strengere Geräteregel, damit die Wertung einer Ausgabe zeigt, was ein einzelner Spieler geleistet hat. Sobald Ihr Konto in einer Ausgabe seine erste Medaille gewinnt, wird das Gerät, auf dem sie gewonnen wurde, für diese Ausgabe zum Gerät des Kontos. Bis zum Ende der Ausgabe kann das Konto von keinem anderen Gerät aus geöffnet werden. Vor Ihrer ersten Medaille einer Ausgabe und erneut ab Beginn der nächsten Ausgabe können Sie jedes beliebige Gerät verwenden.",
+        },
+        {
+          type: "p",
+          text: "Wenn Ihr Gerät während einer Ausgabe verloren geht, defekt ist oder ersetzt wird oder Sie einen anderen guten Grund haben, das Gerät zu wechseln, schreiben Sie uns an [contact@geofastgames.com](mailto:contact@geofastgames.com) oder auf Discord und erklären Sie, was passiert ist. Einer unserer Mitarbeiter sieht sich die Einträge zum Konto an und überträgt das Konto, wenn es sich um ein echtes Anliegen handelt, auf Ihr neues Gerät. Wir entscheiden im Einzelfall; die Regel soll geteilte Konten verhindern, nicht faire Spieler aussperren.",
         },
         {
           type: "p",
@@ -124,7 +132,7 @@ export const de: TermsContent = {
             "Cheats, Exploits, Bots, Automatisierung, veränderte Clients oder andere Werkzeuge verwenden, die in das Spiel oder seine Server eingreifen;",
             "Fehler ausnutzen, um sich einen Vorteil zu verschaffen, statt sie zu melden;",
             "sich mit anderen Spielern absprechen, Partien manipulieren, Siege tauschen oder auf andere Weise Wertungen, Ranglisten oder Belohnungen beeinflussen, auch mit zusätzlichen Konten;",
-            "Konten teilen, verkaufen, kaufen oder übertragen oder virtuelle Gegenstände außerhalb des Spiels handeln;",
+            "Konten teilen, verkaufen, kaufen oder übertragen, auf dem Konto eines anderen spielen oder jemand anderen auf Ihrem Konto spielen lassen oder virtuelle Gegenstände außerhalb des Spiels handeln;",
             "andere Spieler belästigen, bedrohen, beleidigen oder schikanieren oder hasserfüllte, sexuelle, gewalttätige oder anderweitig missbräuchliche Inhalte veröffentlichen;",
             "sich als andere Spieler, als unsere Mitarbeiter oder als irgendeine Person oder Organisation ausgeben;",
             "spammen, werben oder Links zu schädlichen Inhalten teilen;",
@@ -194,6 +202,10 @@ export const de: TermsContent = {
         {
           type: "p",
           text: "Betrug und Absprachen werden stufenweise bestraft. Ein Spieler wird zuerst verwarnt, einmal. Strafen werden nur verschärft, wenn es nach der Verwarnung neue Beweise gibt, und mit zeitlichem Abstand zwischen den Stufen: Zurücksetzen von Wertungen und Währungen, dann ein vollständiges Zurücksetzen des Fortschritts und schließlich eine dauerhafte Sperre des Geräts, die auch neue, von ihm erstellte Konten blockiert. Konten, die an schwerem oder wiederholtem Betrug beteiligt sind, können geschlossen werden. Bevor wir ein Zurücksetzen anwenden, speichern wir eine Momentaufnahme des Kontos, damit eine Strafe, die sich als falsch herausstellt, rückgängig gemacht werden kann. Der Vermerk der Strafen bleibt bei Ihrem Konto.",
+        },
+        {
+          type: "p",
+          text: "Das Teilen von Konten wird anhand der Einträge zu den Geräten geprüft, von denen aus sich ein Konto anmeldet und spielt. Die Geräteregel der Weltkrieg-Ausgaben (Abschnitt 3) wird automatisch angewendet. Zusätzlich überprüfen unsere Mitarbeiter vor dem Ende einer Ausgabe die führenden Konten. Zeigen die Einträge, dass auf einem Konto mehr als eine Person gespielt hat, können wir Medaillen, Rang, Titel und Preise, die auf diese Weise erlangt wurden, aberkennen und das Konto von den Preisen dieser Ausgabe ausschließen. Wiederholtes Teilen von Konten wird in den oben beschriebenen Stufen bestraft. Diese Entscheidungen trifft ein Mensch, nicht eine automatische Prüfung.",
         },
         {
           type: "p",

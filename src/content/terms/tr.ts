@@ -25,7 +25,7 @@ export const tr: TermsContent = {
     "Geofast: Battle of Nations oynama kuralları: hesaplar, davranış, moderasyon ve itiraz, satın almalar, Savaş Bileti ve web mağazası, değişiklikler ve haklarınız.",
   gameName: "Geofast: Battle of Nations",
   docName: "Hizmet Şartları",
-  lastUpdated: "Son güncelleme: 4 Aralık 2026",
+  lastUpdated: "Son güncelleme: 8 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {
@@ -88,7 +88,15 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
-          text: "Bir hesabı başka bir kişiyle paylaşmak, liderlik tablolarında ve sıralamalarda haksız avantaj sağladığı için izinli değildir. Birden fazla hesaba sahip olmak, hiçbiri haksız avantaj elde etmek, maçlara şike karıştırmak veya başka bir hesaptaki bir yaptırımı aşmak için kullanılmadığı sürece izinlidir. Hesaplar ve içerdikleri satılamaz, satın alınamaz, takas edilemez veya devredilemez.",
+          text: "Bir hesap tek bir kişi içindir. Kim olursa olsun (bir arkadaş, bir aile üyesi, bir takım arkadaşı veya ücretli bir hizmet) ve hangi cihaz kullanılırsa kullanılsın, başka birinin hesabınızda oynamasına izin vermek veya başkasının hesabında oynamak, liderlik tablolarında ve sıralamalarda haksız avantaj sağladığı için izinli değildir. Birden fazla hesaba sahip olmak, hiçbiri haksız avantaj elde etmek, maçlara şike karıştırmak veya başka bir hesaptaki bir yaptırımı aşmak için kullanılmadığı sürece izinlidir. Hesaplar ve içerdikleri satılamaz, satın alınamaz, takas edilemez veya devredilemez.",
+        },
+        {
+          type: "p",
+          text: "Bir baskının sıralamasının tek bir oyuncunun yaptıklarını göstermesi için Dünya Savaşı baskılarında daha sıkı bir cihaz kuralı geçerlidir. Hesabınız bir baskıdaki ilk madalyasını kazandığı anda, madalyanın kazanıldığı cihaz o baskı için hesabın cihazı olur. Baskı sona erene kadar hesap başka hiçbir cihazdan açılamaz. Bir baskıdaki ilk madalyanızdan önce ve bir sonraki baskının başlangıcından itibaren yeniden, istediğiniz cihazı kullanabilirsiniz.",
+        },
+        {
+          type: "p",
+          text: "Bir baskı sırasında cihazınız kaybolur, bozulur veya değiştirilirse ya da cihaz değiştirmek için başka haklı bir nedeniniz varsa, bize [contact@geofastgames.com](mailto:contact@geofastgames.com) adresinden veya Discord'da yazın ve ne olduğunu açıklayın. Ekibimizden bir kişi hesabın kayıtlarını inceler ve talebin gerçek olduğu durumlarda hesabı yeni cihazınıza taşır. Her durumu ayrı ayrı değerlendirerek karar veririz; kural, adil oyuncuları dışarıda bırakmak için değil, paylaşılan hesapları önlemek için vardır.",
         },
         {
           type: "p",
@@ -129,7 +137,7 @@ export const tr: TermsContent = {
             "hile, açıklardan yararlanma, bot, otomasyon, değiştirilmiş istemci veya oyuna ya da sunucularına müdahale eden herhangi bir araç kullanmak;",
             "hataları bildirmek yerine avantaj elde etmek için bunlardan yararlanmak;",
             "diğer oyuncularla gizli anlaşma yapmak, maçlara şike karıştırmak, galibiyet takas etmek veya ek hesaplarla dahil olmak üzere sıralamaları, liderlik tablolarını ya da ödülleri başka şekilde manipüle etmek;",
-            "hesapları paylaşmak, satmak, satın almak veya devretmek ya da sanal eşyaları oyun dışında takas etmek;",
+            "hesapları paylaşmak, satmak, satın almak veya devretmek, başkasının hesabında oynamak veya başkasının sizin hesabınızda oynamasına izin vermek ya da sanal eşyaları oyun dışında takas etmek;",
             "diğer oyuncuları taciz etmek, tehdit etmek, aşağılamak veya zorbalık yapmak ya da nefret içeren, cinsel, şiddet içeren veya başka şekilde kötüye kullanım niteliğinde içerik paylaşmak;",
             "diğer oyuncuları, ekibimizi veya herhangi bir kişi ya da kuruluşu taklit etmek;",
             "spam göndermek, reklam yapmak veya zararlı içeriğe bağlantı paylaşmak;",
@@ -199,6 +207,10 @@ export const tr: TermsContent = {
         {
           type: "p",
           text: "Hile ve gizli anlaşma kademeli olarak cezalandırılır. Oyuncu önce bir kez uyarılır. Cezalar yalnızca uyarıdan sonra yeni kanıt bulunduğunda ve kademeler arasında zaman bırakılarak ağırlaşır: sıralamaların ve para birimlerinin sıfırlanması, ardından ilerlemenin tamamen sıfırlanması ve son olarak cihazın kalıcı olarak yasaklanması; bu yasak, o cihazdan açılan yeni hesapları da engeller. Ciddi veya tekrarlanan hileye karışan hesaplar kapatılabilir. Bir sıfırlama uygulamadan önce hesabın bir anlık görüntüsünü kaydederiz; böylece hatalı olduğu anlaşılan bir ceza geri alınabilir. Cezaların kaydı hesabınızda kalır.",
+        },
+        {
+          type: "p",
+          text: "Hesap paylaşımı, bir hesaba giriş yapılan ve hesabın oynandığı cihazların kayıtları üzerinden denetlenir. Dünya Savaşı baskılarının cihaz kuralı (3. bölüm) otomatik olarak uygulanır. Buna ek olarak, bir baskı sona ermeden önce ekibimiz önde gelen hesapları inceler. Kayıtlar bir hesapta birden fazla kişinin oynadığını gösteriyorsa, bu şekilde elde edilen madalyaları, sıralamadaki yeri, unvanları ve ödülleri kaldırabilir ve hesabı o baskının ödüllerinin dışında bırakabiliriz. Tekrarlanan hesap paylaşımı yukarıda açıklanan kademelerle cezalandırılır. Bu kararları otomatik bir kontrol değil, bir kişi verir.",
         },
         {
           type: "p",

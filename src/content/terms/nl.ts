@@ -21,7 +21,7 @@ export const nl: TermsContent = {
     "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen, de Battle Pass en de webshop, wijzigingen en je rechten.",
   gameName: "Geofast: Battle of Nations",
   docName: "Gebruiksvoorwaarden",
-  lastUpdated: "Laatst bijgewerkt: 4 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 8 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {
@@ -84,7 +84,15 @@ export const nl: TermsContent = {
         },
         {
           type: "p",
-          text: "Een account delen met iemand anders is niet toegestaan, omdat het een oneerlijk voordeel oplevert in ranglijsten en klassementen. Meer dan één account hebben is toegestaan, zolang geen ervan wordt gebruikt om een oneerlijk voordeel te behalen, gevechten te manipuleren of een sanctie op een ander account te omzeilen. Accounts en wat erin zit kunnen niet worden verkocht, gekocht, verhandeld of weggegeven.",
+          text: "Een account is voor één persoon. Iemand anders op jouw account laten spelen, of zelf op het account van iemand anders spelen, is niet toegestaan, wie het ook is (een vriend, een familielid, een teamgenoot of een betaalde dienst) en welk apparaat er ook wordt gebruikt, omdat het een oneerlijk voordeel oplevert in ranglijsten en klassementen. Meer dan één account hebben is toegestaan, zolang geen ervan wordt gebruikt om een oneerlijk voordeel te behalen, gevechten te manipuleren of een sanctie op een ander account te omzeilen. Accounts en wat erin zit kunnen niet worden verkocht, gekocht, verhandeld of weggegeven.",
+        },
+        {
+          type: "p",
+          text: "Voor edities van de Wereldoorlog geldt een strengere apparaatregel, zodat het klassement van een editie toont wat één speler heeft gepresteerd. Zodra je account in een editie zijn eerste medaille wint, wordt het apparaat waarop die is gewonnen het apparaat van het account voor die editie. Tot de editie afloopt, kan het account vanaf geen enkel ander apparaat worden geopend. Vóór je eerste medaille van een editie, en opnieuw vanaf het begin van de volgende editie, kun je elk apparaat gebruiken.",
+        },
+        {
+          type: "p",
+          text: "Raakt je apparaat tijdens een editie kwijt, gaat het stuk of wordt het vervangen, of heb je een andere goede reden om van apparaat te wisselen, schrijf ons dan via [contact@geofastgames.com](mailto:contact@geofastgames.com) of op Discord en leg uit wat er is gebeurd. Een van onze medewerkers bekijkt de records van het account en zet het account, wanneer het verzoek oprecht is, over naar je nieuwe apparaat. We beslissen geval per geval; de regel is er om gedeelde accounts tegen te gaan, niet om eerlijke spelers buiten te sluiten.",
         },
         {
           type: "p",
@@ -125,7 +133,7 @@ export const nl: TermsContent = {
             "cheats, exploits, bots, automatisering, aangepaste clients of andere tools gebruiken die de game of zijn servers verstoren;",
             "bugs uitbuiten om een voordeel te behalen in plaats van ze te melden;",
             "samenspelen met andere spelers, gevechten manipuleren, overwinningen ruilen of op een andere manier klassementen, ranglijsten of beloningen beïnvloeden, ook niet met extra accounts;",
-            "accounts delen, verkopen, kopen of overdragen, of virtuele items buiten de game verhandelen;",
+            "accounts delen, verkopen, kopen of overdragen, op het account van iemand anders spelen of iemand anders op het jouwe laten spelen, of virtuele items buiten de game verhandelen;",
             "andere spelers lastigvallen, bedreigen, beledigen of pesten, of haatdragende, seksuele, gewelddadige of anderszins kwetsende content plaatsen;",
             "je voordoen als andere spelers, onze medewerkers of eender welke persoon of organisatie;",
             "spammen, adverteren of links naar schadelijke content delen;",
@@ -195,6 +203,10 @@ export const nl: TermsContent = {
         {
           type: "p",
           text: "Valsspelen en samenspel worden in stappen bestraft. Een speler wordt eerst gewaarschuwd, één keer. Straffen worden alleen zwaarder als er na de waarschuwing nieuw bewijs is en met tijd tussen de stappen: het resetten van klassementen en valuta, dan een volledige reset van de voortgang, en ten slotte een permanente ban van het apparaat, die ook nieuwe accounts blokkeert die ervan worden aangemaakt. Accounts die betrokken zijn bij ernstig of herhaald valsspelen kunnen worden gesloten. Voordat we een reset toepassen, bewaren we een momentopname van het account, zodat een straf die onterecht blijkt, kan worden teruggedraaid. Het record van straffen blijft bij je account.",
+        },
+        {
+          type: "p",
+          text: "Het delen van accounts wordt gecontroleerd aan de hand van de records van de apparaten waarop een account inlogt en speelt. De apparaatregel van de edities van de Wereldoorlog (onderdeel 3) wordt automatisch toegepast. Daarnaast bekijken onze medewerkers de accounts die aan kop staan voordat een editie afloopt. Blijkt uit de records dat op een account door meer dan één persoon is gespeeld, dan kunnen we de medailles, rang, titels en prijzen die zo zijn behaald afnemen en het account uitsluiten van de prijzen van die editie. Herhaaldelijk delen van accounts wordt bestraft in de hierboven beschreven stappen. Deze beslissingen worden genomen door een mens, niet door een automatische controle.",
         },
         {
           type: "p",

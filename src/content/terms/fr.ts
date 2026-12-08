@@ -22,7 +22,7 @@ export const fr: TermsContent = {
     "Les règles du jeu Geofast: Battle of Nations : comptes, conduite, modération et recours, achats, Battle Pass et boutique web, modifications et vos droits.",
   gameName: "Geofast: Battle of Nations",
   docName: "Conditions d'utilisation",
-  lastUpdated: "Dernière mise à jour : 4 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 8 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   contact: {
@@ -85,7 +85,15 @@ export const fr: TermsContent = {
         },
         {
           type: "p",
-          text: "Partager un compte avec une autre personne n'est pas autorisé, car cela procure un avantage déloyal dans les classements. Avoir plusieurs comptes est autorisé, tant qu'aucun d'eux n'est utilisé pour obtenir un avantage déloyal, truquer des parties ou contourner une sanction visant un autre compte. Les comptes et leur contenu ne peuvent être ni vendus, ni achetés, ni échangés, ni cédés.",
+          text: "Un compte est destiné à une seule personne. Laisser qui que ce soit d'autre jouer sur votre compte, ou jouer sur le compte de quelqu'un d'autre, n'est pas autorisé, quelle que soit cette personne (un ami, un membre de votre famille, un coéquipier ou un service payant) et quel que soit l'appareil utilisé, car cela procure un avantage déloyal dans les classements. Avoir plusieurs comptes est autorisé, tant qu'aucun d'eux n'est utilisé pour obtenir un avantage déloyal, truquer des parties ou contourner une sanction visant un autre compte. Les comptes et leur contenu ne peuvent être ni vendus, ni achetés, ni échangés, ni cédés.",
+        },
+        {
+          type: "p",
+          text: "Les éditions de la Guerre mondiale sont soumises à une règle plus stricte en matière d'appareils, afin que le classement d'une édition reflète ce qu'un seul joueur a accompli. Dès que votre compte gagne sa première médaille dans une édition, l'appareil sur lequel elle a été gagnée devient l'appareil du compte pour cette édition. Jusqu'à la fin de l'édition, le compte ne peut être ouvert depuis aucun autre appareil. Avant votre première médaille d'une édition, puis à nouveau dès le début de l'édition suivante, vous pouvez utiliser n'importe quel appareil.",
+        },
+        {
+          type: "p",
+          text: "Si votre appareil est perdu, cassé ou remplacé pendant une édition, ou si vous avez une autre raison valable de changer d'appareil, écrivez-nous à [contact@geofastgames.com](mailto:contact@geofastgames.com) ou sur Discord et expliquez ce qui s'est passé. Un membre de notre équipe examine les enregistrements du compte et, lorsque la demande est légitime, transfère le compte vers votre nouvel appareil. Nous décidons au cas par cas ; la règle vise à empêcher les comptes partagés, pas à exclure les joueurs loyaux.",
         },
         {
           type: "p",
@@ -126,7 +134,7 @@ export const fr: TermsContent = {
             "utiliser des logiciels de triche, des exploits, des bots, de l'automatisation, des clients modifiés ou tout outil qui interfère avec le jeu ou ses serveurs ;",
             "exploiter des bugs pour en tirer un avantage au lieu de les signaler ;",
             "vous entendre avec d'autres joueurs, truquer des parties, échanger des victoires ou manipuler de toute autre manière les classements ou les récompenses, y compris avec des comptes supplémentaires ;",
-            "partager, vendre, acheter ou transférer des comptes, ou échanger des objets virtuels en dehors du jeu ;",
+            "partager, vendre, acheter ou transférer des comptes, jouer sur le compte de quelqu'un d'autre ou laisser quelqu'un d'autre jouer sur le vôtre, ou échanger des objets virtuels en dehors du jeu ;",
             "harceler, menacer, insulter ou intimider d'autres joueurs, ou publier du contenu haineux, sexuel, violent ou autrement abusif ;",
             "usurper l'identité d'autres joueurs, de notre équipe ou de toute personne ou organisation ;",
             "envoyer du spam, faire de la publicité ou partager des liens vers du contenu nuisible ;",
@@ -196,6 +204,10 @@ export const fr: TermsContent = {
         {
           type: "p",
           text: "La tricherie et la collusion sont sanctionnées par étapes. Un joueur est d'abord averti, une fois. Les sanctions ne s'aggravent que s'il y a de nouvelles preuves après l'avertissement, et avec du temps entre les étapes : réinitialisation des classements et des monnaies, puis réinitialisation complète de la progression, et enfin bannissement définitif de l'appareil, qui bloque aussi les nouveaux comptes créés depuis celui-ci. Les comptes impliqués dans une tricherie grave ou répétée peuvent être fermés. Avant d'appliquer une réinitialisation, nous sauvegardons un instantané du compte, afin qu'une sanction qui s'avère erronée puisse être annulée. L'enregistrement des sanctions reste lié à votre compte.",
+        },
+        {
+          type: "p",
+          text: "Le partage de compte est contrôlé au moyen des enregistrements des appareils depuis lesquels un compte se connecte et joue. La règle relative aux appareils des éditions de la Guerre mondiale (section 3) est appliquée automatiquement. En outre, avant la fin d'une édition, notre équipe examine les comptes en tête du classement. Lorsque les enregistrements montrent que plus d'une personne a joué sur un compte, nous pouvons retirer les médailles, le rang, les titres et les prix obtenus de cette manière et exclure le compte des prix de cette édition. Le partage de compte répété est sanctionné selon les étapes décrites ci-dessus. Ces décisions sont prises par une personne, et non par une vérification automatique.",
         },
         {
           type: "p",

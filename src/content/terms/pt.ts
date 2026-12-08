@@ -24,7 +24,7 @@ export const pt: TermsContent = {
     "As regras para jogar Geofast: Battle of Nations: contas, conduta, moderação e recursos, compras, Passe de Batalha e loja web, alterações e seus direitos.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termos de Serviço",
-  lastUpdated: "Última atualização: 4 de dezembro de 2026",
+  lastUpdated: "Última atualização: 8 de dezembro de 2026",
   sectionsLabel: "Seções",
   languageLabel: "Idioma",
   contact: {
@@ -87,7 +87,15 @@ export const pt: TermsContent = {
         },
         {
           type: "p",
-          text: "Compartilhar uma conta com outra pessoa não é permitido, porque dá uma vantagem injusta no placar e nas classificações. Ter mais de uma conta é permitido, desde que nenhuma delas seja usada para obter vantagem injusta, manipular partidas ou contornar uma sanção aplicada a outra conta. Contas e o que elas contêm não podem ser vendidas, compradas, trocadas ou doadas.",
+          text: "Uma conta é para uma única pessoa. Deixar qualquer outra pessoa jogar na sua conta, ou jogar na conta de outra pessoa, não é permitido, seja quem for (um amigo, um familiar, um companheiro de time ou um serviço pago) e seja qual for o dispositivo usado, porque dá uma vantagem injusta no placar e nas classificações. Ter mais de uma conta é permitido, desde que nenhuma delas seja usada para obter vantagem injusta, manipular partidas ou contornar uma sanção aplicada a outra conta. Contas e o que elas contêm não podem ser vendidas, compradas, trocadas ou doadas.",
+        },
+        {
+          type: "p",
+          text: "As edições da Guerra Mundial têm uma regra de dispositivo mais rigorosa, para que a classificação de uma edição mostre o que um único jogador fez. Assim que sua conta ganha a primeira medalha em uma edição, o dispositivo em que ela foi ganha passa a ser o dispositivo da conta naquela edição. Até o fim da edição, a conta não pode ser aberta a partir de nenhum outro dispositivo. Antes da sua primeira medalha em uma edição, e novamente a partir do início da edição seguinte, você pode usar qualquer dispositivo.",
+        },
+        {
+          type: "p",
+          text: "Se o seu dispositivo for perdido, quebrar ou for substituído durante uma edição, ou se você tiver outro bom motivo para trocar de dispositivo, escreva para nós em [contact@geofastgames.com](mailto:contact@geofastgames.com) ou no Discord e explique o que aconteceu. Um membro da nossa equipe analisa os registros da conta e, quando o pedido é legítimo, transfere a conta para o seu novo dispositivo. Decidimos caso a caso; a regra existe para impedir contas compartilhadas, não para deixar de fora os jogadores que jogam limpo.",
         },
         {
           type: "p",
@@ -128,7 +136,7 @@ export const pt: TermsContent = {
             "usar trapaças, exploits, bots, automação, clientes modificados ou qualquer ferramenta que interfira no jogo ou em seus servidores;",
             "explorar bugs para obter vantagem em vez de relatá-los;",
             "agir em conluio com outros jogadores, manipular partidas, trocar vitórias ou de outra forma manipular classificações, placares ou recompensas, inclusive com contas adicionais;",
-            "compartilhar, vender, comprar ou transferir contas, ou negociar itens virtuais fora do jogo;",
+            "compartilhar, vender, comprar ou transferir contas, jogar na conta de outra pessoa ou deixar outra pessoa jogar na sua, ou negociar itens virtuais fora do jogo;",
             "assediar, ameaçar, insultar ou intimidar outros jogadores, ou publicar conteúdo de ódio, sexual, violento ou de outra forma abusivo;",
             "se passar por outros jogadores, por nossa equipe ou por qualquer pessoa ou organização;",
             "enviar spam, fazer propaganda ou compartilhar links para conteúdo nocivo;",
@@ -198,6 +206,10 @@ export const pt: TermsContent = {
         {
           type: "p",
           text: "Trapaça e conluio são punidos em etapas. O jogador é advertido primeiro, uma vez. As penalidades só aumentam quando há novas provas após a advertência e com tempo entre as etapas: redefinição de classificações e moedas, depois uma redefinição completa do progresso e, por fim, um banimento permanente do dispositivo, que também bloqueia novas contas criadas a partir dele. Contas envolvidas em trapaça grave ou repetida podem ser encerradas. Antes de aplicar uma redefinição, salvamos um instantâneo da conta, para que uma penalidade que se mostre indevida possa ser revertida. O registro de penalidades permanece na sua conta.",
+        },
+        {
+          type: "p",
+          text: "O compartilhamento de contas é verificado por meio dos registros dos dispositivos a partir dos quais uma conta faz login e joga. A regra de dispositivo das edições da Guerra Mundial (seção 3) é aplicada automaticamente. Além disso, antes do fim de uma edição, nossa equipe analisa as contas mais bem colocadas. Quando os registros mostram que uma conta foi jogada por mais de uma pessoa, podemos remover as medalhas, a colocação, os títulos e os prêmios obtidos dessa forma e excluir a conta dos prêmios daquela edição. O compartilhamento repetido de contas é punido nas etapas descritas acima. Essas decisões são tomadas por uma pessoa, não por uma verificação automática.",
         },
         {
           type: "p",

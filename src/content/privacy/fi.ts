@@ -20,7 +20,7 @@ export const fi: PrivacyContent = {
     "Mitä tietoja Geofast: Battle of Nations kerää, miten niitä käytetään, kenelle niitä luovutetaan ja miten pyydät niiden poistamista.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Tietosuojakäytäntö",
-  lastUpdated: "Päivitetty viimeksi: 4. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 8. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   legalBasisLabel: "Oikeusperuste:",
@@ -73,8 +73,8 @@ export const fi: PrivacyContent = {
             ],
             [
               "IP-osoite, laitetunniste, puhelimen malli",
-              "Huijaamisen ja salaisen yhteistyön havaitsemiseen ja porttikieltojen toimeenpanoon",
-              "Ottelutietueet 30 päivää ja ensikäynnistyksen tietue 90 päivää, sen jälkeen arkistoidaan; laitetunniste säilyy tililläsi; porttikieltomerkintä säilyy, kunnes poistamme porttikiellon",
+              "Huijaamisen, salaisen yhteistyön ja tilien jakamisen havaitsemiseen, Maailmansodan painosten yhden laitteen säännön soveltamiseen ja porttikieltojen toimeenpanoon",
+              "Ottelutietueet 30 päivää, kirjautumistietueet ja ensikäynnistyksen tietueet 90 päivää, sen jälkeen arkistoidaan; laitetunniste säilyy tililläsi; porttikieltomerkintä säilyy, kunnes poistamme porttikiellon",
             ],
             [
               "Verkkokaupan tilaukset: Pelaajakoodi, mitä ostettiin, hinta, valuutta, maa, hyvityksen tila",
@@ -103,7 +103,7 @@ export const fi: PrivacyContent = {
           type: "ul",
           items: [
             "Chat ei ole yksityinen. Viestit säilytetään enintään 15 päivää (taistelu-chat) tai 90 päivää (muu chat), jotta moderaattorit voivat käsitellä ilmoituksia; jokainen viesti kulkee automaattisen suodattimen läpi, ja kun otamme toiminnon käyttöön, viestit luokittelee lisäksi Googlen Gemini-palvelu.",
-            "Tallennamme IP-osoitteesi ja laitetunnisteen, kun pelaat, huijaamisen havaitsemiseksi ja porttikieltojen pitämiseksi voimassa.",
+            "Tallennamme IP-osoitteesi ja laitetunnisteen, kun kirjaudut sisään ja kun pelaat, huijaamisen ja tilien jakamisen havaitsemiseksi ja porttikieltojen pitämiseksi voimassa.",
             "Palvelimemme sijaitsevat Frankfurtissa, Saksassa. Muutama käyttämämme palveluntarjoaja (Google, Apple, Xsolla) käsittelee tietoja Euroopan unionin ulkopuolella.",
             "Tietueet, jotka vanhenevat aktiivisesta tietokannastamme (muu chat kuin taistelu-chat, ottelutietueet, analytiikka ja muut), arkistoidaan Frankfurtissa sen sijaan, että ne tuhottaisiin. Katso ”Kuinka pitkään säilytämme tietoja”.",
           ],
@@ -207,7 +207,8 @@ export const fi: PrivacyContent = {
           type: "ul",
           items: [
             "Kun käynnistät pelin ensimmäisen kerran, tallennamme laitetunnisteesi, puhelimen mallin, alustan ja IP-osoitteesi sekä suorittamasi opastuksen vaiheet. Tämä tietue poistuu aktiivisesta tietokannasta 90 päivän jälkeen ja arkistoidaan.",
-            "Jokaisesta verkko-ottelusta tallennamme, mitkä tilit osallistuivat siihen, laitetunnisteineen ja IP-osoitteineen. Automaattinen tarkistus käy säännöllisesti läpi viimeaikaiset tietueet etsien pelaajapareja, jotka päätyvät samoihin otteluihin selvästi useammin kuin sattuma sallisi. Ottelutietueet poistuvat aktiivisesta tietokannasta 30 päivän jälkeen ja arkistoidaan.",
+            "Jokaisesta verkko-ottelusta tallennamme, mitkä tilit osallistuivat siihen, laitetunnisteineen ja IP-osoitteineen. Automaattinen tarkistus käy säännöllisesti läpi viimeaikaiset tietueet etsien pelaajapareja, jotka päätyvät samoihin otteluihin selvästi useammin kuin sattuma sallisi. Henkilökuntamme käyttää näitä tietueita myös sen selvittämiseen, pelataanko tilillä useilta laitteilta tai pelaako sillä useita henkilöitä, mitä käyttöehtomme eivät salli. Ottelutietueet poistuvat aktiivisesta tietokannasta 30 päivän jälkeen ja arkistoidaan.",
+            "Aina kun tilillesi kirjaudutaan, tallennamme ajankohdan, laitetunnisteesi, puhelimen mallin, alustan ja IP-osoitteesi. Käytämme tätä tietuetta käyttöehdoissamme määritellyn Maailmansodan painosten yhden laitteen säännön soveltamiseen, sen selvittämiseen, käyttääkö tiliä useampi kuin yksi henkilö, ja tilin uuteen laitteeseen siirtämistä koskevien pyyntöjen tarkistamiseen. Se poistuu aktiivisesta tietokannasta 90 päivän jälkeen ja arkistoidaan.",
             "Havaittu huijaaminen johtaa rangaistuksiin, porttikieltoon asti, [käyttöehtojemme](/termsofservice) mukaisesti. Rangaistushistoria säilyy tililläsi, ja voit pyytää ihmistä tarkastelemaan mitä tahansa rangaistusta.",
             "Laitteen porttikielto estää myös uudet tilit kyseiseltä laitteelta. Porttikieltomerkinnöillä ei ole päättymispäivää; poistamme ne, kun tarkastelu osoittaa porttikiellon olleen virheellinen.",
           ],
@@ -390,6 +391,7 @@ export const fi: PrivacyContent = {
               "90 päivää (XP-historia: 90 päivää viimeisestä toiminnastasi), sen jälkeen arkistoidaan",
             ],
             ["Ensikäynnistyksen tietue IP-osoitteella ja puhelimen mallilla", "90 päivää, sen jälkeen arkistoidaan"],
+            ["Kirjautumistietueet IP-osoitteella, laitetunnisteella ja puhelimen mallilla", "90 päivää, sen jälkeen arkistoidaan"],
             [
               "Ottelukohtaiset osallistujatietueet IP-osoitteella ja laitetunnisteella",
               "30 päivää, sen jälkeen arkistoidaan",

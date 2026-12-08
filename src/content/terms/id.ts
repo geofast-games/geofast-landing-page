@@ -21,7 +21,7 @@ export const id: TermsContent = {
     "Aturan bermain Geofast: Battle of Nations: akun, perilaku, moderasi dan banding, pembelian, Battle Pass, dan toko web, perubahan, serta hak Anda.",
   gameName: "Geofast: Battle of Nations",
   docName: "Ketentuan Layanan",
-  lastUpdated: "Terakhir diperbarui: 4 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 8 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {
@@ -84,7 +84,15 @@ export const id: TermsContent = {
         },
         {
           type: "p",
-          text: "Berbagi akun dengan orang lain tidak diperbolehkan, karena memberikan keuntungan yang tidak adil di papan peringkat dan pemeringkatan. Memiliki lebih dari satu akun diperbolehkan, selama tidak satu pun digunakan untuk memperoleh keuntungan yang tidak adil, mengatur hasil pertandingan, atau menghindari sanksi pada akun lain. Akun dan isinya tidak dapat dijual, dibeli, diperdagangkan, atau diberikan.",
+          text: "Sebuah akun diperuntukkan bagi satu orang. Membiarkan orang lain bermain di akun Anda, atau bermain di akun orang lain, tidak diperbolehkan, siapa pun orangnya (teman, anggota keluarga, rekan satu tim, atau layanan berbayar) dan perangkat apa pun yang digunakan, karena memberikan keuntungan yang tidak adil di papan peringkat dan pemeringkatan. Memiliki lebih dari satu akun diperbolehkan, selama tidak satu pun digunakan untuk memperoleh keuntungan yang tidak adil, mengatur hasil pertandingan, atau menghindari sanksi pada akun lain. Akun dan isinya tidak dapat dijual, dibeli, diperdagangkan, atau diberikan.",
+        },
+        {
+          type: "p",
+          text: "Edisi Perang Dunia memiliki aturan perangkat yang lebih ketat, agar pemeringkatan suatu edisi menunjukkan apa yang dilakukan oleh satu pemain. Begitu akun Anda memenangkan medali pertamanya dalam suatu edisi, perangkat tempat medali itu dimenangkan menjadi perangkat akun tersebut untuk edisi itu. Sampai edisi berakhir, akun tidak dapat dibuka dari perangkat lain mana pun. Sebelum medali pertama Anda dalam suatu edisi, dan kembali sejak awal edisi berikutnya, Anda dapat menggunakan perangkat apa pun.",
+        },
+        {
+          type: "p",
+          text: "Jika perangkat Anda hilang, rusak, atau diganti selama suatu edisi, atau Anda memiliki alasan lain yang wajar untuk berganti perangkat, tulislah kepada kami di [contact@geofastgames.com](mailto:contact@geofastgames.com) atau di Discord dan jelaskan apa yang terjadi. Seorang anggota staf kami memeriksa catatan akun dan, jika permintaan itu benar adanya, memindahkan akun ke perangkat baru Anda. Kami memutuskan kasus per kasus; aturan ini ada untuk menghentikan akun yang dipakai bersama, bukan untuk menghalangi pemain yang jujur.",
         },
         {
           type: "p",
@@ -125,7 +133,7 @@ export const id: TermsContent = {
             "menggunakan cheat, eksploit, bot, otomatisasi, klien yang dimodifikasi, atau alat apa pun yang mengganggu gim atau servernya;",
             "mengeksploitasi bug untuk memperoleh keuntungan, alih-alih melaporkannya;",
             "berkolusi dengan pemain lain, mengatur hasil pertandingan, bertukar kemenangan, atau dengan cara lain memanipulasi pemeringkatan, papan peringkat, atau hadiah, termasuk dengan akun tambahan;",
-            "berbagi, menjual, membeli, atau mengalihkan akun, atau memperdagangkan item virtual di luar gim;",
+            "berbagi, menjual, membeli, atau mengalihkan akun, bermain di akun orang lain atau membiarkan orang lain bermain di akun Anda, atau memperdagangkan item virtual di luar gim;",
             "melecehkan, mengancam, menghina, atau merisak pemain lain, atau memposting konten yang penuh kebencian, seksual, kekerasan, atau kasar lainnya;",
             "menyamar sebagai pemain lain, staf kami, atau orang atau organisasi mana pun;",
             "mengirim spam, beriklan, atau membagikan tautan ke konten berbahaya;",
@@ -195,6 +203,10 @@ export const id: TermsContent = {
         {
           type: "p",
           text: "Kecurangan dan kolusi dihukum secara bertahap. Pemain mula-mula diberi peringatan, satu kali. Sanksi hanya meningkat jika ada bukti baru setelah peringatan dan dengan jeda waktu antar tahap: pengaturan ulang pemeringkatan dan mata uang, kemudian pengaturan ulang penuh kemajuan, dan akhirnya pemblokiran permanen perangkat, yang juga memblokir akun baru yang dibuat dari perangkat itu. Akun yang terlibat dalam kecurangan serius atau berulang dapat ditutup. Sebelum menerapkan pengaturan ulang, kami menyimpan salinan keadaan akun, agar sanksi yang ternyata keliru dapat dibatalkan. Catatan sanksi tetap ada di akun Anda.",
+        },
+        {
+          type: "p",
+          text: "Berbagi akun diperiksa melalui catatan perangkat yang digunakan untuk login dan bermain di suatu akun. Aturan perangkat edisi Perang Dunia (bagian 3) diterapkan secara otomatis. Selain itu, sebelum suatu edisi berakhir, staf kami meninjau akun-akun teratas. Jika catatan menunjukkan bahwa suatu akun dimainkan oleh lebih dari satu orang, kami dapat mencabut medali, peringkat, gelar, dan hadiah yang diperoleh dengan cara itu serta mengecualikan akun tersebut dari hadiah edisi itu. Berbagi akun yang berulang dihukum dengan tahapan yang dijelaskan di atas. Keputusan ini dibuat oleh manusia, bukan oleh pemeriksaan otomatis.",
         },
         {
           type: "p",

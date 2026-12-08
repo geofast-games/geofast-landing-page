@@ -21,7 +21,7 @@ export const sv: TermsContent = {
     "Reglerna för att spela Geofast: Battle of Nations: konton, uppförande, moderering och överklaganden, köp, Battle Pass och webbutiken, ändringar och dina rättigheter.",
   gameName: "Geofast: Battle of Nations",
   docName: "Användarvillkor",
-  lastUpdated: "Senast uppdaterad: 4 december 2026",
+  lastUpdated: "Senast uppdaterad: 8 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {
@@ -84,7 +84,15 @@ export const sv: TermsContent = {
         },
         {
           type: "p",
-          text: "Att dela ett konto med en annan person är inte tillåtet, eftersom det ger en orättvis fördel i topplistor och rankningar. Att ha fler än ett konto är tillåtet, så länge inget av dem används för att få en orättvis fördel, för att göra upp matcher i förväg eller för att kringgå en påföljd på ett annat konto. Konton och det de innehåller får inte säljas, köpas, bytas eller ges bort.",
+          text: "Ett konto är till för en person. Att låta någon annan spela på ditt konto, eller att spela på någon annans, är inte tillåtet, oavsett vem det är (en vän, en familjemedlem, en lagkamrat eller en betald tjänst) och oavsett vilken enhet som används, eftersom det ger en orättvis fördel i topplistor och rankningar. Att ha fler än ett konto är tillåtet, så länge inget av dem används för att få en orättvis fördel, för att göra upp matcher i förväg eller för att kringgå en påföljd på ett annat konto. Konton och det de innehåller får inte säljas, köpas, bytas eller ges bort.",
+        },
+        {
+          type: "p",
+          text: "Världskrigets utgåvor har en striktare enhetsregel, så att rankningen i en utgåva visar vad en enda spelare har gjort. Så snart ditt konto vinner sin första medalj i en utgåva blir den enhet som medaljen vanns på kontots enhet för den utgåvan. Tills utgåvan är slut kan kontot inte öppnas från någon annan enhet. Före din första medalj i en utgåva, och på nytt från början av nästa utgåva, kan du använda vilken enhet som helst.",
+        },
+        {
+          type: "p",
+          text: "Om din enhet tappas bort, går sönder eller byts ut under en utgåva, eller om du har ett annat gott skäl att byta enhet, skriv till oss på [contact@geofastgames.com](mailto:contact@geofastgames.com) eller på Discord och förklara vad som har hänt. En person i vår personal går igenom kontots poster och flyttar kontot till din nya enhet om begäran är äkta. Vi avgör från fall till fall; regeln finns för att stoppa delade konton, inte för att stänga ute ärliga spelare.",
         },
         {
           type: "p",
@@ -125,7 +133,7 @@ export const sv: TermsContent = {
             "använda fusk, exploits, bottar, automatisering, modifierade klienter eller något verktyg som stör spelet eller dess servrar;",
             "utnyttja buggar för att få en fördel i stället för att rapportera dem;",
             "samarbeta i maskopi med andra spelare, göra upp matcher i förväg, byta vinster eller på annat sätt manipulera rankningar, topplistor eller belöningar, inklusive med extra konton;",
-            "dela, sälja, köpa eller överlåta konton, eller handla med virtuella föremål utanför spelet;",
+            "dela, sälja, köpa eller överlåta konton, spela på någon annans konto eller låta någon annan spela på ditt, eller handla med virtuella föremål utanför spelet;",
             "trakassera, hota, förolämpa eller mobba andra spelare, eller publicera hatiskt, sexuellt, våldsamt eller på annat sätt kränkande innehåll;",
             "utge dig för att vara andra spelare, vår personal eller någon annan person eller organisation;",
             "spamma, annonsera eller dela länkar till skadligt innehåll;",
@@ -195,6 +203,10 @@ export const sv: TermsContent = {
         {
           type: "p",
           text: "Fusk och maskopi bestraffas stegvis. En spelare varnas först, en gång. Påföljderna trappas upp bara när det finns nya bevis efter varningen och med tid mellan stegen: återställning av rankningar och valutor, sedan en fullständig återställning av framstegen, och slutligen en permanent avstängning av enheten, som också blockerar nya konton som skapas från den. Konton som är inblandade i allvarligt eller upprepat fusk kan stängas. Innan vi tillämpar en återställning sparar vi en ögonblicksbild av kontot, så att en påföljd som visar sig vara fel kan återkallas. Registret över påföljder stannar hos ditt konto.",
+        },
+        {
+          type: "p",
+          text: "Kontodelning kontrolleras genom posterna över de enheter som ett konto loggar in och spelar från. Enhetsregeln för Världskrigets utgåvor (avsnitt 3) tillämpas automatiskt. Dessutom granskar vår personal de ledande kontona innan en utgåva är slut. Om posterna visar att fler än en person har spelat på ett konto kan vi ta bort de medaljer, den placering, de titlar och de priser som har uppnåtts på det sättet och utesluta kontot från den utgåvans priser. Upprepad kontodelning bestraffas i de steg som beskrivs ovan. Dessa beslut fattas av en människa, inte av en automatisk kontroll.",
         },
         {
           type: "p",

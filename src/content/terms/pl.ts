@@ -22,7 +22,7 @@ export const pl: TermsContent = {
     "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy, Przepustka Bitewna i sklep internetowy, zmiany oraz Twoje prawa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Regulamin",
-  lastUpdated: "Ostatnia aktualizacja: 4 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 8 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {
@@ -85,7 +85,15 @@ export const pl: TermsContent = {
         },
         {
           type: "p",
-          text: "Współdzielenie konta z inną osobą jest niedozwolone, ponieważ daje nieuczciwą przewagę w tablicach wyników i rankingach. Posiadanie więcej niż jednego konta jest dozwolone, o ile żadne z nich nie służy do zdobycia nieuczciwej przewagi, ustawiania meczów ani obchodzenia sankcji nałożonej na inne konto. Kont ani ich zawartości nie można sprzedawać, kupować, wymieniać ani oddawać.",
+          text: "Konto jest przeznaczone dla jednej osoby. Nie wolno pozwalać nikomu innemu grać na Twoim koncie ani grać na cudzym koncie, bez względu na to, kto to jest (znajomy, członek rodziny, kolega z drużyny czy płatna usługa) i jakie urządzenie jest używane, ponieważ daje to nieuczciwą przewagę w tablicach wyników i rankingach. Posiadanie więcej niż jednego konta jest dozwolone, o ile żadne z nich nie służy do zdobycia nieuczciwej przewagi, ustawiania meczów ani obchodzenia sankcji nałożonej na inne konto. Kont ani ich zawartości nie można sprzedawać, kupować, wymieniać ani oddawać.",
+        },
+        {
+          type: "p",
+          text: "Edycje Wojny Światowej mają surowszą zasadę dotyczącą urządzeń, aby ranking edycji pokazywał, czego dokonał jeden gracz. Gdy tylko Twoje konto zdobędzie pierwszy medal w danej edycji, urządzenie, na którym został on zdobyty, staje się urządzeniem tego konta na tę edycję. Do końca edycji konta nie można otworzyć z żadnego innego urządzenia. Przed zdobyciem pierwszego medalu w edycji, a także ponownie od początku następnej edycji, możesz korzystać z dowolnego urządzenia.",
+        },
+        {
+          type: "p",
+          text: "Jeśli w trakcie edycji Twoje urządzenie zostanie zgubione, zepsute lub wymienione albo masz inny ważny powód, by zmienić urządzenie, napisz do nas na adres [contact@geofastgames.com](mailto:contact@geofastgames.com) lub na Discordzie i wyjaśnij, co się stało. Członek naszego zespołu sprawdza zapisy dotyczące konta i, jeśli prośba jest wiarygodna, przenosi konto na Twoje nowe urządzenie. Decydujemy indywidualnie w każdym przypadku; zasada ma zapobiegać współdzieleniu kont, a nie wykluczać uczciwych graczy.",
         },
         {
           type: "p",
@@ -126,7 +134,7 @@ export const pl: TermsContent = {
             "używać cheatów, exploitów, botów, automatyzacji, zmodyfikowanych klientów ani żadnych narzędzi ingerujących w grę lub jej serwery;",
             "wykorzystywać błędów dla uzyskania przewagi zamiast je zgłaszać;",
             "wchodzić w zmowę z innymi graczami, ustawiać mecze, wymieniać się zwycięstwami ani w inny sposób manipulować rankingami, tablicami wyników lub nagrodami, także za pomocą dodatkowych kont;",
-            "udostępniać, sprzedawać, kupować ani przekazywać kont, ani handlować przedmiotami wirtualnymi poza grą;",
+            "udostępniać, sprzedawać, kupować ani przekazywać kont, grać na cudzym koncie ani pozwalać komuś innemu grać na swoim, ani handlować przedmiotami wirtualnymi poza grą;",
             "nękać, zastraszać, obrażać ani prześladować innych graczy, ani publikować treści nienawistnych, seksualnych, przemocowych lub w inny sposób obelżywych;",
             "podszywać się pod innych graczy, nasz zespół ani żadną osobę lub organizację;",
             "spamować, reklamować ani udostępniać linków do szkodliwych treści;",
@@ -196,6 +204,10 @@ export const pl: TermsContent = {
         {
           type: "p",
           text: "Oszustwa i zmowa są karane stopniowo. Gracz najpierw otrzymuje ostrzeżenie, jedno. Kary zaostrzają się tylko wtedy, gdy po ostrzeżeniu pojawią się nowe dowody, i z odstępem czasu między kolejnymi krokami: reset rankingów i walut, potem pełny reset postępów, a na końcu trwała blokada urządzenia, która blokuje także nowe konta tworzone z tego urządzenia. Konta uczestniczące w poważnych lub powtarzających się oszustwach mogą zostać zamknięte. Przed zastosowaniem resetu zapisujemy migawkę konta, aby karę, która okaże się błędna, można było cofnąć. Zapis kar pozostaje przy Twoim koncie.",
+        },
+        {
+          type: "p",
+          text: "Współdzielenie kont jest sprawdzane na podstawie zapisów o urządzeniach, z których konto się loguje i z których się na nim gra. Zasada dotycząca urządzeń w edycjach Wojny Światowej (sekcja 3) jest stosowana automatycznie. Ponadto przed końcem edycji nasz zespół sprawdza czołowe konta. Jeśli zapisy wskazują, że na koncie grała więcej niż jedna osoba, możemy odebrać zdobyte w ten sposób medale, miejsce w rankingu, tytuły i nagrody oraz wykluczyć konto z nagród tej edycji. Powtarzające się współdzielenie kont jest karane stopniowo, w sposób opisany powyżej. Te decyzje podejmuje człowiek, a nie automatyczna kontrola.",
         },
         {
           type: "p",

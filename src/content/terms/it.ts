@@ -21,7 +21,7 @@ export const it: TermsContent = {
     "Le regole per giocare a Geofast: Battle of Nations: account, condotta, moderazione e reclami, acquisti, Battle Pass e negozio online, modifiche e i tuoi diritti.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termini di servizio",
-  lastUpdated: "Ultimo aggiornamento: 4 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 8 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   contact: {
@@ -84,7 +84,15 @@ export const it: TermsContent = {
         },
         {
           type: "p",
-          text: "Condividere un account con un'altra persona non è consentito, perché dà un vantaggio sleale nelle classifiche. Avere più di un account è consentito, purché nessuno di essi sia usato per ottenere un vantaggio sleale, truccare le partite o aggirare una sanzione su un altro account. Gli account e ciò che contengono non possono essere venduti, comprati, scambiati o ceduti.",
+          text: "Un account è per una sola persona. Lasciar giocare chiunque altro sul tuo account, o giocare sull'account di qualcun altro, non è consentito, chiunque sia (un amico, un familiare, un compagno di squadra o un servizio a pagamento) e qualunque dispositivo venga usato, perché dà un vantaggio sleale nelle classifiche. Avere più di un account è consentito, purché nessuno di essi sia usato per ottenere un vantaggio sleale, truccare le partite o aggirare una sanzione su un altro account. Gli account e ciò che contengono non possono essere venduti, comprati, scambiati o ceduti.",
+        },
+        {
+          type: "p",
+          text: "Le edizioni della Guerra Mondiale hanno una regola più severa sui dispositivi, affinché la classifica di un'edizione mostri ciò che ha fatto un solo giocatore. Non appena il tuo account vince la sua prima medaglia in un'edizione, il dispositivo su cui è stata vinta diventa il dispositivo dell'account per quell'edizione. Fino alla fine dell'edizione, l'account non può essere aperto da nessun altro dispositivo. Prima della tua prima medaglia di un'edizione, e di nuovo dall'inizio dell'edizione successiva, puoi usare qualsiasi dispositivo.",
+        },
+        {
+          type: "p",
+          text: "Se il tuo dispositivo viene smarrito, si rompe o viene sostituito durante un'edizione, o se hai un altro valido motivo per cambiare dispositivo, scrivici a [contact@geofastgames.com](mailto:contact@geofastgames.com) o su Discord e spiega cosa è successo. Un membro del nostro staff esamina i registri dell'account e, se la richiesta è genuina, sposta l'account sul tuo nuovo dispositivo. Decidiamo caso per caso; la regola serve a fermare gli account condivisi, non a escludere i giocatori corretti.",
         },
         {
           type: "p",
@@ -125,7 +133,7 @@ export const it: TermsContent = {
             "usare cheat, exploit, bot, automazioni, client modificati o qualsiasi strumento che interferisca con il gioco o i suoi server;",
             "sfruttare bug per ottenere un vantaggio invece di segnalarli;",
             "colludere con altri giocatori, truccare le partite, scambiare vittorie o manipolare in altro modo classifiche o ricompense, anche con account aggiuntivi;",
-            "condividere, vendere, comprare o trasferire account, o scambiare oggetti virtuali al di fuori del gioco;",
+            "condividere, vendere, comprare o trasferire account, giocare sull'account di qualcun altro o lasciare che qualcun altro giochi sul tuo, o scambiare oggetti virtuali al di fuori del gioco;",
             "molestare, minacciare, insultare o intimidire altri giocatori, o pubblicare contenuti di odio, sessuali, violenti o comunque abusivi;",
             "impersonare altri giocatori, il nostro staff o qualsiasi persona od organizzazione;",
             "fare spam, pubblicità o condividere link a contenuti dannosi;",
@@ -195,6 +203,10 @@ export const it: TermsContent = {
         {
           type: "p",
           text: "Imbrogli e collusione vengono puniti per gradi. Un giocatore viene prima avvertito, una volta. Le sanzioni aumentano solo quando ci sono nuove prove dopo l'avvertimento e con del tempo tra un grado e l'altro: azzeramento di classifiche e valute, poi un azzeramento completo dei progressi e infine un blocco permanente del dispositivo, che impedisce anche la creazione di nuovi account da quel dispositivo. Gli account coinvolti in imbrogli gravi o ripetuti possono essere chiusi. Prima di applicare un azzeramento salviamo un'istantanea dell'account, così che una sanzione che si riveli sbagliata possa essere annullata. Il registro delle sanzioni resta sul tuo account.",
+        },
+        {
+          type: "p",
+          text: "La condivisione degli account viene verificata tramite i registri dei dispositivi da cui un account accede e gioca. La regola sui dispositivi delle edizioni della Guerra Mondiale (sezione 3) viene applicata automaticamente. Inoltre, prima della fine di un'edizione il nostro staff esamina gli account in testa alla classifica. Quando i registri mostrano che su un account ha giocato più di una persona, possiamo rimuovere le medaglie, la posizione in classifica, i titoli e i premi ottenuti in quel modo ed escludere l'account dai premi di quell'edizione. La condivisione ripetuta degli account viene punita secondo i gradi descritti sopra. Queste decisioni vengono prese da una persona, non da un controllo automatico.",
         },
         {
           type: "p",
