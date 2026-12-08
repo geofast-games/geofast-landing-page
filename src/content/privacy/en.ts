@@ -67,7 +67,7 @@ export const en: PrivacyContent = {
             [
               "IP address, device identifier, phone model",
               "To detect cheating, collusion and account sharing, to apply the one-device rule of World War editions, and to enforce bans",
-              "Match records 30 days, login and first-launch records 90 days, then archived; the device identifier stays with your account; a ban record stays until we lift the ban",
+              "Match records 30 days and first-launch record 90 days, then archived; login records 90 days, then deleted; the device identifier stays with your account; a ban record stays until we lift the ban",
             ],
             [
               "Web shop orders: Player Code, what was bought, price, currency, country, refund status",
@@ -201,7 +201,7 @@ export const en: PrivacyContent = {
           items: [
             "When you first launch the game, we record your device identifier, phone model, platform and IP address, together with the steps of the tutorial you complete. This record leaves the live database after 90 days and is archived.",
             "For every online match we record which accounts took part, with their device identifier and IP address. An automated check regularly looks through recent records for pairs of players who land in the same matches far more often than chance allows. Our staff also use these records to see whether an account is played from several devices or by several people, which our Terms do not allow. Match records leave the live database after 30 days and are archived.",
-            "Each time your account logs in, we record the time, your device identifier, phone model, platform and IP address. We use this record to apply the one-device rule of World War editions set out in our Terms, to see whether an account is used by more than one person, and to check requests to move an account to a new device. It leaves the live database after 90 days and is archived.",
+            "Each time your account logs in, we record the time, your device identifier, phone model, platform and IP address. We use this record to apply the one-device rule of World War editions set out in our Terms, to see whether an account is used by more than one person, and to check requests to move an account to a new device. It is deleted after 90 days.",
             "Detected cheating leads to penalties, up to a ban, as set out in our [Terms of Service](/termsofservice). The penalty history stays on your account, and you can ask a person to review any penalty.",
             "A device ban also blocks new accounts from that device. Ban records have no end date; we remove them when a review shows the ban was wrong.",
           ],
@@ -384,7 +384,7 @@ export const en: PrivacyContent = {
               "90 days (XP history: 90 days after your last activity), then archived",
             ],
             ["First-launch record with IP address and phone model", "90 days, then archived"],
-            ["Login records with IP address, device identifier and phone model", "90 days, then archived"],
+            ["Login records with IP address, device identifier and phone model", "90 days, then deleted"],
             [
               "Per-match participant records with IP address and device identifier",
               "30 days, then archived",

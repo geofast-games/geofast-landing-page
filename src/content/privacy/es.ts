@@ -72,7 +72,7 @@ export const es: PrivacyContent = {
             [
               "Dirección IP, identificador del dispositivo, modelo de teléfono",
               "Para detectar trampas, colusión y uso compartido de cuentas, aplicar la regla de un solo dispositivo de las ediciones de la Guerra Mundial y hacer cumplir los bloqueos",
-              "Registros de partida 30 días, registros de inicio de sesión y del primer inicio 90 días, después se archivan; el identificador del dispositivo permanece vinculado a tu cuenta; un registro de bloqueo permanece hasta que levantemos el bloqueo",
+              "Registros de partida 30 días y registro del primer inicio 90 días, después se archivan; registros de inicio de sesión 90 días, después se eliminan; el identificador del dispositivo permanece vinculado a tu cuenta; un registro de bloqueo permanece hasta que levantemos el bloqueo",
             ],
             [
               "Pedidos de la tienda web: Código de Jugador, qué se compró, precio, divisa, país, estado del reembolso",
@@ -206,7 +206,7 @@ export const es: PrivacyContent = {
           items: [
             "Cuando inicias el juego por primera vez, registramos el identificador de tu dispositivo, el modelo de teléfono, la plataforma y tu dirección IP, junto con los pasos del tutorial que completas. Este registro sale de la base de datos activa a los 90 días y se archiva.",
             "De cada partida en línea registramos qué cuentas participaron, con su identificador del dispositivo y su dirección IP. Una comprobación automática revisa periódicamente los registros recientes en busca de parejas de jugadores que coinciden en las mismas partidas con mucha más frecuencia de la que permite el azar. Nuestro equipo también usa estos registros para ver si en una cuenta se juega desde varios dispositivos o juegan varias personas, algo que nuestras condiciones del servicio no permiten. Los registros de partida salen de la base de datos activa a los 30 días y se archivan.",
-            "Cada vez que tu cuenta inicia sesión, registramos la hora, el identificador de tu dispositivo, el modelo de teléfono, la plataforma y tu dirección IP. Usamos este registro para aplicar la regla de un solo dispositivo de las ediciones de la Guerra Mundial establecida en nuestras condiciones del servicio, para ver si una cuenta la usa más de una persona y para comprobar las solicitudes de traslado de una cuenta a un dispositivo nuevo. Sale de la base de datos activa a los 90 días y se archiva.",
+            "Cada vez que tu cuenta inicia sesión, registramos la hora, el identificador de tu dispositivo, el modelo de teléfono, la plataforma y tu dirección IP. Usamos este registro para aplicar la regla de un solo dispositivo de las ediciones de la Guerra Mundial establecida en nuestras condiciones del servicio, para ver si una cuenta la usa más de una persona y para comprobar las solicitudes de traslado de una cuenta a un dispositivo nuevo. Se elimina a los 90 días.",
             "Las trampas detectadas conllevan sanciones, hasta el bloqueo de la cuenta, según se establece en nuestras [condiciones del servicio](/termsofservice). El historial de sanciones permanece en tu cuenta, y puedes pedir que una persona revise cualquier sanción.",
             "Un bloqueo de dispositivo también impide crear cuentas nuevas desde ese dispositivo. Los registros de bloqueo no tienen fecha de fin; los eliminamos cuando una revisión demuestra que el bloqueo fue erróneo.",
           ],
@@ -389,7 +389,7 @@ export const es: PrivacyContent = {
               "90 días (historial de XP: 90 días desde tu última actividad), después se archiva",
             ],
             ["Registro del primer inicio con dirección IP y modelo de teléfono", "90 días, después se archiva"],
-            ["Registros de inicio de sesión con dirección IP, identificador del dispositivo y modelo de teléfono", "90 días, después se archivan"],
+            ["Registros de inicio de sesión con dirección IP, identificador del dispositivo y modelo de teléfono", "90 días, después se eliminan"],
             [
               "Registros de participantes por partida con dirección IP e identificador del dispositivo",
               "30 días, después se archivan",

@@ -74,7 +74,7 @@ export const pt: PrivacyContent = {
             [
               "Endereço IP, identificador do dispositivo, modelo do celular",
               "Para detectar trapaças, conluio e compartilhamento de contas, para aplicar a regra de um único dispositivo das edições da Guerra Mundial e para aplicar banimentos",
-              "Registros de partida por 30 dias, registros de login e da primeira abertura por 90 dias, depois arquivados; o identificador do dispositivo permanece na sua conta; um registro de banimento permanece até que o banimento seja revogado",
+              "Registros de partida por 30 dias e registro da primeira abertura por 90 dias, depois arquivados; registros de login por 90 dias, depois excluídos; o identificador do dispositivo permanece na sua conta; um registro de banimento permanece até que o banimento seja revogado",
             ],
             [
               "Pedidos da loja web: Código do Jogador, o que foi comprado, preço, moeda, país, status de reembolso",
@@ -208,7 +208,7 @@ export const pt: PrivacyContent = {
           items: [
             "Quando você abre o jogo pela primeira vez, registramos o identificador do seu dispositivo, o modelo do celular, a plataforma e o endereço IP, junto com as etapas do tutorial que você conclui. Esse registro sai do banco de dados ativo após 90 dias e é arquivado.",
             "Para cada partida online, registramos quais contas participaram, com seu identificador do dispositivo e endereço IP. Uma verificação automática examina regularmente os registros recentes em busca de pares de jogadores que caem nas mesmas partidas com muito mais frequência do que o acaso permitiria. Nossa equipe também usa esses registros para ver se uma conta é jogada a partir de vários dispositivos ou por várias pessoas, o que nossos Termos não permitem. Os registros de partida saem do banco de dados ativo após 30 dias e são arquivados.",
-            "Cada vez que sua conta faz login, registramos o horário, o identificador do seu dispositivo, o modelo do celular, a plataforma e o endereço IP. Usamos esse registro para aplicar a regra de um único dispositivo das edições da Guerra Mundial prevista em nossos Termos, para ver se uma conta é usada por mais de uma pessoa e para verificar pedidos de transferência de uma conta para um novo dispositivo. Ele sai do banco de dados ativo após 90 dias e é arquivado.",
+            "Cada vez que sua conta faz login, registramos o horário, o identificador do seu dispositivo, o modelo do celular, a plataforma e o endereço IP. Usamos esse registro para aplicar a regra de um único dispositivo das edições da Guerra Mundial prevista em nossos Termos, para ver se uma conta é usada por mais de uma pessoa e para verificar pedidos de transferência de uma conta para um novo dispositivo. Ele é excluído após 90 dias.",
             "Trapaças detectadas levam a penalidades, até o banimento, conforme previsto em nossos [Termos de Serviço](/termsofservice). O histórico de penalidades permanece na sua conta, e você pode pedir que uma pessoa revise qualquer penalidade.",
             "Um banimento de dispositivo também bloqueia novas contas criadas a partir daquele dispositivo. Os registros de banimento não têm data de término; nós os removemos quando uma revisão mostra que o banimento foi indevido.",
           ],
@@ -391,7 +391,7 @@ export const pt: PrivacyContent = {
               "90 dias (histórico de XP: 90 dias após sua última atividade), depois arquivado",
             ],
             ["Registro da primeira abertura com endereço IP e modelo do celular", "90 dias, depois arquivado"],
-            ["Registros de login com endereço IP, identificador do dispositivo e modelo do celular", "90 dias, depois arquivados"],
+            ["Registros de login com endereço IP, identificador do dispositivo e modelo do celular", "90 dias, depois excluídos"],
             [
               "Registros de participantes por partida com endereço IP e identificador do dispositivo",
               "30 dias, depois arquivados",

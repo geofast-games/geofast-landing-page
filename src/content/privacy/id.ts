@@ -74,7 +74,7 @@ export const id: PrivacyContent = {
             [
               "Alamat IP, pengenal perangkat, model ponsel",
               "Untuk mendeteksi kecurangan, persekongkolan, dan berbagi akun, menerapkan aturan satu perangkat pada edisi Perang Dunia, serta menegakkan pemblokiran",
-              "Catatan pertandingan 30 hari, catatan login dan peluncuran pertama 90 hari, lalu diarsipkan; pengenal perangkat tetap melekat pada akun Anda; catatan pemblokiran tetap ada sampai kami mencabut pemblokiran",
+              "Catatan pertandingan 30 hari dan catatan peluncuran pertama 90 hari, lalu diarsipkan; catatan login 90 hari, lalu dihapus; pengenal perangkat tetap melekat pada akun Anda; catatan pemblokiran tetap ada sampai kami mencabut pemblokiran",
             ],
             [
               "Pesanan toko web: Kode Pemain, apa yang dibeli, harga, mata uang, negara, status pengembalian dana",
@@ -208,7 +208,7 @@ export const id: PrivacyContent = {
           items: [
             "Saat Anda pertama kali meluncurkan gim, kami mencatat pengenal perangkat, model ponsel, platform, dan alamat IP Anda, bersama langkah-langkah tutorial yang Anda selesaikan. Catatan ini keluar dari basis data aktif setelah 90 hari dan diarsipkan.",
             "Untuk setiap pertandingan daring, kami mencatat akun mana yang ikut serta, beserta pengenal perangkat dan alamat IP-nya. Pemeriksaan otomatis secara berkala menelusuri catatan terbaru untuk mencari pasangan pemain yang berada dalam pertandingan yang sama jauh lebih sering daripada yang dimungkinkan kebetulan. Staf kami juga menggunakan catatan ini untuk melihat apakah suatu akun dimainkan dari beberapa perangkat atau oleh beberapa orang, yang tidak diperbolehkan oleh Ketentuan kami. Catatan pertandingan keluar dari basis data aktif setelah 30 hari dan diarsipkan.",
-            "Setiap kali akun Anda login, kami mencatat waktu, pengenal perangkat, model ponsel, platform, dan alamat IP Anda. Kami menggunakan catatan ini untuk menerapkan aturan satu perangkat pada edisi Perang Dunia yang diatur dalam Ketentuan kami, untuk melihat apakah suatu akun digunakan oleh lebih dari satu orang, dan untuk memeriksa permintaan pemindahan akun ke perangkat baru. Catatan ini keluar dari basis data aktif setelah 90 hari dan diarsipkan.",
+            "Setiap kali akun Anda login, kami mencatat waktu, pengenal perangkat, model ponsel, platform, dan alamat IP Anda. Kami menggunakan catatan ini untuk menerapkan aturan satu perangkat pada edisi Perang Dunia yang diatur dalam Ketentuan kami, untuk melihat apakah suatu akun digunakan oleh lebih dari satu orang, dan untuk memeriksa permintaan pemindahan akun ke perangkat baru. Catatan ini dihapus setelah 90 hari.",
             "Kecurangan yang terdeteksi berujung pada sanksi, hingga pemblokiran, sebagaimana diatur dalam [Ketentuan Layanan](/termsofservice) kami. Riwayat sanksi tetap ada di akun Anda, dan Anda dapat meminta seseorang meninjau sanksi apa pun.",
             "Pemblokiran perangkat juga memblokir akun baru dari perangkat tersebut. Catatan pemblokiran tidak memiliki tanggal berakhir; kami menghapusnya ketika peninjauan menunjukkan pemblokiran itu keliru.",
           ],
@@ -391,7 +391,7 @@ export const id: PrivacyContent = {
               "90 hari (riwayat XP: 90 hari setelah aktivitas terakhir Anda), lalu diarsipkan",
             ],
             ["Catatan peluncuran pertama dengan alamat IP dan model ponsel", "90 hari, lalu diarsipkan"],
-            ["Catatan login dengan alamat IP, pengenal perangkat, dan model ponsel", "90 hari, lalu diarsipkan"],
+            ["Catatan login dengan alamat IP, pengenal perangkat, dan model ponsel", "90 hari, lalu dihapus"],
             [
               "Catatan peserta per pertandingan dengan alamat IP dan pengenal perangkat",
               "30 hari, lalu diarsipkan",

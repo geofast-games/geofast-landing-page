@@ -66,7 +66,7 @@ export const nl: PrivacyContent = {
             [
               "IP-adres, apparaat-ID, telefoonmodel",
               "Om valsspelen, samenspel en het delen van accounts op te sporen, de één-apparaatregel van de edities van de Wereldoorlog toe te passen en bans af te dwingen",
-              "Gevechtsrecords 30 dagen, inlogrecords en record van de eerste start 90 dagen, daarna gearchiveerd; de apparaat-ID blijft bij je account; een banrecord blijft tot we de ban opheffen",
+              "Gevechtsrecords 30 dagen en record van de eerste start 90 dagen, daarna gearchiveerd; inlogrecords 90 dagen, daarna verwijderd; de apparaat-ID blijft bij je account; een banrecord blijft tot we de ban opheffen",
             ],
             [
               "Webshopbestellingen: Spelerscode, wat er is gekocht, prijs, valuta, land, terugbetalingsstatus",
@@ -200,7 +200,7 @@ export const nl: PrivacyContent = {
           items: [
             "Bij de eerste start van de game registreren we je apparaat-ID, telefoonmodel, platform en IP-adres, samen met de stappen van de tutorial die je voltooit. Dit record verlaat de live database na 90 dagen en wordt gearchiveerd.",
             "Van elk onlinegevecht registreren we welke accounts meededen, met hun apparaat-ID en IP-adres. Een automatische controle doorzoekt regelmatig recente records op paren spelers die veel vaker in dezelfde gevechten terechtkomen dan het toeval toelaat. Onze medewerkers gebruiken deze records ook om na te gaan of op een account vanaf meerdere apparaten of door meerdere personen wordt gespeeld, wat onze gebruiksvoorwaarden niet toestaan. Gevechtsrecords verlaten de live database na 30 dagen en worden gearchiveerd.",
-            "Telkens wanneer je account inlogt, registreren we het tijdstip, je apparaat-ID, telefoonmodel, platform en IP-adres. We gebruiken dit record om de in onze gebruiksvoorwaarden vastgelegde één-apparaatregel van de edities van de Wereldoorlog toe te passen, om na te gaan of een account door meer dan één persoon wordt gebruikt, en om verzoeken te controleren om een account naar een nieuw apparaat over te zetten. Het verlaat de live database na 90 dagen en wordt gearchiveerd.",
+            "Telkens wanneer je account inlogt, registreren we het tijdstip, je apparaat-ID, telefoonmodel, platform en IP-adres. We gebruiken dit record om de in onze gebruiksvoorwaarden vastgelegde één-apparaatregel van de edities van de Wereldoorlog toe te passen, om na te gaan of een account door meer dan één persoon wordt gebruikt, en om verzoeken te controleren om een account naar een nieuw apparaat over te zetten. Het wordt na 90 dagen verwijderd.",
             "Vastgesteld valsspelen leidt tot straffen, tot en met een ban, zoals beschreven in onze [gebruiksvoorwaarden](/termsofservice). De strafgeschiedenis blijft bij je account, en je kunt elke straf door een mens laten beoordelen.",
             "Een apparaatban blokkeert ook nieuwe accounts vanaf dat apparaat. Banrecords hebben geen einddatum; we verwijderen ze wanneer een beoordeling aantoont dat de ban onterecht was.",
           ],
@@ -383,7 +383,7 @@ export const nl: PrivacyContent = {
               "90 dagen (XP-geschiedenis: 90 dagen na je laatste activiteit), daarna gearchiveerd",
             ],
             ["Record van de eerste start met IP-adres en telefoonmodel", "90 dagen, daarna gearchiveerd"],
-            ["Inlogrecords met IP-adres, apparaat-ID en telefoonmodel", "90 dagen, daarna gearchiveerd"],
+            ["Inlogrecords met IP-adres, apparaat-ID en telefoonmodel", "90 dagen, daarna verwijderd"],
             [
               "Deelnemersrecords per gevecht met IP-adres en apparaat-ID",
               "30 dagen, daarna gearchiveerd",
