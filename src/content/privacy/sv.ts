@@ -20,7 +20,7 @@ export const sv: PrivacyContent = {
     "Vilka uppgifter Geofast: Battle of Nations samlar in, hur de används, vem de delas med och hur du begär radering.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Integritetspolicy",
-  lastUpdated: "Senast uppdaterad: 8 december 2026",
+  lastUpdated: "Senast uppdaterad: 9 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   legalBasisLabel: "Rättslig grund:",
@@ -74,7 +74,7 @@ export const sv: PrivacyContent = {
             [
               "IP-adress, enhetsidentifierare, telefonmodell",
               "För att upptäcka fusk, maskopi och kontodelning, för att tillämpa regeln om en enhet i Världskrigets utgåvor och för att upprätthålla avstängningar",
-              "Matchposter 30 dagar och posten från första starten 90 dagar, därefter arkiverade; inloggningsposter 90 dagar, därefter raderade; enhetsidentifieraren stannar hos ditt konto; en avstängningspost stannar tills vi häver avstängningen",
+              "Matchposter 30 dagar och posten från första starten 90 dagar, därefter arkiverade; inloggningsposter 90 dagar, därefter raderade; poster om skapade konton ett år, därefter raderade; enhetsidentifieraren stannar hos ditt konto; en avstängningspost stannar tills vi häver avstängningen",
             ],
             [
               "Beställningar i webbutiken: Spelarkod, vad som köptes, pris, valuta, land, återbetalningsstatus",
@@ -209,6 +209,7 @@ export const sv: PrivacyContent = {
             "När du startar spelet första gången registrerar vi din enhetsidentifierare, telefonmodell, plattform och IP-adress, tillsammans med de steg i tutorialen som du slutför. Denna post lämnar den aktiva databasen efter 90 dagar och arkiveras.",
             "För varje onlinematch registrerar vi vilka konton som deltog, med deras enhetsidentifierare och IP-adress. En automatisk kontroll går regelbundet igenom de senaste posterna efter par av spelare som hamnar i samma matcher betydligt oftare än slumpen tillåter. Vår personal använder också dessa poster för att se om ett konto spelas från flera enheter eller av flera personer, vilket våra användarvillkor inte tillåter. Matchposter lämnar den aktiva databasen efter 30 dagar och arkiveras.",
             "Varje gång ditt konto loggar in registrerar vi tidpunkten, din enhetsidentifierare, telefonmodell, plattform och IP-adress. Vi använder denna post för att tillämpa regeln om en enhet i Världskrigets utgåvor, som anges i våra användarvillkor, för att se om ett konto används av fler än en person och för att kontrollera begäranden om att flytta ett konto till en ny enhet. Den raderas efter 90 dagar.",
+            "När ett konto skapas registrerar vi tidpunkten och enhetsidentifieraren för den enhet det skapades på. Vi använder denna post för att begränsa hur många nya konton som kan skapas på en enhet. Den raderas efter ett år.",
             "Upptäckt fusk leder till påföljder, upp till avstängning, enligt våra [användarvillkor](/termsofservice). Påföljdshistoriken stannar hos ditt konto, och du kan begära att en människa granskar varje påföljd.",
             "En avstängning av en enhet blockerar även nya konton från den enheten. Avstängningsposter har inget slutdatum; vi tar bort dem när en granskning visar att avstängningen var fel.",
           ],
@@ -392,6 +393,7 @@ export const sv: PrivacyContent = {
             ],
             ["Posten från första starten med IP-adress och telefonmodell", "90 dagar, därefter arkiverad"],
             ["Inloggningsposter med IP-adress, enhetsidentifierare och telefonmodell", "90 dagar, därefter raderade"],
+            ["Poster om skapade konton med enhetsidentifierare", "Ett år, därefter raderade"],
             [
               "Deltagarposter per match med IP-adress och enhetsidentifierare",
               "30 dagar, därefter arkiverade",

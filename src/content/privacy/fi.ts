@@ -20,7 +20,7 @@ export const fi: PrivacyContent = {
     "Mitä tietoja Geofast: Battle of Nations kerää, miten niitä käytetään, kenelle niitä luovutetaan ja miten pyydät niiden poistamista.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Tietosuojakäytäntö",
-  lastUpdated: "Päivitetty viimeksi: 8. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 9. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   legalBasisLabel: "Oikeusperuste:",
@@ -74,7 +74,7 @@ export const fi: PrivacyContent = {
             [
               "IP-osoite, laitetunniste, puhelimen malli",
               "Huijaamisen, salaisen yhteistyön ja tilien jakamisen havaitsemiseen, Maailmansodan kierrosten yhden laitteen säännön soveltamiseen ja porttikieltojen toimeenpanoon",
-              "Ottelutietueet 30 päivää ja ensikäynnistyksen tietue 90 päivää, sen jälkeen arkistoidaan; kirjautumistietueet 90 päivää, sen jälkeen poistetaan; laitetunniste säilyy tililläsi; porttikieltomerkintä säilyy, kunnes poistamme porttikiellon",
+              "Ottelutietueet 30 päivää ja ensikäynnistyksen tietue 90 päivää, sen jälkeen arkistoidaan; kirjautumistietueet 90 päivää, sen jälkeen poistetaan; tilin luomisen tietueet yhden vuoden, sen jälkeen poistetaan; laitetunniste säilyy tililläsi; porttikieltomerkintä säilyy, kunnes poistamme porttikiellon",
             ],
             [
               "Verkkokaupan tilaukset: Pelaajakoodi, mitä ostettiin, hinta, valuutta, maa, hyvityksen tila",
@@ -209,6 +209,7 @@ export const fi: PrivacyContent = {
             "Kun käynnistät pelin ensimmäisen kerran, tallennamme laitetunnisteesi, puhelimen mallin, alustan ja IP-osoitteesi sekä suorittamasi opastuksen vaiheet. Tämä tietue poistuu aktiivisesta tietokannasta 90 päivän jälkeen ja arkistoidaan.",
             "Jokaisesta verkko-ottelusta tallennamme, mitkä tilit osallistuivat siihen, laitetunnisteineen ja IP-osoitteineen. Automaattinen tarkistus käy säännöllisesti läpi viimeaikaiset tietueet etsien pelaajapareja, jotka päätyvät samoihin otteluihin selvästi useammin kuin sattuma sallisi. Henkilökuntamme käyttää näitä tietueita myös sen selvittämiseen, pelataanko tilillä useilta laitteilta tai pelaako sillä useita henkilöitä, mitä käyttöehtomme eivät salli. Ottelutietueet poistuvat aktiivisesta tietokannasta 30 päivän jälkeen ja arkistoidaan.",
             "Aina kun tilillesi kirjaudutaan, tallennamme ajankohdan, laitetunnisteesi, puhelimen mallin, alustan ja IP-osoitteesi. Käytämme tätä tietuetta käyttöehdoissamme määritellyn Maailmansodan kierrosten yhden laitteen säännön soveltamiseen, sen selvittämiseen, käyttääkö tiliä useampi kuin yksi henkilö, ja tilin uuteen laitteeseen siirtämistä koskevien pyyntöjen tarkistamiseen. Se poistetaan 90 päivän jälkeen.",
+            "Kun tili luodaan, tallennamme ajankohdan ja sen laitteen laitetunnisteen, jolla tili luotiin. Käytämme tätä tietuetta rajoittaaksemme, kuinka monta uutta tiliä yhdellä laitteella voi luoda. Se poistetaan yhden vuoden jälkeen.",
             "Havaittu huijaaminen johtaa rangaistuksiin, porttikieltoon asti, [käyttöehtojemme](/termsofservice) mukaisesti. Rangaistushistoria säilyy tililläsi, ja voit pyytää ihmistä tarkastelemaan mitä tahansa rangaistusta.",
             "Laitteen porttikielto estää myös uudet tilit kyseiseltä laitteelta. Porttikieltomerkinnöillä ei ole päättymispäivää; poistamme ne, kun tarkastelu osoittaa porttikiellon olleen virheellinen.",
           ],
@@ -392,6 +393,7 @@ export const fi: PrivacyContent = {
             ],
             ["Ensikäynnistyksen tietue IP-osoitteella ja puhelimen mallilla", "90 päivää, sen jälkeen arkistoidaan"],
             ["Kirjautumistietueet IP-osoitteella, laitetunnisteella ja puhelimen mallilla", "90 päivää, sen jälkeen poistetaan"],
+            ["Tilin luomisen tietueet laitetunnisteella", "Yksi vuosi, sen jälkeen poistetaan"],
             [
               "Ottelukohtaiset osallistujatietueet IP-osoitteella ja laitetunnisteella",
               "30 päivää, sen jälkeen arkistoidaan",

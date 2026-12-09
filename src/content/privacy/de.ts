@@ -11,7 +11,7 @@ export const de: PrivacyContent = {
     "Welche Daten Geofast: Battle of Nations erhebt, wie sie verwendet werden, mit wem sie geteilt werden und wie Sie ihre Löschung beantragen.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Datenschutzerklärung",
-  lastUpdated: "Zuletzt aktualisiert: 8. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 9. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   legalBasisLabel: "Rechtsgrundlage:",
@@ -65,7 +65,7 @@ export const de: PrivacyContent = {
             [
               "IP-Adresse, Gerätekennung, Telefonmodell",
               "Um Betrug, Absprachen und das Teilen von Konten zu erkennen, die Ein-Gerät-Regel der Weltkrieg-Ausgaben anzuwenden und Sperren durchzusetzen",
-              "Partiedaten 30 Tage und Erststart-Eintrag 90 Tage, danach archiviert; Anmelde-Einträge 90 Tage, danach gelöscht; die Gerätekennung bleibt bei Ihrem Konto; ein Sperreintrag bleibt, bis wir die Sperre aufheben",
+              "Partiedaten 30 Tage und Erststart-Eintrag 90 Tage, danach archiviert; Anmelde-Einträge 90 Tage, danach gelöscht; Einträge zur Kontoerstellung ein Jahr, danach gelöscht; die Gerätekennung bleibt bei Ihrem Konto; ein Sperreintrag bleibt, bis wir die Sperre aufheben",
             ],
             [
               "Webshop-Bestellungen: Spieler-Code, was gekauft wurde, Preis, Währung, Land, Erstattungsstatus",
@@ -200,6 +200,7 @@ export const de: PrivacyContent = {
             "Beim ersten Start des Spiels erfassen wir Ihre Gerätekennung, Ihr Telefonmodell, die Plattform und Ihre IP-Adresse sowie die Schritte des Tutorials, die Sie abschließen. Dieser Eintrag verlässt die Live-Datenbank nach 90 Tagen und wird archiviert.",
             "Für jede Online-Partie erfassen wir, welche Konten teilgenommen haben, mit ihrer Gerätekennung und IP-Adresse. Eine automatische Prüfung durchsucht regelmäßig die jüngsten Einträge nach Spielerpaaren, die weit häufiger in denselben Partien landen, als der Zufall erlaubt. Unsere Mitarbeiter nutzen diese Einträge außerdem, um zu sehen, ob ein Konto von mehreren Geräten aus oder von mehreren Personen gespielt wird, was unsere Nutzungsbedingungen nicht erlauben. Partiedaten verlassen die Live-Datenbank nach 30 Tagen und werden archiviert.",
             "Bei jeder Anmeldung Ihres Kontos erfassen wir den Zeitpunkt, Ihre Gerätekennung, Ihr Telefonmodell, die Plattform und Ihre IP-Adresse. Wir verwenden diesen Eintrag, um die in unseren Nutzungsbedingungen festgelegte Ein-Gerät-Regel der Weltkrieg-Ausgaben anzuwenden, um zu sehen, ob ein Konto von mehr als einer Person genutzt wird, und um Anfragen zu prüfen, ein Konto auf ein neues Gerät zu übertragen. Er wird nach 90 Tagen gelöscht.",
+            "Wenn ein Konto erstellt wird, erfassen wir den Zeitpunkt und die Kennung des Geräts, auf dem es erstellt wurde. Wir verwenden diesen Eintrag, um zu begrenzen, wie viele neue Konten auf einem Gerät erstellt werden können. Er wird nach einem Jahr gelöscht.",
             "Erkannter Betrug führt zu Strafen bis hin zu einer Sperre, wie in unseren [Nutzungsbedingungen](/termsofservice) beschrieben. Der Strafverlauf bleibt bei Ihrem Konto, und Sie können jede Strafe von einem Menschen überprüfen lassen.",
             "Eine Gerätesperre blockiert auch neue Konten von diesem Gerät. Sperreinträge haben kein Enddatum; wir entfernen sie, wenn eine Überprüfung zeigt, dass die Sperre falsch war.",
           ],
@@ -383,6 +384,7 @@ export const de: PrivacyContent = {
             ],
             ["Erststart-Eintrag mit IP-Adresse und Telefonmodell", "90 Tage, danach archiviert"],
             ["Anmelde-Einträge mit IP-Adresse, Gerätekennung und Telefonmodell", "90 Tage, danach gelöscht"],
+            ["Einträge zur Kontoerstellung mit Gerätekennung", "Ein Jahr, danach gelöscht"],
             [
               "Teilnehmereinträge je Partie mit IP-Adresse und Gerätekennung",
               "30 Tage, danach archiviert",

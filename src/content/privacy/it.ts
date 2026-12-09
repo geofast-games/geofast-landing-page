@@ -19,7 +19,7 @@ export const it: PrivacyContent = {
     "Quali dati raccoglie Geofast: Battle of Nations, come vengono usati, con chi vengono condivisi e come chiederne la cancellazione.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Informativa sulla privacy",
-  lastUpdated: "Ultimo aggiornamento: 8 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 9 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   legalBasisLabel: "Base giuridica:",
@@ -73,7 +73,7 @@ export const it: PrivacyContent = {
             [
               "Indirizzo IP, identificativo del dispositivo, modello di telefono",
               "Per individuare imbrogli, collusioni e condivisione degli account, applicare la regola del dispositivo unico delle edizioni della Guerra Mondiale e far rispettare i blocchi",
-              "Registri delle partite 30 giorni e registro del primo avvio 90 giorni, poi archiviati; registri degli accessi 90 giorni, poi eliminati; l'identificativo del dispositivo resta legato al tuo account; un registro di blocco resta finché non revochiamo il blocco",
+              "Registri delle partite 30 giorni e registro del primo avvio 90 giorni, poi archiviati; registri degli accessi 90 giorni, poi eliminati; registri di creazione degli account un anno, poi eliminati; l'identificativo del dispositivo resta legato al tuo account; un registro di blocco resta finché non revochiamo il blocco",
             ],
             [
               "Ordini del negozio online: Codice Giocatore, cosa è stato acquistato, prezzo, valuta, paese, stato del rimborso",
@@ -208,6 +208,7 @@ export const it: PrivacyContent = {
             "Al primo avvio del gioco registriamo l'identificativo del tuo dispositivo, il modello di telefono, la piattaforma e il tuo indirizzo IP, insieme ai passaggi del tutorial che completi. Questo record lascia il database attivo dopo 90 giorni e viene archiviato.",
             "Per ogni partita online registriamo quali account vi hanno partecipato, con il loro identificativo del dispositivo e il loro indirizzo IP. Un controllo automatico esamina regolarmente i record recenti in cerca di coppie di giocatori che finiscono nelle stesse partite molto più spesso di quanto il caso consenta. Il nostro staff usa questi record anche per vedere se su un account si gioca da più dispositivi o giocano più persone, cosa che i nostri Termini non consentono. I registri delle partite lasciano il database attivo dopo 30 giorni e vengono archiviati.",
             "Ogni volta che il tuo account accede, registriamo l'ora, l'identificativo del tuo dispositivo, il modello di telefono, la piattaforma e il tuo indirizzo IP. Usiamo questo record per applicare la regola del dispositivo unico delle edizioni della Guerra Mondiale prevista dai nostri Termini, per vedere se un account è usato da più di una persona e per verificare le richieste di spostare un account su un nuovo dispositivo. Viene eliminato dopo 90 giorni.",
+            "Quando viene creato un account, registriamo l'ora e l'identificativo del dispositivo su cui è stato creato. Usiamo questo record per limitare il numero di nuovi account che si possono creare su un dispositivo. Viene eliminato dopo un anno.",
             "Gli imbrogli accertati comportano sanzioni, fino al blocco, come previsto dai nostri [Termini di servizio](/termsofservice). La cronologia delle sanzioni resta sul tuo account, e puoi chiedere che una persona riesamini qualsiasi sanzione.",
             "Un blocco del dispositivo impedisce anche la creazione di nuovi account da quel dispositivo. I registri di blocco non hanno una data di fine; li rimuoviamo quando un riesame dimostra che il blocco era sbagliato.",
           ],
@@ -391,6 +392,7 @@ export const it: PrivacyContent = {
             ],
             ["Registro del primo avvio con indirizzo IP e modello di telefono", "90 giorni, poi archiviato"],
             ["Registri degli accessi con indirizzo IP, identificativo del dispositivo e modello di telefono", "90 giorni, poi eliminati"],
+            ["Registri di creazione degli account con identificativo del dispositivo", "Un anno, poi eliminati"],
             [
               "Registri dei partecipanti per partita con indirizzo IP e identificativo del dispositivo",
               "30 giorni, poi archiviati",
