@@ -6,6 +6,7 @@ import heroMap from "../assets/hero_map.webp";
 import { Reveal } from "./Reveal";
 import { usePublicStats, formatDownloads } from "@/lib/usePublicStats";
 import { livePillClass } from "@/lib/ui";
+import { appleURL, playURL } from "@/lib/storeLinks";
 
 // Tiny non-clickable proof line under each store badge: live rating and
 // exact count. Fixed height so it never shifts the hero while loading.
@@ -96,7 +97,7 @@ export const Hero = () => {
           <div className="flex flex-col justify-start gap-4 sm:flex-row">
             <div className="flex flex-col items-center gap-1.5">
               <a
-                href="https://apps.apple.com/app/geofast-battle-of-nations/id6740595527?ct=website-hero"
+                href={appleURL("hero")}
                 target="_blank"
                 rel="noreferrer"
                 className="transition-transform hover:scale-105"
@@ -111,7 +112,7 @@ export const Hero = () => {
             </div>
             <div className="flex flex-col items-center gap-1.5">
               <a
-                href="https://play.google.com/store/apps/details?id=com.geofast.geofastbattleofnations&utm_source=website&utm_medium=organic&utm_campaign=hero"
+                href={playURL("hero")}
                 target="_blank"
                 rel="noreferrer"
                 className="transition-transform hover:scale-105"

@@ -3,6 +3,7 @@ import { Reveal } from "./Reveal";
 import { SocialIcon, appleIconPath, googlePlayIconPath } from "./SocialIcons";
 import { usePublicStats, type StoreRating } from "@/lib/usePublicStats";
 import { livePillClass } from "@/lib/ui";
+import { appleURL, playURL } from "@/lib/storeLinks";
 
 type Store = "appstore" | "playstore";
 
@@ -47,14 +48,12 @@ const storeMeta: Record<Store, { icon: string; label: string; listingUrl: string
   appstore: {
     icon: appleIconPath,
     label: "App Store",
-    listingUrl:
-      "https://apps.apple.com/app/geofast-battle-of-nations/id6740595527?ct=website-rating_chip",
+    listingUrl: appleURL("rating_chip"),
   },
   playstore: {
     icon: googlePlayIconPath,
     label: "Google Play",
-    listingUrl:
-      "https://play.google.com/store/apps/details?id=com.geofast.geofastbattleofnations&utm_source=website&utm_medium=organic&utm_campaign=rating_chip",
+    listingUrl: playURL("rating_chip"),
   },
 };
 

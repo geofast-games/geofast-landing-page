@@ -9,11 +9,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { SocialIcon, appleIconPath, googlePlayIconPath } from "./SocialIcons";
 
-const appleURL = (campaign: string) =>
-  `https://apps.apple.com/app/geofast-battle-of-nations/id6740595527?ct=website-${campaign}`;
-
-const playURL = (campaign: string) =>
-  `https://play.google.com/store/apps/details?id=com.geofast.geofastbattleofnations&utm_source=website&utm_medium=organic&utm_campaign=${campaign}`;
+import { appleURL, playURL } from "@/lib/storeLinks";
 
 // The one download dropdown, used by the navbar (desktop + mobile sheet)
 // and the mobile sticky bar — same stores, same motion, one place to fix.

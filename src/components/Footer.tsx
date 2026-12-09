@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { LogoIcon } from "./Icons";
+import { appleURL } from "@/lib/storeLinks";
 import {
   SocialIcon,
   socialLinks,
@@ -46,7 +47,7 @@ export const Footer = () => {
           <div>
             <a
               rel="noreferrer noopener"
-              href="https://apps.apple.com/app/geofast-battle-of-nations/id6740595527?ct=website-footer"
+              href={appleURL("footer")}
               target="_blank"
               className="inline-flex items-center gap-2 opacity-60 hover:opacity-100"
             >
