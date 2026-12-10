@@ -57,23 +57,24 @@ const steps = [
   },
 ];
 
-// Xsolla's referral programme in the Geofast Shop: the invite panel there gives
-// each logged-in player a link; a friend's first purchase rewards both.
+// Xsolla's referral programme in the Geofast Shop: its "Referral program" widget gives
+// each logged-in player a link; a friend's first purchase rewards both. The button
+// names below are the widget's own (read 2026-12-10).
 const inviteSteps = [
   {
     icon: Link2,
     title: "Get your link",
-    text: "In the Geofast Shop, enter your Player Code and open the invite panel. It gives you your own link.",
+    text: "In the Geofast Shop, enter your Player Code, open Referral program and tap Invite friends. It gives you your own link.",
   },
   {
     icon: Send,
     title: "Share it",
-    text: "Send it to a friend. They open it, enter their own Player Code and buy anything in the shop.",
+    text: "Send it to a friend who has never used the Geofast Shop. They open it, enter their own Player Code and buy anything in the shop.",
   },
   {
     icon: Gift,
     title: `You both get ${REFERRAL_DIAMONDS} diamonds`,
-    text: `Your friend can claim their ${REFERRAL_DIAMONDS} diamonds directly in the game. For yours, tap Claim in the invite panel, then claim them in the game.`,
+    text: `Your friend can claim their ${REFERRAL_DIAMONDS} diamonds directly in the game. For yours, tap Claim under My rewards in Referral program, then claim them in the game.`,
   },
 ];
 
@@ -92,11 +93,11 @@ const faqs = [
   },
   {
     q: "Does my friend have to buy something specific?",
-    a: `No. Any first purchase in the Geofast Shop counts, even the smallest pack. Your friend gets ${REFERRAL_DIAMONDS} diamonds once, with that first purchase. You get ${REFERRAL_DIAMONDS} for every friend who buys.`,
+    a: `No. Any first purchase in the Geofast Shop counts, even the smallest pack. Your friend gets ${REFERRAL_DIAMONDS} diamonds once, with that first purchase. You get ${REFERRAL_DIAMONDS} for every friend who buys. Only a friend who has never used the Geofast Shop can accept an invite.`,
   },
   {
     q: "Where are my invite diamonds?",
-    a: "Open the invite panel in the Geofast Shop: a friend who bought shows Claim. Tap it, then open Rewards in the game and tap Claim there too. Your friend's diamonds wait in their Rewards from the moment they paid.",
+    a: "Open Referral program in the Geofast Shop: under My rewards, a friend who bought shows Claim. Tap it, then open Rewards in the game and tap Claim there too. Your friend's diamonds wait in their Rewards from the moment they paid.",
   },
   {
     q: "My purchase did not arrive",
