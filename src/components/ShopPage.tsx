@@ -100,6 +100,10 @@ const faqs = [
     a: "Open Referral program in the Geofast Shop: under My rewards, a friend who bought shows Claim. Tap it, then open Rewards in the game and tap Claim there too. Your friend's diamonds wait in their Rewards from the moment they paid.",
   },
   {
+    q: "I don't see Referral program in the shop",
+    a: "It is a button at the bottom right of the Geofast Shop. If it is missing, open Privacy settings at the bottom of the shop, allow all cookies and reload the page. The invite link works the same way: your friend sees the invite only with cookies allowed.",
+  },
+  {
     q: "My purchase did not arrive",
     a: "Diamonds wait in the game's Rewards until you tap Claim, so open Rewards first. Not there? Restart the game and check you are logged in to the account whose Player Code you entered. Still missing? Contact Geofast Games on Discord or by email, with your Player Code and the order number from Xsolla's receipt email.",
   },
