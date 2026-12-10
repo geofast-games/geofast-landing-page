@@ -20,7 +20,7 @@ export const de: TermsContent = {
     "Die Regeln für das Spielen von Geofast: Battle of Nations: Konto, Verhalten, Moderation und Einspruch, Käufe, Battle Pass und Webshop, Änderungen und Ihre Rechte.",
   gameName: "Geofast: Battle of Nations",
   docName: "Nutzungsbedingungen",
-  lastUpdated: "Zuletzt aktualisiert: 8. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 10. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   contact: {

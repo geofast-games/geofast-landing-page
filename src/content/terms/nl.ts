@@ -21,7 +21,7 @@ export const nl: TermsContent = {
     "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen, de Battle Pass en de webshop, wijzigingen en je rechten.",
   gameName: "Geofast: Battle of Nations",
   docName: "Gebruiksvoorwaarden",
-  lastUpdated: "Laatst bijgewerkt: 8 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 10 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {

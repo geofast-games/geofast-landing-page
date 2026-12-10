@@ -21,7 +21,7 @@ export const it: TermsContent = {
     "Le regole per giocare a Geofast: Battle of Nations: account, condotta, moderazione e reclami, acquisti, Battle Pass e negozio online, modifiche e i tuoi diritti.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termini di servizio",
-  lastUpdated: "Ultimo aggiornamento: 8 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 10 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   contact: {

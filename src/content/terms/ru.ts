@@ -27,7 +27,7 @@ export const ru: TermsContent = {
     "Правила игры в Geofast: Battle of Nations: аккаунты, поведение, модерация и обжалование, покупки, Боевой пропуск и веб-магазин, изменения и ваши права.",
   gameName: "Geofast: Battle of Nations",
   docName: "Условия использования",
-  lastUpdated: "Последнее обновление: 8 декабря 2026 г.",
+  lastUpdated: "Последнее обновление: 10 декабря 2026 г.",
   sectionsLabel: "Разделы",
   languageLabel: "Язык",
   contact: {

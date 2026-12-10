@@ -30,7 +30,7 @@ export const zhHant: TermsContent = {
     "Geofast: Battle of Nations 的遊戲規則：帳戶、行為規範、管理與申訴、購買、戰鬥通行證與網頁商店、條款變更以及您的權利。",
   gameName: "Geofast: Battle of Nations",
   docName: "服務條款",
-  lastUpdated: "最後更新：2026年12月8日",
+  lastUpdated: "最後更新：2026年12月10日",
   sectionsLabel: "章節",
   languageLabel: "語言",
   contact: {
