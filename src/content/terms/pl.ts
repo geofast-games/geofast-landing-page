@@ -313,6 +313,10 @@ export const pl: TermsContent = {
         },
         {
           type: "p",
+          text: "Sklep internetowy Geofast ma własny program poleceń. Po wpisaniu tam swojego Kodu gracza otrzymujesz link do udostępnienia. Gdy gracz, który wejdzie przez ten link, dokona pierwszego zakupu w sklepie internetowym, oboje otrzymujecie nagrodę w grze, obecnie po 30 diamentów. Nowy gracz otrzymuje swoją nagrodę jeden raz, wraz z tym pierwszym zakupem. Swoją nagrodę za każdego takiego gracza zgarniasz w sklepie internetowym, a następnie odbierasz ją w grze. Nagrody są darmowe i nie mają wartości pieniężnej: nie podlegają zwrotowi ani wymianie, a jeśli zakup, dzięki któremu je zdobyto, zostanie zwrócony lub cofnięty, mogą zostać odebrane. Obowiązuje tu również powyższa zasada zakazująca polecania samego siebie, własnych dodatkowych kont lub kont założonych po to, by zgarnąć nagrodę, a liczba nagród na jednego gracza może być ograniczona. Możemy w każdej chwili zmienić lub zakończyć program; nagrody już otrzymane zostają zachowane.",
+        },
+        {
+          type: "p",
           text: "Nasz program twórców nagradza graczy publikujących filmy o grze, gdy ich treści osiągną określone progi wyświetleń. Progi, nagrody i warunki uczestnictwa są publikowane w grze i mogą się zmieniać. Nagrody weryfikujemy i przyznajemy ręcznie, a w razie wątpliwości decydujemy my. Nagrody, o które ubiegano się przy użyciu sfałszowanych wyświetleń lub treści łamiących Regulamin, są odmawiane lub odbierane.",
         },
       ],

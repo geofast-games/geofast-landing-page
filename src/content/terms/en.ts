@@ -306,6 +306,10 @@ export const en: TermsContent = {
         },
         {
           type: "p",
+          text: "The Geofast web shop has its own referral program. Once you have entered your Player Code there, you get a link to share. When a player who follows it makes their first purchase on the web shop, you both receive a reward in the game, currently 30 diamonds each. The new player's reward comes once, with that first purchase. You collect yours for each such player in the web shop, then claim it in the game. Rewards are free and have no money value: they are not refunded or exchanged, and if the purchase that earned them is refunded or reversed, they can be removed. The rule above against referring yourself, your own other accounts or accounts created to collect the reward applies here too, and the number of rewards per player can be limited. We may change or end the program at any time; rewards already received are kept.",
+        },
+        {
+          type: "p",
           text: "Our creator program rewards players who publish videos about the game once their content reaches view milestones. The milestones, rewards and eligibility rules are published in the game and can change. Rewards are verified and granted by us by hand, and we decide in case of doubt. Rewards claimed with faked views, or with content that breaks these Terms, are refused or removed.",
         },
       ],

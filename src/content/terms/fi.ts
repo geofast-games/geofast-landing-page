@@ -314,6 +314,10 @@ export const fi: TermsContent = {
         },
         {
           type: "p",
+          text: "Geofastin verkkokaupalla on oma suositteluohjelmansa. Kun olet syöttänyt Pelaajakoodisi verkkokauppaan, saat jaettavan linkin. Kun linkkiä seurannut pelaaja tekee ensimmäisen ostoksensa verkkokaupassa, saatte molemmat palkinnon pelissä, tällä hetkellä 30 timanttia kumpikin. Uuden pelaajan palkinto annetaan kerran, tuon ensimmäisen ostoksen yhteydessä. Oman palkintosi keräät jokaisesta tällaisesta pelaajasta verkkokaupassa ja lunastat sen sitten pelissä. Palkinnot ovat ilmaisia, eikä niillä ole rahallista arvoa: niitä ei hyvitetä eikä vaihdeta, ja jos ostos, jolla ne ansaittiin, hyvitetään tai peruutetaan, ne voidaan poistaa. Yllä oleva sääntö, joka kieltää itsesi, omien lisätiliesi tai palkinnon keräämiseksi luotujen tilien suosittelemisen, koskee myös tätä ohjelmaa, ja palkintojen määrää pelaajaa kohden voidaan rajoittaa. Voimme muuttaa ohjelmaa tai lopettaa sen milloin tahansa; jo saadut palkinnot säilyvät.",
+        },
+        {
+          type: "p",
           text: "Sisällöntuottajaohjelmamme palkitsee pelaajia, jotka julkaisevat videoita pelistä, kun heidän sisältönsä saavuttaa katselukertojen rajapyykkejä. Rajapyykit, palkinnot ja osallistumisehdot julkaistaan pelissä, ja ne voivat muuttua. Palkinnot tarkistamme ja myönnämme käsin, ja epäselvissä tapauksissa päätämme me. Palkinnot, joita haetaan väärennetyillä katselukerroilla tai näitä ehtoja rikkovalla sisällöllä, evätään tai poistetaan.",
         },
       ],

@@ -315,6 +315,10 @@ export const pt: TermsContent = {
         },
         {
           type: "p",
+          text: "A loja web da Geofast tem seu próprio programa de indicação. Depois de informar ali o seu Código do Jogador, você recebe um link para compartilhar. Quando um jogador que segue esse link faz sua primeira compra na loja web, vocês dois recebem uma recompensa no jogo, atualmente 30 diamantes cada um. A recompensa do novo jogador vem uma única vez, com essa primeira compra. Você coleta a sua na loja web para cada um desses jogadores e depois a reivindica no jogo. As recompensas são gratuitas e não têm valor em dinheiro: não são reembolsadas nem trocadas e, se a compra que as gerou for reembolsada ou estornada, podem ser removidas. A regra acima contra indicar a si mesmo, suas outras contas ou contas criadas para coletar a recompensa também se aplica aqui, e o número de recompensas por jogador pode ser limitado. Podemos alterar ou encerrar o programa a qualquer momento; as recompensas já recebidas são mantidas.",
+        },
+        {
+          type: "p",
           text: "Nosso programa de criadores recompensa jogadores que publicam vídeos sobre o jogo quando seu conteúdo atinge marcos de visualizações. Os marcos, as recompensas e as regras de elegibilidade são publicados no jogo e podem mudar. As recompensas são verificadas e concedidas por nós manualmente, e em caso de dúvida a decisão é nossa. Recompensas reivindicadas com visualizações falsas, ou com conteúdo que viole estes Termos, são recusadas ou removidas.",
         },
       ],

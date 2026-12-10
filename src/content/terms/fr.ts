@@ -313,6 +313,10 @@ export const fr: TermsContent = {
         },
         {
           type: "p",
+          text: "La boutique web Geofast a son propre programme de parrainage. Une fois que vous y avez saisi votre Code Joueur, vous obtenez un lien à partager. Lorsqu'un joueur qui suit ce lien effectue son premier achat sur la boutique web, vous recevez tous les deux une récompense dans le jeu, actuellement 30 diamants chacun. La récompense du nouveau joueur est accordée une seule fois, avec ce premier achat. Vous récupérez la vôtre pour chacun de ces joueurs sur la boutique web, puis vous la réclamez dans le jeu. Les récompenses sont gratuites et n'ont aucune valeur monétaire : elles ne sont ni remboursées ni échangées, et si l'achat qui les a fait gagner est remboursé ou annulé, elles peuvent être retirées. La règle ci-dessus interdisant de vous parrainer vous-même, de parrainer vos autres comptes ou des comptes créés pour empocher la récompense s'applique également ici, et le nombre de récompenses par joueur peut être limité. Nous pouvons modifier ou arrêter le programme à tout moment ; les récompenses déjà reçues sont conservées.",
+        },
+        {
+          type: "p",
           text: "Notre programme de créateurs récompense les joueurs qui publient des vidéos sur le jeu lorsque leur contenu atteint certains seuils de vues. Les seuils, les récompenses et les conditions d'admissibilité sont publiés dans le jeu et peuvent changer. Les récompenses sont vérifiées et accordées par nous manuellement, et nous tranchons en cas de doute. Les récompenses réclamées avec des vues falsifiées, ou avec un contenu qui enfreint les présentes conditions, sont refusées ou retirées.",
         },
       ],

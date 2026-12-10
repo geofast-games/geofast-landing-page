@@ -312,6 +312,10 @@ export const sv: TermsContent = {
         },
         {
           type: "p",
+          text: "Geofasts webbutik har ett eget rekommendationsprogram. När du har angett din Spelarkod där får du en länk att dela. När en spelare som följer länken gör sitt första köp i webbutiken får ni båda en belöning i spelet, för närvarande 30 diamanter var. Den nya spelarens belöning ges en gång, med det första köpet. Din egen belöning för varje sådan spelare samlar du in i webbutiken och hämtar sedan i spelet. Belöningarna är gratis och har inget penningvärde: de återbetalas inte och kan inte bytas, och om köpet som gav dem återbetalas eller återkallas kan de tas bort. Regeln ovan mot att rekommendera dig själv, dina egna andra konton eller konton som skapats för att hämta belöningen gäller även här, och antalet belöningar per spelare kan begränsas. Vi kan när som helst ändra eller avsluta programmet; belöningar som redan tagits emot behålls.",
+        },
+        {
+          type: "p",
           text: "Vårt program för innehållsskapare belönar spelare som publicerar videor om spelet när deras innehåll når vissa visningsmilstolpar. Milstolparna, belöningarna och behörighetsreglerna publiceras i spelet och kan ändras. Belöningar verifieras och beviljas av oss manuellt, och vid tveksamhet avgör vi. Belöningar som begärs med förfalskade visningar, eller med innehåll som bryter mot dessa villkor, nekas eller tas bort.",
         },
       ],

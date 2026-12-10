@@ -312,6 +312,10 @@ export const nl: TermsContent = {
         },
         {
           type: "p",
+          text: "De Geofast-webshop heeft een eigen verwijzingsprogramma. Zodra je daar je Spelerscode hebt ingevuld, krijg je een link om te delen. Doet een speler die deze link volgt zijn eerste aankoop in de webshop, dan krijgen jullie allebei een beloning in de game, momenteel elk 30 diamanten. De beloning van de nieuwe speler komt één keer, met die eerste aankoop. Jouw beloning haal je voor elk van die spelers op in de webshop en claim je daarna in de game. Beloningen zijn gratis en hebben geen geldwaarde: ze worden niet terugbetaald of geruild, en als de aankoop waarmee ze zijn verdiend wordt terugbetaald of teruggedraaid, kunnen ze worden verwijderd. De regel hierboven tegen het doorverwijzen van jezelf, je eigen andere accounts of accounts die zijn aangemaakt om de beloning op te strijken, geldt ook hier, en het aantal beloningen per speler kan worden beperkt. We kunnen het programma op elk moment wijzigen of beëindigen; beloningen die je al hebt ontvangen, mag je houden.",
+        },
+        {
+          type: "p",
           text: "Ons programma voor contentmakers beloont spelers die video's over de game publiceren zodra hun content bepaalde kijkcijfers bereikt. De drempels, beloningen en deelnamevoorwaarden worden in de game gepubliceerd en kunnen veranderen. Beloningen worden door ons handmatig gecontroleerd en toegekend, en bij twijfel beslissen wij. Beloningen die worden geclaimd met vervalste weergaven, of met content die deze voorwaarden overtreedt, worden geweigerd of verwijderd.",
         },
       ],

@@ -316,6 +316,10 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
+          text: "Geofast web mağazasının kendi referans programı vardır. Oyuncu Kodunuzu orada girdikten sonra paylaşabileceğiniz bir bağlantı alırsınız. Bu bağlantıyı takip eden bir oyuncu web mağazasında ilk satın almasını yaptığında ikiniz de oyunda bir ödül alırsınız; bu ödül şu anda her biriniz için 30 elmastır. Yeni oyuncunun ödülü, o ilk satın almayla birlikte bir kez verilir. Kendi ödülünüzü bu şekilde katılan her oyuncu için web mağazasında alır, ardından oyunda talep edersiniz. Ödüller ücretsizdir ve parasal değeri yoktur: iade edilmez veya başka bir şeyle değiştirilmez; onları kazandıran satın alma iade edilir veya geri alınırsa ödüller kaldırılabilir. Kendinizi, kendi diğer hesaplarınızı veya ödülü almak için açılan hesapları referans göstermeyi yasaklayan yukarıdaki kural burada da geçerlidir ve oyuncu başına verilen ödül sayısı sınırlandırılabilir. Programı istediğimiz zaman değiştirebilir veya sonlandırabiliriz; daha önce alınmış ödüller korunur.",
+        },
+        {
+          type: "p",
           text: "İçerik üreticisi programımız, oyun hakkında video yayınlayan oyuncuları içerikleri belirli izlenme eşiklerine ulaştığında ödüllendirir. Eşikler, ödüller ve uygunluk kuralları oyunda yayınlanır ve değişebilir. Ödüller tarafımızca elle doğrulanır ve verilir; şüphe halinde karar bize aittir. Sahte izlenmelerle veya bu Şartları ihlal eden içerikle talep edilen ödüller reddedilir veya kaldırılır.",
         },
       ],

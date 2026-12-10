@@ -312,6 +312,10 @@ export const it: TermsContent = {
         },
         {
           type: "p",
+          text: "Il negozio online di Geofast ha un proprio programma di inviti. Dopo aver inserito lì il tuo Codice Giocatore, ottieni un link da condividere. Quando un giocatore che lo segue effettua il suo primo acquisto sul negozio online, ricevete entrambi una ricompensa nel gioco, attualmente 30 diamanti ciascuno. La ricompensa del nuovo giocatore arriva una sola volta, con quel primo acquisto. La tua la raccogli sul negozio online per ciascuno di questi giocatori, poi la riscatti nel gioco. Le ricompense sono gratuite e non hanno valore monetario: non vengono rimborsate né scambiate, e se l'acquisto che le ha fatte ottenere viene rimborsato o stornato, possono essere rimosse. La regola precedente che vieta di invitare te stesso, i tuoi altri account o account creati per incassare la ricompensa si applica anche qui, e il numero di ricompense per giocatore può essere limitato. Possiamo modificare o terminare il programma in qualsiasi momento; le ricompense già ricevute vengono mantenute.",
+        },
+        {
+          type: "p",
           text: "Il nostro programma per creatori ricompensa i giocatori che pubblicano video sul gioco quando i loro contenuti raggiungono determinate soglie di visualizzazioni. Le soglie, le ricompense e i requisiti di ammissibilità sono pubblicati nel gioco e possono cambiare. Le ricompense vengono verificate e concesse da noi manualmente, e in caso di dubbio decidiamo noi. Le ricompense richieste con visualizzazioni falsificate, o con contenuti che violano questi Termini, vengono rifiutate o rimosse.",
         },
       ],

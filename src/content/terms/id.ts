@@ -312,6 +312,10 @@ export const id: TermsContent = {
         },
         {
           type: "p",
+          text: "Toko web Geofast memiliki program referensinya sendiri. Setelah Anda memasukkan Kode Pemain Anda di sana, Anda mendapatkan tautan untuk dibagikan. Ketika pemain yang mengikuti tautan tersebut melakukan pembelian pertamanya di toko web, Anda berdua menerima hadiah di dalam gim, saat ini masing-masing 30 berlian. Hadiah pemain baru diberikan satu kali, bersama pembelian pertama tersebut. Anda mengambil hadiah Anda untuk setiap pemain seperti itu di toko web, lalu mengklaimnya di dalam gim. Hadiah ini gratis dan tidak memiliki nilai uang: hadiah tidak dikembalikan dananya atau ditukar, dan jika pembelian yang menghasilkannya dikembalikan atau dibatalkan, hadiah tersebut dapat dihapus. Aturan di atas yang melarang mereferensikan diri Anda sendiri, akun Anda yang lain, atau akun yang dibuat untuk mengambil hadiah juga berlaku di sini, dan jumlah hadiah per pemain dapat dibatasi. Kami dapat mengubah atau mengakhiri program ini kapan saja; hadiah yang sudah diterima tetap Anda simpan.",
+        },
+        {
+          type: "p",
           text: "Program kreator konten kami memberi hadiah kepada pemain yang memublikasikan video tentang gim setelah konten mereka mencapai tonggak jumlah tayangan. Tonggak, hadiah, dan syarat kelayakan dipublikasikan di dalam gim dan dapat berubah. Hadiah diverifikasi dan diberikan oleh kami secara manual, dan kami memutuskan jika ada keraguan. Hadiah yang diklaim dengan jumlah tayangan palsu, atau dengan konten yang melanggar Ketentuan ini, ditolak atau dihapus.",
         },
       ],

@@ -311,6 +311,10 @@ export const de: TermsContent = {
         },
         {
           type: "p",
+          text: "Der Geofast-Webshop hat ein eigenes Empfehlungsprogramm. Sobald Sie dort Ihren Spieler-Code eingegeben haben, erhalten Sie einen Link zum Teilen. Wenn ein Spieler, der diesem Link folgt, seinen ersten Kauf im Webshop tätigt, erhalten Sie beide eine Belohnung im Spiel, derzeit je 30 Diamanten. Die Belohnung des neuen Spielers kommt einmalig, mit diesem ersten Kauf. Ihre Belohnung holen Sie für jeden dieser Spieler im Webshop ab und beanspruchen sie dann im Spiel. Belohnungen sind kostenlos, haben keinen Geldwert und werden weder erstattet noch umgetauscht; wird der Kauf, durch den sie verdient wurden, erstattet oder rückgängig gemacht, können sie entfernt werden. Die obige Regel, nach der Sie weder sich selbst noch Ihre eigenen weiteren Konten oder Konten empfehlen dürfen, die angelegt wurden, um die Belohnung abzuholen, gilt auch hier, und die Anzahl der Belohnungen pro Spieler kann begrenzt werden. Wir können das Programm jederzeit ändern oder beenden; bereits erhaltene Belohnungen behalten Sie.",
+        },
+        {
+          type: "p",
           text: "Unser Content-Creator-Programm belohnt Spieler, die Videos über das Spiel veröffentlichen, sobald ihre Inhalte bestimmte Aufrufzahlen erreichen. Die Schwellen, Belohnungen und Teilnahmebedingungen werden im Spiel veröffentlicht und können sich ändern. Belohnungen werden von uns von Hand geprüft und gewährt, und im Zweifel entscheiden wir. Belohnungen, die mit gefälschten Aufrufen oder mit Inhalten beansprucht werden, die gegen diese Nutzungsbedingungen verstoßen, werden verweigert oder entfernt.",
         },
       ],
