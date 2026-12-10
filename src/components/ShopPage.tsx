@@ -9,10 +9,12 @@ import {
   CreditCard,
   Gift,
   MessageCircleQuestion,
+  Link2,
+  Send,
 } from "lucide-react";
 import { buttonVariants } from "./ui/button";
 import { Reveal } from "./Reveal";
-import { SHOP_URL, diamondPacks, passPerks } from "@/content/shop";
+import { SHOP_URL, REFERRAL_DIAMONDS, diamondPacks, passPerks } from "@/content/shop";
 import battlePassCard from "../assets/shop/battle_pass_card.webp";
 import heroChest from "../assets/shop/diamonds_chest_600.webp";
 
@@ -55,6 +57,26 @@ const steps = [
   },
 ];
 
+// Xsolla's referral programme in the Geofast Shop: the invite panel there gives
+// each logged-in player a link; a friend's first purchase rewards both.
+const inviteSteps = [
+  {
+    icon: Link2,
+    title: "Get your link",
+    text: "In the Geofast Shop, enter your Player Code and open the invite panel. It gives you your own link.",
+  },
+  {
+    icon: Send,
+    title: "Share it",
+    text: "Send it to a friend. They open it, enter their own Player Code and buy anything in the shop.",
+  },
+  {
+    icon: Gift,
+    title: `You both get ${REFERRAL_DIAMONDS} diamonds`,
+    text: `Your friend can claim their ${REFERRAL_DIAMONDS} diamonds directly in the game. For yours, tap Claim in the invite panel, then claim them in the game.`,
+  },
+];
+
 const faqs = [
   {
     q: "Is this the official shop?",
@@ -67,6 +89,14 @@ const faqs = [
   {
     q: "Can I buy for a friend?",
     a: "Yes. Open their profile in the game, tap Player Code, and enter that code in the shop. Check the username before you pay: a purchase cannot be moved to another account afterwards.",
+  },
+  {
+    q: "Does my friend have to buy something specific?",
+    a: `No. Any first purchase in the Geofast Shop counts, even the smallest pack. Your friend gets ${REFERRAL_DIAMONDS} diamonds once, with that first purchase. You get ${REFERRAL_DIAMONDS} for every friend who buys.`,
+  },
+  {
+    q: "Where are my invite diamonds?",
+    a: "Open the invite panel in the Geofast Shop: a friend who bought shows Claim. Tap it, then open Rewards in the game and tap Claim there too. Your friend's diamonds wait in their Rewards from the moment they paid.",
   },
   {
     q: "My purchase did not arrive",
@@ -188,6 +218,40 @@ export default function ShopPage() {
               their profile in the game, tap Player Code, and enter their code in the shop. The
               purchase goes straight to their account.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Invite friends */}
+      <section id="invite" className="bg-ink text-cream">
+        <div className="container py-20 sm:py-24">
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <h2 className="text-3xl font-bold md:text-4xl">Invite friends</h2>
+            <p className="pt-3 text-lg text-ink-muted">
+              A friend buys anything in the Geofast Shop for the first time: you both get{" "}
+              <span className="font-semibold text-brand">{REFERRAL_DIAMONDS} diamonds</span>.
+            </p>
+          </Reveal>
+          <ol className="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-3">
+            {inviteSteps.map(({ icon: Icon, title, text }, i) => (
+              <li key={title} className="rounded-xl bg-ink-surface p-6">
+                <div className="mb-3 flex items-center gap-3">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand font-bold text-ink">
+                    {i + 1}
+                  </span>
+                  <Icon className="h-5 w-5 text-brand" aria-hidden="true" />
+                </div>
+                <p className="font-semibold">{title}</p>
+                <p className="mt-1 text-ink-muted">{text}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-sm text-ink-muted">
+            {REFERRAL_DIAMONDS} diamonds for every friend who buys. Only a friend's first purchase
+            counts.
+          </p>
+          <div className="mt-8 text-center">
+            <OpenShopButton />
           </div>
         </div>
       </section>
