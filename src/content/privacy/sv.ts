@@ -20,7 +20,7 @@ export const sv: PrivacyContent = {
     "Vilka uppgifter Geofast: Battle of Nations samlar in, hur de används, vem de delas med och hur du begär radering.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Integritetspolicy",
-  lastUpdated: "Senast uppdaterad: 9 december 2026",
+  lastUpdated: "Senast uppdaterad: 11 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   legalBasisLabel: "Rättslig grund:",
@@ -395,6 +395,10 @@ export const sv: PrivacyContent = {
             ["Inloggningsposter med IP-adress, enhetsidentifierare och telefonmodell", "90 dagar, därefter raderade"],
             ["Poster om skapade konton med enhetsidentifierare", "Ett år, därefter raderade"],
             [
+              "En begäran om att radera ditt konto, med dess datum",
+              "Tills kontot raderas 14 dagar senare, eller tills du behåller kontot",
+            ],
+            [
               "Deltagarposter per match med IP-adress och enhetsidentifierare",
               "30 dagar, därefter arkiverade",
             ],
@@ -410,7 +414,7 @@ export const sv: PrivacyContent = {
         },
         {
           type: "p",
-          text: "När du raderar ditt konto raderar vi dina personuppgifter från de aktiva systemen inom 30 dagar. Vi behåller uppgifter som vi enligt lag måste spara, till exempel köpunderlag för bokföringen, och statistik som inte längre identifierar dig.",
+          text: "När du raderar ditt konto i spelet raderas det 14 dagar efter din begäran, om du inte loggar in under den tiden och väljer att behålla det. När ditt konto har raderats raderar vi dina personuppgifter från de aktiva systemen inom 30 dagar. Vi behåller uppgifter som vi enligt lag måste spara, till exempel köpunderlag för bokföringen, och statistik som inte längre identifierar dig.",
         },
       ],
     },

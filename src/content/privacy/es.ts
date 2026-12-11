@@ -18,7 +18,7 @@ export const es: PrivacyContent = {
     "Qué datos recoge Geofast: Battle of Nations, cómo se usan, con quién se comparten y cómo solicitar su supresión.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Política de privacidad",
-  lastUpdated: "Última actualización: 9 de diciembre de 2026",
+  lastUpdated: "Última actualización: 11 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   legalBasisLabel: "Base jurídica:",
@@ -393,6 +393,10 @@ export const es: PrivacyContent = {
             ["Registros de inicio de sesión con dirección IP, identificador del dispositivo y modelo de teléfono", "90 días, después se eliminan"],
             ["Registros de creación de cuentas con identificador del dispositivo", "Un año, después se eliminan"],
             [
+              "Una solicitud de eliminación de tu cuenta, con su fecha",
+              "Hasta que la cuenta se elimina 14 días después, o hasta que decides conservarla",
+            ],
+            [
               "Registros de participantes por partida con dirección IP e identificador del dispositivo",
               "30 días, después se archivan",
             ],
@@ -408,7 +412,7 @@ export const es: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Cuando eliminas tu cuenta, eliminamos tus datos personales de los sistemas activos en un plazo de 30 días. Conservamos los registros que la ley nos obliga a guardar, como los registros de compra a efectos contables, y las estadísticas que ya no te identifican.",
+          text: "Cuando eliminas tu cuenta en el juego, se elimina 14 días después de tu solicitud, salvo que inicies sesión durante ese tiempo y decidas conservarla. Una vez eliminada tu cuenta, eliminamos tus datos personales de los sistemas activos en un plazo de 30 días. Conservamos los registros que la ley nos obliga a guardar, como los registros de compra a efectos contables, y las estadísticas que ya no te identifican.",
         },
       ],
     },

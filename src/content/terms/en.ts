@@ -15,7 +15,7 @@ export const en: TermsContent = {
     "The rules for playing Geofast: Battle of Nations: accounts, conduct, moderation and appeals, purchases, the Battle Pass and the web shop, changes, and your rights.",
   gameName: "Geofast: Battle of Nations",
   docName: "Terms of Service",
-  lastUpdated: "Last updated: December 10, 2026",
+  lastUpdated: "Last updated: December 11, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   contact: {
@@ -94,7 +94,7 @@ export const en: TermsContent = {
         },
         {
           type: "p",
-          text: "We do not delete inactive accounts. You can delete your account at any time in the game, from your profile, or through our [data deletion page](/datadeletion). Deletion is permanent and includes your progress, virtual currencies and items.",
+          text: "We do not delete inactive accounts. You can delete your account at any time in the game, from your profile, or through our [data deletion page](/datadeletion). An account you delete in the game is deleted 14 days after you ask; logging in to it before then lets you keep it. Deletion is permanent and includes your progress, virtual currencies and items.",
         },
       ],
     },

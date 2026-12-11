@@ -21,7 +21,7 @@ export const nl: TermsContent = {
     "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen, de Battle Pass en de webshop, wijzigingen en je rechten.",
   gameName: "Geofast: Battle of Nations",
   docName: "Gebruiksvoorwaarden",
-  lastUpdated: "Laatst bijgewerkt: 10 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 11 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {
@@ -100,7 +100,7 @@ export const nl: TermsContent = {
         },
         {
           type: "p",
-          text: "We verwijderen inactieve accounts niet. Je kunt je account op elk moment verwijderen in de game, via je profiel, of via onze [pagina voor gegevensverwijdering](/datadeletion). Verwijdering is definitief en omvat je voortgang, virtuele valuta en items.",
+          text: "We verwijderen inactieve accounts niet. Je kunt je account op elk moment verwijderen in de game, via je profiel, of via onze [pagina voor gegevensverwijdering](/datadeletion). Een account dat je in de game verwijdert, wordt 14 dagen na je verzoek verwijderd; als je daarvoor inlogt, kun je het behouden. Verwijdering is definitief en omvat je voortgang, virtuele valuta en items.",
         },
       ],
     },

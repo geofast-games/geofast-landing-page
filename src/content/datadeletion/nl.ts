@@ -17,7 +17,7 @@ export const nl: DataDeletionContent = {
     "Hoe je je account en persoonsgegevens bij Geofast: Battle of Nations verwijdert, in de game of per e-mail, wat er wordt verwijderd, wat we bewaren en hoe lang het duurt.",
   gameName: "Geofast: Battle of Nations",
   docName: "Verzoek tot gegevensverwijdering",
-  lastUpdated: "Laatst bijgewerkt: 2 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 11 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {
@@ -51,7 +51,7 @@ Bedankt.`,
       blocks: [
         {
           type: "p",
-          text: "Je kunt je account bij *Geofast: Battle of Nations* en de persoonsgegevens die eraan gekoppeld zijn op elk moment laten verwijderen, waar je ook woont, zonder een reden op te geven. Er zijn twee manieren: in de game, wat onmiddellijk gebeurt, of per e-mail als je de game niet meer kunt openen.",
+          text: "Je kunt je account bij *Geofast: Battle of Nations* en de persoonsgegevens die eraan gekoppeld zijn op elk moment laten verwijderen, waar je ook woont, zonder een reden op te geven. Er zijn twee manieren: in de game, waar het account 14 dagen na je verzoek wordt verwijderd, of per e-mail als je de game niet meer kunt openen.",
         },
         {
           type: "p",
@@ -68,7 +68,8 @@ Bedankt.`,
           items: [
             "**Zeg eerst je Battle Pass op.** Een abonnement is een overeenkomst met je app store, en het verwijderen van je account zegt het niet op. Zeg het op in de abonnementsinstellingen van Google Play of de App Store, anders blijft het verlengen.",
             "**Er wordt niets terugbetaald.** Virtuele valuta, items en ongebruikte Battle Pass-tijd, uit een abonnement of de webshop, eindigen samen met het account, zoals vastgelegd in onze [gebruiksvoorwaarden](/termsofservice).",
-            "**Het kan niet ongedaan worden gemaakt.** Er is geen bedenktijd en geen back-up om uit te herstellen.",
+            "**Je hebt 14 dagen bedenktijd.** Een account dat je in de game verwijdert, wordt 14 dagen na je verzoek verwijderd. Tot dan kun je het behouden door erop in te loggen, op elk apparaat. Daarna kan het niet meer ongedaan worden gemaakt: er is geen back-up om uit te herstellen.",
+            "**Geen aankopen in de webshop in die 14 dagen.** De webshop accepteert de Spelerscode niet van een account dat op verwijdering wacht.",
             "**Het geldt voor elk apparaat.** Het account verdwijnt van elk apparaat waaraan het was gekoppeld, niet alleen van het apparaat waarop je het verwijdert.",
           ],
         },
@@ -80,7 +81,11 @@ Bedankt.`,
       blocks: [
         {
           type: "p",
-          text: "Open je profiel, tik op **Verwijder mijn account** en typ je gebruikersnaam ter bevestiging. Het account wordt meteen verwijderd. De volgende keer dat de game op dat apparaat start, maakt hij een nieuw, leeg account aan.",
+          text: "Open je profiel, tik op **Verwijder mijn account** en typ de getoonde code ter bevestiging. Je wordt uitgelogd en het account wordt 14 dagen later verwijderd. Tot dan bestaat het nog en kunnen andere spelers het nog zien, bijvoorbeeld in ranglijsten.",
+        },
+        {
+          type: "p",
+          text: "Als je in die 14 dagen inlogt op het account, toont de game de datum van de verwijdering en vraagt wat je wilt: **Behoud mijn account** annuleert de verwijdering en logt je in, **Verwijdering voortzetten** laat die doorgaan zoals gepland. Na de 14 dagen zijn het account en alles erin voorgoed verdwenen.",
         },
       ],
     },

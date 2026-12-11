@@ -23,7 +23,7 @@ export const zhHans: PrivacyContent = {
     "Geofast: Battle of Nations 收集哪些数据、如何使用、与谁共享，以及如何申请删除。",
   gameName: "Geofast: Battle of Nations",
   policyName: "隐私政策",
-  lastUpdated: "最后更新：2026年12月9日",
+  lastUpdated: "最后更新：2026年12月11日",
   sectionsLabel: "章节",
   languageLabel: "语言",
   legalBasisLabel: "法律依据：",
@@ -398,6 +398,10 @@ export const zhHans: PrivacyContent = {
             ["含IP地址、设备标识符和手机型号的登录记录", "90天，随后删除"],
             ["含设备标识符的账户创建记录", "一年，随后删除"],
             [
+              "删除您账户的申请及其日期",
+              "直到账户在14天后被删除，或直到您选择保留账户",
+            ],
+            [
               "含IP地址和设备标识符的每场对局参与者记录",
               "30天，随后归档",
             ],
@@ -413,7 +417,7 @@ export const zhHans: PrivacyContent = {
         },
         {
           type: "p",
-          text: "当您删除账户时，我们会在30天内从在线系统中删除您的个人数据。我们保留法律要求保存的记录，例如用于会计的购买记录，以及不再能识别您身份的统计数据。",
+          text: "当您在游戏内删除账户时，账户会在您申请14天后删除，除非您在此期间登录并选择保留它。账户删除后，我们会在30天内从在线系统中删除您的个人数据。我们保留法律要求保存的记录，例如用于会计的购买记录，以及不再能识别您身份的统计数据。",
         },
       ],
     },

@@ -12,7 +12,7 @@ export const nl: PrivacyContent = {
     "Welke gegevens Geofast: Battle of Nations verzamelt, hoe ze worden gebruikt, met wie ze worden gedeeld en hoe je verwijdering aanvraagt.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacyverklaring",
-  lastUpdated: "Laatst bijgewerkt: 9 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 11 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   legalBasisLabel: "Rechtsgrond:",
@@ -387,6 +387,10 @@ export const nl: PrivacyContent = {
             ["Inlogrecords met IP-adres, apparaat-ID en telefoonmodel", "90 dagen, daarna verwijderd"],
             ["Records van het aanmaken van accounts met apparaat-ID", "Eén jaar, daarna verwijderd"],
             [
+              "Een verzoek om je account te verwijderen, met de datum ervan",
+              "Tot het account 14 dagen later wordt verwijderd, of tot je het account behoudt",
+            ],
+            [
               "Deelnemersrecords per gevecht met IP-adres en apparaat-ID",
               "30 dagen, daarna gearchiveerd",
             ],
@@ -402,7 +406,7 @@ export const nl: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Wanneer je je account verwijdert, verwijderen we je persoonsgegevens binnen 30 dagen uit de live systemen. We behouden gegevens die we wettelijk moeten bewaren, zoals aankoopgegevens voor de boekhouding, en statistieken die jou niet meer identificeren.",
+          text: "Wanneer je je account in de game verwijdert, wordt het 14 dagen na je verzoek verwijderd, tenzij je in die tijd inlogt en ervoor kiest het te behouden. Zodra je account verwijderd is, verwijderen we je persoonsgegevens binnen 30 dagen uit de live systemen. We behouden gegevens die we wettelijk moeten bewaren, zoals aankoopgegevens voor de boekhouding, en statistieken die jou niet meer identificeren.",
         },
       ],
     },

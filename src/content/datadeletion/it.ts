@@ -17,7 +17,7 @@ export const it: DataDeletionContent = {
     "Come eliminare il tuo account e i tuoi dati personali di Geofast: Battle of Nations, nel gioco o via e-mail, cosa viene eliminato, cosa viene conservato e quanto tempo occorre.",
   gameName: "Geofast: Battle of Nations",
   docName: "Richiesta di cancellazione dei dati",
-  lastUpdated: "Ultimo aggiornamento: 2 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 11 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   contact: {
@@ -51,7 +51,7 @@ Grazie.`,
       blocks: [
         {
           type: "p",
-          text: "Puoi far eliminare il tuo account *Geofast: Battle of Nations* e i dati personali a esso collegati in qualsiasi momento, ovunque tu viva, senza indicare un motivo. Ci sono due modi: nel gioco, con effetto immediato, oppure via e-mail se non riesci più ad aprire il gioco.",
+          text: "Puoi far eliminare il tuo account *Geofast: Battle of Nations* e i dati personali a esso collegati in qualsiasi momento, ovunque tu viva, senza indicare un motivo. Ci sono due modi: nel gioco, dove l'account viene eliminato 14 giorni dopo la tua richiesta, oppure via e-mail se non riesci più ad aprire il gioco.",
         },
         {
           type: "p",
@@ -68,7 +68,8 @@ Grazie.`,
           items: [
             "**Annulla prima il tuo Battle Pass.** Un abbonamento è un contratto con il tuo store di applicazioni, ed eliminare il tuo account non lo annulla. Annullalo nelle impostazioni degli abbonamenti di Google Play o dell'App Store, altrimenti continuerà a rinnovarsi.",
             "**Non viene rimborsato nulla.** Valute virtuali, oggetti e tempo di Battle Pass non utilizzato, da un abbonamento o dal negozio online, terminano con l'account, come stabilito nei nostri [Termini di servizio](/termsofservice).",
-            "**Non si può annullare.** Non c'è alcun periodo di tolleranza né un backup da cui ripristinare.",
+            "**Hai 14 giorni per cambiare idea.** Un account che elimini nel gioco viene eliminato 14 giorni dopo la tua richiesta. Fino ad allora puoi mantenerlo accedendo, da qualsiasi dispositivo. Dopo non si può più annullare: non c'è alcun backup da cui ripristinare.",
+            "**Nessun acquisto nel negozio online in quei 14 giorni.** Il negozio online non accetta il Codice Giocatore di un account in attesa di eliminazione.",
             "**Vale per ogni dispositivo.** L'account scompare da ogni dispositivo a cui era collegato, non solo da quello da cui lo elimini.",
           ],
         },
@@ -80,7 +81,11 @@ Grazie.`,
       blocks: [
         {
           type: "p",
-          text: "Apri il tuo profilo, tocca **Elimina il mio account** e digita il tuo nome utente per confermare. L'account viene eliminato subito. Al successivo avvio del gioco su quel dispositivo, viene creato un nuovo account vuoto.",
+          text: "Apri il tuo profilo, tocca **Elimina il mio account** e digita il codice mostrato per confermare. Vieni disconnesso e l'account viene eliminato 14 giorni dopo. Fino ad allora esiste ancora e gli altri giocatori possono ancora vederlo, per esempio nelle classifiche.",
+        },
+        {
+          type: "p",
+          text: "Se accedi all'account durante quei 14 giorni, il gioco mostra la data dell'eliminazione e ti chiede cosa vuoi fare: **Mantieni il mio account** annulla l'eliminazione e ti fa accedere, **Continua eliminazione** la lascia come previsto. Dopo i 14 giorni l'account e tutto ciò che contiene spariscono per sempre.",
         },
       ],
     },

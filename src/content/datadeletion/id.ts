@@ -17,7 +17,7 @@ export const id: DataDeletionContent = {
     "Cara menghapus akun dan data pribadi Anda di Geofast: Battle of Nations, di dalam gim atau melalui email, apa yang dihapus, apa yang disimpan, dan berapa lama prosesnya.",
   gameName: "Geofast: Battle of Nations",
   docName: "Permintaan Penghapusan Data",
-  lastUpdated: "Terakhir diperbarui: 2 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 11 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {
@@ -51,7 +51,7 @@ Terima kasih.`,
       blocks: [
         {
           type: "p",
-          text: "Anda dapat meminta akun *Geofast: Battle of Nations* Anda dan data pribadi yang tertaut padanya dihapus kapan saja, di mana pun Anda tinggal, tanpa memberikan alasan. Ada dua cara: di dalam gim, yang berlaku seketika, atau melalui email jika Anda tidak lagi dapat membuka gim.",
+          text: "Anda dapat meminta akun *Geofast: Battle of Nations* Anda dan data pribadi yang tertaut padanya dihapus kapan saja, di mana pun Anda tinggal, tanpa memberikan alasan. Ada dua cara: di dalam gim, di mana akun dihapus 14 hari setelah Anda memintanya, atau melalui email jika Anda tidak lagi dapat membuka gim.",
         },
         {
           type: "p",
@@ -68,7 +68,8 @@ Terima kasih.`,
           items: [
             "**Batalkan Battle Pass Anda terlebih dahulu.** Langganan adalah perjanjian dengan toko aplikasi Anda, dan menghapus akun tidak membatalkannya. Batalkan di pengaturan langganan Google Play atau App Store, atau langganan akan terus diperpanjang.",
             "**Tidak ada pengembalian dana.** Mata uang virtual, item, dan sisa waktu Battle Pass yang belum terpakai, baik dari langganan maupun dari toko web, berakhir bersama akun, sebagaimana diatur dalam [Ketentuan Layanan](/termsofservice) kami.",
-            "**Tidak dapat dibatalkan.** Tidak ada masa tenggang dan tidak ada cadangan untuk memulihkan.",
+            "**Anda punya waktu 14 hari untuk berubah pikiran.** Akun yang Anda hapus di dalam gim akan dihapus 14 hari setelah Anda memintanya. Sampai saat itu, Anda dapat mempertahankannya dengan masuk ke akun tersebut, di perangkat mana pun. Setelah itu, penghapusan tidak dapat dibatalkan: tidak ada cadangan untuk memulihkan.",
+            "**Tidak ada pembelian di toko web selama 14 hari itu.** Toko web tidak menerima Kode Pemain dari akun yang sedang menunggu dihapus.",
             "**Berlaku untuk setiap perangkat.** Akun hilang dari setiap perangkat yang pernah ditautkan padanya, bukan hanya dari perangkat tempat Anda menghapusnya.",
           ],
         },
@@ -80,7 +81,11 @@ Terima kasih.`,
       blocks: [
         {
           type: "p",
-          text: "Buka profil Anda, ketuk **Hapus akun saya**, dan ketik nama pengguna Anda untuk mengonfirmasi. Akun dihapus seketika. Saat gim berikutnya dimulai di perangkat itu, gim membuat akun baru yang kosong.",
+          text: "Buka profil Anda, ketuk **Hapus akun saya**, dan ketik kode yang ditampilkan untuk mengonfirmasi. Anda akan dikeluarkan dari akun, dan akun dihapus 14 hari kemudian. Sampai saat itu, akun masih ada dan pemain lain masih dapat melihatnya, misalnya di peringkat.",
+        },
+        {
+          type: "p",
+          text: "Jika Anda masuk ke akun tersebut selama 14 hari itu, gim akan menampilkan tanggal penghapusan dan menanyakan pilihan Anda: **Pertahankan akun saya** membatalkan penghapusan dan memasukkan Anda ke akun, **Lanjutkan penghapusan** membiarkannya sesuai rencana. Setelah 14 hari, akun dan semua isinya hilang untuk selamanya.",
         },
       ],
     },

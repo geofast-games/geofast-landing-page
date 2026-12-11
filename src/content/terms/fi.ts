@@ -23,7 +23,7 @@ export const fi: TermsContent = {
     "Säännöt Geofast: Battle of Nations -pelin pelaamiseen: tilit, käytös, moderointi ja valitukset, ostokset, Taistelupassi ja verkkokauppa, muutokset ja oikeutesi.",
   gameName: "Geofast: Battle of Nations",
   docName: "Käyttöehdot",
-  lastUpdated: "Päivitetty viimeksi: 10. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 11. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
@@ -102,7 +102,7 @@ export const fi: TermsContent = {
         },
         {
           type: "p",
-          text: "Emme poista passiivisia tilejä. Voit poistaa tilisi milloin tahansa pelissä profiilisi kautta tai [tietojen poistosivultamme](/datadeletion). Poisto on pysyvä ja kattaa edistymisesi, virtuaalivaluuttasi ja esineesi.",
+          text: "Emme poista passiivisia tilejä. Voit poistaa tilisi milloin tahansa pelissä profiilisi kautta tai [tietojen poistosivultamme](/datadeletion). Pelissä poistamasi tili poistetaan 14 päivän kuluttua pyynnöstäsi; jos kirjaudut siihen sitä ennen, voit pitää sen. Poisto on pysyvä ja kattaa edistymisesi, virtuaalivaluuttasi ja esineesi.",
         },
       ],
     },

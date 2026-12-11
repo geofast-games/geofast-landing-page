@@ -23,7 +23,7 @@ export const es: TermsContent = {
     "Las reglas para jugar a Geofast: Battle of Nations: cuentas, conducta, moderación y reclamaciones, compras, Pase de Batalla y tienda web, cambios y tus derechos.",
   gameName: "Geofast: Battle of Nations",
   docName: "Condiciones del servicio",
-  lastUpdated: "Última actualización: 10 de diciembre de 2026",
+  lastUpdated: "Última actualización: 11 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   contact: {
@@ -102,7 +102,7 @@ export const es: TermsContent = {
         },
         {
           type: "p",
-          text: "No eliminamos cuentas inactivas. Puedes eliminar tu cuenta en cualquier momento desde el juego, en tu perfil, o a través de nuestra [página de eliminación de datos](/datadeletion). La eliminación es permanente e incluye tu progreso, tus monedas virtuales y tus objetos.",
+          text: "No eliminamos cuentas inactivas. Puedes eliminar tu cuenta en cualquier momento desde el juego, en tu perfil, o a través de nuestra [página de eliminación de datos](/datadeletion). Una cuenta que eliminas en el juego se elimina 14 días después de que lo pidas; si inicias sesión en ella antes, puedes conservarla. La eliminación es permanente e incluye tu progreso, tus monedas virtuales y tus objetos.",
         },
       ],
     },

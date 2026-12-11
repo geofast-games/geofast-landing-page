@@ -22,7 +22,7 @@ export const fr: TermsContent = {
     "Les règles du jeu Geofast: Battle of Nations : comptes, conduite, modération et recours, achats, Battle Pass et boutique web, modifications et vos droits.",
   gameName: "Geofast: Battle of Nations",
   docName: "Conditions d'utilisation",
-  lastUpdated: "Dernière mise à jour : 10 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 11 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   contact: {
@@ -101,7 +101,7 @@ export const fr: TermsContent = {
         },
         {
           type: "p",
-          text: "Nous ne supprimons pas les comptes inactifs. Vous pouvez supprimer votre compte à tout moment dans le jeu, depuis votre profil, ou via notre [page de suppression des données](/datadeletion). La suppression est définitive et inclut votre progression, vos monnaies virtuelles et vos objets.",
+          text: "Nous ne supprimons pas les comptes inactifs. Vous pouvez supprimer votre compte à tout moment dans le jeu, depuis votre profil, ou via notre [page de suppression des données](/datadeletion). Un compte que vous supprimez dans le jeu est supprimé 14 jours après votre demande ; vous connecter avant cette date vous permet de le conserver. La suppression est définitive et inclut votre progression, vos monnaies virtuelles et vos objets.",
         },
       ],
     },

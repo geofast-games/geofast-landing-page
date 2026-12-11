@@ -30,7 +30,7 @@ export const zhHant: TermsContent = {
     "Geofast: Battle of Nations 的遊戲規則：帳戶、行為規範、管理與申訴、購買、戰鬥通行證與網頁商店、條款變更以及您的權利。",
   gameName: "Geofast: Battle of Nations",
   docName: "服務條款",
-  lastUpdated: "最後更新：2026年12月10日",
+  lastUpdated: "最後更新：2026年12月11日",
   sectionsLabel: "章節",
   languageLabel: "語言",
   contact: {
@@ -109,7 +109,7 @@ export const zhHant: TermsContent = {
         },
         {
           type: "p",
-          text: "我們不刪除不活躍的帳戶。您可以隨時在遊戲內透過您的個人資料，或透過我們的[資料刪除頁面](/datadeletion)刪除您的帳戶。刪除是永久性的，包括您的進度、虛擬貨幣和物品。",
+          text: "我們不刪除不活躍的帳戶。您可以隨時在遊戲內透過您的個人資料，或透過我們的[資料刪除頁面](/datadeletion)刪除您的帳戶。您在遊戲內刪除的帳戶會在您申請14天後刪除；在此之前登入該帳戶即可保留它。刪除是永久性的，包括您的進度、虛擬貨幣和物品。",
         },
       ],
     },

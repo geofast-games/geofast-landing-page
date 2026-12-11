@@ -19,7 +19,7 @@ export const pt: DataDeletionContent = {
     "Como excluir sua conta e seus dados pessoais no Geofast: Battle of Nations, no jogo ou por e-mail, o que é excluído, o que é mantido e quanto tempo leva.",
   gameName: "Geofast: Battle of Nations",
   docName: "Solicitação de exclusão de dados",
-  lastUpdated: "Última atualização: 2 de dezembro de 2026",
+  lastUpdated: "Última atualização: 11 de dezembro de 2026",
   sectionsLabel: "Seções",
   languageLabel: "Idioma",
   contact: {
@@ -53,7 +53,7 @@ Obrigado.`,
       blocks: [
         {
           type: "p",
-          text: "Você pode ter sua conta do *Geofast: Battle of Nations* e os dados pessoais vinculados a ela excluídos a qualquer momento, onde quer que você more, sem precisar dar um motivo. Há duas formas: no jogo, que é imediata, ou por e-mail, se você não consegue mais abrir o jogo.",
+          text: "Você pode ter sua conta do *Geofast: Battle of Nations* e os dados pessoais vinculados a ela excluídos a qualquer momento, onde quer que você more, sem precisar dar um motivo. Há duas formas: no jogo, onde a conta é excluída 14 dias depois do seu pedido, ou por e-mail, se você não consegue mais abrir o jogo.",
         },
         {
           type: "p",
@@ -70,7 +70,8 @@ Obrigado.`,
           items: [
             "**Cancele seu Passe de Batalha primeiro.** Uma assinatura é um contrato com a sua loja de aplicativos, e excluir sua conta não a cancela. Cancele-a nas configurações de assinatura do Google Play ou da App Store, ou ela continuará sendo renovada.",
             "**Nada é reembolsado.** Moedas virtuais, itens e o tempo de Passe de Batalha não usado, seja de uma assinatura ou da loja web, terminam com a conta, conforme estabelecido em nossos [Termos de Serviço](/termsofservice).",
-            "**Não pode ser desfeito.** Não há período de carência nem backup para restaurar.",
+            "**Você tem 14 dias para mudar de ideia.** Uma conta que você exclui no jogo é excluída 14 dias depois do seu pedido. Até lá, você pode mantê-la fazendo login nela, em qualquer dispositivo. Depois disso, não pode ser desfeito: não há backup para restaurar.",
+            "**Nenhuma compra na loja web nesses 14 dias.** A loja web não aceita o Código do Jogador de uma conta que está aguardando exclusão.",
             "**Vale para todos os dispositivos.** A conta desaparece de todos os dispositivos aos quais estava vinculada, não apenas daquele em que você a exclui.",
           ],
         },
@@ -82,7 +83,11 @@ Obrigado.`,
       blocks: [
         {
           type: "p",
-          text: "Abra seu perfil, toque em **Excluir minha conta** e digite seu nome de usuário para confirmar. A conta é excluída na hora. Na próxima vez que o jogo abrir nesse dispositivo, ele cria uma conta nova e vazia.",
+          text: "Abra seu perfil, toque em **Excluir minha conta** e digite o código mostrado para confirmar. Você é desconectado, e a conta é excluída 14 dias depois. Até lá, ela continua existindo e outros jogadores ainda podem vê-la, por exemplo nos rankings.",
+        },
+        {
+          type: "p",
+          text: "Se você fizer login na conta durante esses 14 dias, o jogo mostra a data da exclusão e pergunta o que você quer: **Manter minha conta** cancela a exclusão e faz seu login, **Continuar exclusão** a deixa como planejado. Depois dos 14 dias, a conta e tudo o que há nela desaparecem para sempre.",
         },
       ],
     },

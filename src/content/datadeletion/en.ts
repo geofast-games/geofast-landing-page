@@ -2,9 +2,11 @@ import type { DataDeletionContent } from "./types";
 
 // Source language. This is the account-deletion page both stores link to;
 // Google Play requires one that works without the app. The game itself has a
-// Delete my account button (Profile panel, confirm by typing the username)
-// that calls Nakama's account deletion at once; the email route is for people
-// who can no longer open the game. Everything promised here mirrors the
+// Delete my account button (Profile panel, confirm by typing a code) that
+// asks the server for the deletion: the account is deleted 14 days later, and
+// a login before then asks Keep my account / Continue deletion (backend
+// package accountdeletion). The email route is for people who can no longer
+// open the game. Everything promised here mirrors the
 // privacy policy (30 days, what is kept) and the Terms (no refund, the
 // subscription is cancelled in the store).
 export const en: DataDeletionContent = {
@@ -15,7 +17,7 @@ export const en: DataDeletionContent = {
     "How to delete your Geofast: Battle of Nations account and personal data, in the game or by email, what is deleted, what is kept, and how long it takes.",
   gameName: "Geofast: Battle of Nations",
   docName: "Data Deletion Request",
-  lastUpdated: "Last updated: December 2, 2026",
+  lastUpdated: "Last updated: December 11, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   contact: {
@@ -49,7 +51,7 @@ Thank you.`,
       blocks: [
         {
           type: "p",
-          text: "You can have your *Geofast: Battle of Nations* account and the personal data linked to it deleted at any time, wherever you live, without giving a reason. There are two ways: in the game, which is immediate, or by email if you can no longer open the game.",
+          text: "You can have your *Geofast: Battle of Nations* account and the personal data linked to it deleted at any time, wherever you live, without giving a reason. There are two ways: in the game, where the account is deleted 14 days after you ask, or by email if you can no longer open the game.",
         },
         {
           type: "p",
@@ -66,7 +68,8 @@ Thank you.`,
           items: [
             "**Cancel your Battle Pass first.** A subscription is a contract with your app store, and deleting your account does not cancel it. Cancel it in Google Play or App Store subscription settings, or it keeps renewing.",
             "**Nothing is refunded.** Virtual currencies, items and unused Battle Pass time, from a subscription or the web shop, end with the account, as set out in our [Terms of Service](/termsofservice).",
-            "**It cannot be undone.** There is no grace period and no backup to restore from.",
+            "**You have 14 days to change your mind.** An account you delete in the game is deleted 14 days after you ask. Until then you can keep it by logging in to it, on any device. After that it cannot be undone: there is no backup to restore from.",
+            "**No web shop purchases in those 14 days.** The web shop does not accept the Player Code of an account that is waiting to be deleted.",
             "**It applies to every device.** The account disappears from every device it was linked to, not only the one you delete from.",
           ],
         },
@@ -78,7 +81,11 @@ Thank you.`,
       blocks: [
         {
           type: "p",
-          text: "Open your profile, tap **Delete my account**, and type your username to confirm. The account is deleted at once. The next time the game starts on that device, it creates a new, empty account.",
+          text: "Open your profile, tap **Delete my account**, and type the code shown to confirm. You are logged out, and the account is deleted 14 days later. Until then it still exists, and other players can still see it, for example in rankings.",
+        },
+        {
+          type: "p",
+          text: "If you log in to the account during those 14 days, the game shows the date of the deletion and asks what you want: **Keep my account** cancels the deletion and logs you in, **Continue deletion** leaves it as planned. After the 14 days the account and everything in it are gone for good.",
         },
       ],
     },

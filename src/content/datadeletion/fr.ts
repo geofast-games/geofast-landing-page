@@ -19,7 +19,7 @@ export const fr: DataDeletionContent = {
     "Comment supprimer votre compte Geofast: Battle of Nations et vos données personnelles, dans le jeu ou par e-mail, ce qui est supprimé, ce qui est conservé et combien de temps cela prend.",
   gameName: "Geofast: Battle of Nations",
   docName: "Demande de suppression des données",
-  lastUpdated: "Dernière mise à jour : 2 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 11 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   contact: {
@@ -53,7 +53,7 @@ Merci.`,
       blocks: [
         {
           type: "p",
-          text: "Vous pouvez faire supprimer votre compte *Geofast: Battle of Nations* et les données personnelles qui y sont liées à tout moment, où que vous viviez, sans donner de raison. Il existe deux moyens : dans le jeu, ce qui est immédiat, ou par e-mail si vous ne pouvez plus ouvrir le jeu.",
+          text: "Vous pouvez faire supprimer votre compte *Geofast: Battle of Nations* et les données personnelles qui y sont liées à tout moment, où que vous viviez, sans donner de raison. Il existe deux moyens : dans le jeu, où le compte est supprimé 14 jours après votre demande, ou par e-mail si vous ne pouvez plus ouvrir le jeu.",
         },
         {
           type: "p",
@@ -70,7 +70,8 @@ Merci.`,
           items: [
             "**Annulez d'abord votre Battle Pass.** Un abonnement est un contrat avec votre boutique d'applications, et la suppression de votre compte ne l'annule pas. Annulez-le dans les paramètres d'abonnement de Google Play ou de l'App Store, sinon il continue de se renouveler.",
             "**Rien n'est remboursé.** Les monnaies virtuelles, les objets et le temps de Battle Pass non utilisé, issu d'un abonnement ou de la boutique web, prennent fin avec le compte, comme le prévoient nos [conditions d'utilisation](/termsofservice).",
-            "**C'est irréversible.** Il n'y a ni délai de grâce ni sauvegarde à partir de laquelle restaurer.",
+            "**Vous avez 14 jours pour changer d'avis.** Un compte que vous supprimez dans le jeu est supprimé 14 jours après votre demande. D'ici là, vous pouvez le conserver en vous y connectant, sur n'importe quel appareil. Ensuite, c'est irréversible : il n'existe aucune sauvegarde à partir de laquelle restaurer.",
+            "**Aucun achat sur la boutique web pendant ces 14 jours.** La boutique web n'accepte pas le Code Joueur d'un compte en attente de suppression.",
             "**Cela s'applique à tous les appareils.** Le compte disparaît de tous les appareils auxquels il était lié, pas seulement de celui depuis lequel vous le supprimez.",
           ],
         },
@@ -82,7 +83,11 @@ Merci.`,
       blocks: [
         {
           type: "p",
-          text: "Ouvrez votre profil, appuyez sur **Supprimer mon compte** et saisissez votre nom d'utilisateur pour confirmer. Le compte est supprimé immédiatement. Au prochain lancement du jeu sur cet appareil, un nouveau compte vide est créé.",
+          text: "Ouvrez votre profil, appuyez sur **Supprimer mon compte** et saisissez le code affiché pour confirmer. Vous êtes déconnecté, et le compte est supprimé 14 jours plus tard. D'ici là, il existe toujours et les autres joueurs peuvent encore le voir, par exemple dans les classements.",
+        },
+        {
+          type: "p",
+          text: "Si vous vous connectez au compte pendant ces 14 jours, le jeu affiche la date de la suppression et vous demande ce que vous voulez : **Conserver mon compte** annule la suppression et vous connecte, **Continuer la suppression** la laisse telle que prévue. Après les 14 jours, le compte et tout ce qu'il contient disparaissent définitivement.",
         },
       ],
     },

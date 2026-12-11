@@ -21,7 +21,7 @@ export const id: TermsContent = {
     "Aturan bermain Geofast: Battle of Nations: akun, perilaku, moderasi dan banding, pembelian, Battle Pass, dan toko web, perubahan, serta hak Anda.",
   gameName: "Geofast: Battle of Nations",
   docName: "Ketentuan Layanan",
-  lastUpdated: "Terakhir diperbarui: 10 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 11 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {
@@ -100,7 +100,7 @@ export const id: TermsContent = {
         },
         {
           type: "p",
-          text: "Kami tidak menghapus akun yang tidak aktif. Anda dapat menghapus akun Anda kapan saja di dalam gim, dari profil Anda, atau melalui [halaman penghapusan data](/datadeletion) kami. Penghapusan bersifat permanen dan mencakup kemajuan, mata uang virtual, dan item Anda.",
+          text: "Kami tidak menghapus akun yang tidak aktif. Anda dapat menghapus akun Anda kapan saja di dalam gim, dari profil Anda, atau melalui [halaman penghapusan data](/datadeletion) kami. Akun yang Anda hapus di dalam gim akan dihapus 14 hari setelah Anda memintanya; dengan masuk ke akun tersebut sebelum itu, Anda dapat mempertahankannya. Penghapusan bersifat permanen dan mencakup kemajuan, mata uang virtual, dan item Anda.",
         },
       ],
     },

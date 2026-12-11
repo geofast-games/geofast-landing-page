@@ -12,7 +12,7 @@ export const fr: PrivacyContent = {
     "Quelles données Geofast: Battle of Nations collecte, comment elles sont utilisées, avec qui elles sont partagées et comment en demander la suppression.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Politique de confidentialité",
-  lastUpdated: "Dernière mise à jour : 9 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 11 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   legalBasisLabel: "Base légale :",
@@ -387,6 +387,10 @@ export const fr: PrivacyContent = {
             ["Enregistrements de connexion avec adresse IP, identifiant d'appareil et modèle de téléphone", "90 jours, puis supprimés"],
             ["Enregistrements de création de compte avec identifiant d'appareil", "Un an, puis supprimés"],
             [
+              "Une demande de suppression de votre compte, avec sa date",
+              "Jusqu'à la suppression du compte 14 jours plus tard, ou jusqu'à ce que vous le conserviez",
+            ],
+            [
               "Enregistrements des participants par partie avec adresse IP et identifiant d'appareil",
               "30 jours, puis archivés",
             ],
@@ -402,7 +406,7 @@ export const fr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Lorsque vous supprimez votre compte, nous supprimons vos données personnelles des systèmes actifs dans un délai de 30 jours. Nous conservons les documents que la loi nous impose de garder, comme les justificatifs d'achat pour la comptabilité, ainsi que les statistiques qui ne vous identifient plus.",
+          text: "Lorsque vous supprimez votre compte dans le jeu, il est supprimé 14 jours après votre demande, sauf si vous vous connectez pendant ce délai et choisissez de le conserver. Une fois votre compte supprimé, nous supprimons vos données personnelles des systèmes actifs dans un délai de 30 jours. Nous conservons les documents que la loi nous impose de garder, comme les justificatifs d'achat pour la comptabilité, ainsi que les statistiques qui ne vous identifient plus.",
         },
       ],
     },

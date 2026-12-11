@@ -20,7 +20,7 @@ export const id: PrivacyContent = {
     "Data apa yang dikumpulkan Geofast: Battle of Nations, bagaimana data itu digunakan, dengan siapa dibagikan, dan cara meminta penghapusan.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Kebijakan Privasi",
-  lastUpdated: "Terakhir diperbarui: 9 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 11 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   legalBasisLabel: "Dasar hukum:",
@@ -395,6 +395,10 @@ export const id: PrivacyContent = {
             ["Catatan login dengan alamat IP, pengenal perangkat, dan model ponsel", "90 hari, lalu dihapus"],
             ["Catatan pembuatan akun dengan pengenal perangkat", "Satu tahun, lalu dihapus"],
             [
+              "Permintaan untuk menghapus akun Anda, beserta tanggalnya",
+              "Sampai akun dihapus 14 hari kemudian, atau sampai Anda memilih untuk mempertahankan akun",
+            ],
+            [
               "Catatan peserta per pertandingan dengan alamat IP dan pengenal perangkat",
               "30 hari, lalu diarsipkan",
             ],
@@ -410,7 +414,7 @@ export const id: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Saat Anda menghapus akun, kami menghapus data pribadi Anda dari sistem aktif dalam 30 hari. Kami menyimpan catatan yang secara hukum wajib kami simpan, seperti catatan pembelian untuk pembukuan, dan statistik yang tidak lagi mengidentifikasi Anda.",
+          text: "Saat Anda menghapus akun di dalam gim, akun dihapus 14 hari setelah permintaan Anda, kecuali Anda masuk selama waktu itu dan memilih untuk mempertahankannya. Setelah akun Anda dihapus, kami menghapus data pribadi Anda dari sistem aktif dalam 30 hari. Kami menyimpan catatan yang secara hukum wajib kami simpan, seperti catatan pembelian untuk pembukuan, dan statistik yang tidak lagi mengidentifikasi Anda.",
         },
       ],
     },

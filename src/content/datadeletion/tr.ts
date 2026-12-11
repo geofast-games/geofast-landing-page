@@ -17,7 +17,7 @@ export const tr: DataDeletionContent = {
     "Geofast: Battle of Nations hesabınızı ve kişisel verilerinizi oyun içinden veya e-postayla nasıl silersiniz, neler silinir, neler saklanır ve ne kadar sürer.",
   gameName: "Geofast: Battle of Nations",
   docName: "Veri Silme Talebi",
-  lastUpdated: "Son güncelleme: 2 Aralık 2026",
+  lastUpdated: "Son güncelleme: 11 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {
@@ -51,7 +51,7 @@ Teşekkürler.`,
       blocks: [
         {
           type: "p",
-          text: "*Geofast: Battle of Nations* hesabınızı ve ona bağlı kişisel verilerinizi, nerede yaşadığınızdan bağımsız olarak ve gerekçe göstermeden istediğiniz zaman sildirebilirsiniz. İki yol vardır: anında gerçekleşen oyun içi silme ya da oyunu artık açamıyorsanız e-posta.",
+          text: "*Geofast: Battle of Nations* hesabınızı ve ona bağlı kişisel verilerinizi, nerede yaşadığınızdan bağımsız olarak ve gerekçe göstermeden istediğiniz zaman sildirebilirsiniz. İki yol vardır: hesabın talebinizden 14 gün sonra silindiği oyun içi silme ya da oyunu artık açamıyorsanız e-posta.",
         },
         {
           type: "p",
@@ -68,7 +68,8 @@ Teşekkürler.`,
           items: [
             "**Önce Savaş Biletinizi iptal edin.** Abonelik, uygulama mağazanızla yaptığınız bir sözleşmedir ve hesabınızı silmek onu iptal etmez. Google Play veya App Store abonelik ayarlarından iptal edin; aksi halde yenilenmeye devam eder.",
             "**Hiçbir iade yapılmaz.** Sanal para birimleri, eşyalar ve abonelikten ya da web mağazasından gelen kullanılmamış Savaş Bileti süresi, [Hizmet Şartlarımızda](/termsofservice) belirtildiği gibi hesapla birlikte sona erer.",
-            "**Geri alınamaz.** Bekleme süresi yoktur ve geri yüklenebilecek bir yedek bulunmaz.",
+            "**Fikrinizi değiştirmek için 14 gününüz var.** Oyunda sildiğiniz bir hesap, talebinizden 14 gün sonra silinir. O zamana kadar herhangi bir cihazda hesaba giriş yaparak hesabı koruyabilirsiniz. Sonrasında geri alınamaz: geri yüklenebilecek bir yedek bulunmaz.",
+            "**Bu 14 gün boyunca web mağazasından satın alma yapılamaz.** Web mağazası, silinmeyi bekleyen bir hesabın Oyuncu Kodunu kabul etmez.",
             "**Her cihaz için geçerlidir.** Hesap, yalnızca silme işlemini yaptığınız cihazdan değil, bağlı olduğu her cihazdan kaybolur.",
           ],
         },
@@ -80,7 +81,11 @@ Teşekkürler.`,
       blocks: [
         {
           type: "p",
-          text: "Profilinizi açın, **Hesabımı sil** düğmesine dokunun ve onaylamak için kullanıcı adınızı yazın. Hesap anında silinir. Oyun o cihazda bir sonraki açılışında yeni, boş bir hesap oluşturur.",
+          text: "Profilinizi açın, **Hesabımı sil** düğmesine dokunun ve onaylamak için gösterilen kodu yazın. Oturumunuz kapatılır ve hesap 14 gün sonra silinir. O zamana kadar hesap var olmaya devam eder ve diğer oyuncular onu, örneğin sıralamalarda, hâlâ görebilir.",
+        },
+        {
+          type: "p",
+          text: "Bu 14 gün içinde hesaba giriş yaparsanız oyun silme tarihini gösterir ve ne istediğinizi sorar: **Hesabımı koru** silmeyi iptal eder ve oturumunuzu açar, **Silmeye devam et** silmeyi planlandığı gibi bırakır. 14 gün dolduktan sonra hesap ve içindeki her şey kalıcı olarak silinir.",
         },
       ],
     },

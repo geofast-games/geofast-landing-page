@@ -25,7 +25,7 @@ export const tr: TermsContent = {
     "Geofast: Battle of Nations oynama kuralları: hesaplar, davranış, moderasyon ve itiraz, satın almalar, Savaş Bileti ve web mağazası, değişiklikler ve haklarınız.",
   gameName: "Geofast: Battle of Nations",
   docName: "Hizmet Şartları",
-  lastUpdated: "Son güncelleme: 10 Aralık 2026",
+  lastUpdated: "Son güncelleme: 11 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {
@@ -104,7 +104,7 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
-          text: "Etkin olmayan hesapları silmiyoruz. Hesabınızı istediğiniz zaman oyun içinden, profilinizden veya [veri silme sayfamızdan](/datadeletion) silebilirsiniz. Silme işlemi kalıcıdır ve ilerlemenizi, sanal para birimlerinizi ve eşyalarınızı kapsar.",
+          text: "Etkin olmayan hesapları silmiyoruz. Hesabınızı istediğiniz zaman oyun içinden, profilinizden veya [veri silme sayfamızdan](/datadeletion) silebilirsiniz. Oyunda sildiğiniz bir hesap, talebinizden 14 gün sonra silinir; bundan önce hesaba giriş yaparsanız hesabı koruyabilirsiniz. Silme işlemi kalıcıdır ve ilerlemenizi, sanal para birimlerinizi ve eşyalarınızı kapsar.",
         },
       ],
     },

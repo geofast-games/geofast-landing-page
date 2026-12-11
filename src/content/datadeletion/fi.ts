@@ -19,7 +19,7 @@ export const fi: DataDeletionContent = {
     "Miten poistat Geofast: Battle of Nations -tilisi ja henkilötietosi pelissä tai sähköpostilla, mitä poistetaan, mitä säilytetään ja kuinka kauan se kestää.",
   gameName: "Geofast: Battle of Nations",
   docName: "Tietojen poistopyyntö",
-  lastUpdated: "Päivitetty viimeksi: 2. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 11. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
@@ -53,7 +53,7 @@ Kiitos.`,
       blocks: [
         {
           type: "p",
-          text: "Voit milloin tahansa pyytää *Geofast: Battle of Nations* -tilisi ja siihen liitettyjen henkilötietojen poistamista, asuinpaikastasi riippumatta ja syytä ilmoittamatta. Tapoja on kaksi: pelissä, jolloin poisto tapahtuu välittömästi, tai sähköpostilla, jos et enää voi avata peliä.",
+          text: "Voit milloin tahansa pyytää *Geofast: Battle of Nations* -tilisi ja siihen liitettyjen henkilötietojen poistamista, asuinpaikastasi riippumatta ja syytä ilmoittamatta. Tapoja on kaksi: pelissä, jolloin tili poistetaan 14 päivän kuluttua pyynnöstäsi, tai sähköpostilla, jos et enää voi avata peliä.",
         },
         {
           type: "p",
@@ -70,7 +70,8 @@ Kiitos.`,
           items: [
             "**Peru ensin Taistelupassisi.** Tilaus on sopimus sovelluskauppasi kanssa, eikä tilin poistaminen peru sitä. Peru se Google Playn tai App Storen tilausasetuksista, muuten se uusiutuu edelleen.",
             "**Mitään ei hyvitetä.** Virtuaalivaluutat, esineet ja käyttämätön Taistelupassiaika, joko tilauksesta tai verkkokaupasta, päättyvät tilin mukana, kuten [käyttöehdoissamme](/termsofservice) todetaan.",
-            "**Sitä ei voi perua.** Varoaikaa ei ole, eikä varmuuskopiota, josta tiedot voisi palauttaa.",
+            "**Sinulla on 14 päivää aikaa muuttaa mielesi.** Pelissä poistamasi tili poistetaan 14 päivän kuluttua pyynnöstäsi. Siihen asti voit pitää sen kirjautumalla siihen millä tahansa laitteella. Sen jälkeen poistoa ei voi perua: varmuuskopiota, josta tiedot voisi palauttaa, ei ole.",
+            "**Ei verkkokauppaostoksia näiden 14 päivän aikana.** Verkkokauppa ei hyväksy poistoa odottavan tilin Pelaajakoodia.",
             "**Se koskee jokaista laitetta.** Tili katoaa jokaiselta laitteelta, johon se oli liitetty, ei vain siltä, jolta poistat sen.",
           ],
         },
@@ -82,7 +83,11 @@ Kiitos.`,
       blocks: [
         {
           type: "p",
-          text: "Avaa profiilisi, napauta **Poista tilini** ja kirjoita käyttäjänimesi vahvistukseksi. Tili poistetaan heti. Kun peli seuraavan kerran käynnistyy kyseisellä laitteella, se luo uuden, tyhjän tilin.",
+          text: "Avaa profiilisi, napauta **Poista tilini** ja kirjoita näytetty koodi vahvistukseksi. Sinut kirjataan ulos, ja tili poistetaan 14 päivää myöhemmin. Siihen asti se on yhä olemassa, ja muut pelaajat voivat yhä nähdä sen esimerkiksi tulostaulukoissa.",
+        },
+        {
+          type: "p",
+          text: "Jos kirjaudut tilille näiden 14 päivän aikana, peli näyttää poiston päivämäärän ja kysyy, mitä haluat: **Pidä tilini** peruu poiston ja kirjaa sinut sisään, **Jatka poistamista** jättää sen ennalleen. 14 päivän jälkeen tili ja kaikki sen sisältö ovat poissa lopullisesti.",
         },
       ],
     },

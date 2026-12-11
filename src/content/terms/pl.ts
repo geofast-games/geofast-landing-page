@@ -22,7 +22,7 @@ export const pl: TermsContent = {
     "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy, Przepustka Bitewna i sklep internetowy, zmiany oraz Twoje prawa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Regulamin",
-  lastUpdated: "Ostatnia aktualizacja: 10 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 11 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {
@@ -101,7 +101,7 @@ export const pl: TermsContent = {
         },
         {
           type: "p",
-          text: "Nie usuwamy nieaktywnych kont. Możesz usunąć swoje konto w dowolnym momencie w grze, w swoim profilu, albo na naszej [stronie usuwania danych](/datadeletion). Usunięcie jest nieodwracalne i obejmuje Twoje postępy, waluty wirtualne i przedmioty.",
+          text: "Nie usuwamy nieaktywnych kont. Możesz usunąć swoje konto w dowolnym momencie w grze, w swoim profilu, albo na naszej [stronie usuwania danych](/datadeletion). Konto usunięte w grze jest usuwane 14 dni po Twojej prośbie; jeśli zalogujesz się na nie wcześniej, możesz je zachować. Usunięcie jest nieodwracalne i obejmuje Twoje postępy, waluty wirtualne i przedmioty.",
         },
       ],
     },

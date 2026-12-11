@@ -19,7 +19,7 @@ export const pl: DataDeletionContent = {
     "Jak usunąć konto i dane osobowe w Geofast: Battle of Nations, w grze lub przez e-mail, co jest usuwane, co zachowujemy i jak długo to trwa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Wniosek o usunięcie danych",
-  lastUpdated: "Ostatnia aktualizacja: 2 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 11 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {
@@ -53,7 +53,7 @@ Dziękuję.`,
       blocks: [
         {
           type: "p",
-          text: "Możesz w dowolnym momencie zażądać usunięcia swojego konta w *Geofast: Battle of Nations* oraz powiązanych z nim danych osobowych, niezależnie od tego, gdzie mieszkasz, bez podawania powodu. Są dwie drogi: w grze, ze skutkiem natychmiastowym, albo przez e-mail, jeśli nie możesz już otworzyć gry.",
+          text: "Możesz w dowolnym momencie zażądać usunięcia swojego konta w *Geofast: Battle of Nations* oraz powiązanych z nim danych osobowych, niezależnie od tego, gdzie mieszkasz, bez podawania powodu. Są dwie drogi: w grze, gdzie konto jest usuwane 14 dni po Twojej prośbie, albo przez e-mail, jeśli nie możesz już otworzyć gry.",
         },
         {
           type: "p",
@@ -70,7 +70,8 @@ Dziękuję.`,
           items: [
             "**Najpierw anuluj Przepustkę Bitewną.** Subskrypcja to umowa z Twoim sklepem z aplikacjami, a usunięcie konta jej nie anuluje. Anuluj ją w ustawieniach subskrypcji Google Play lub App Store, inaczej będzie się dalej odnawiać.",
             "**Nic nie jest zwracane.** Waluty wirtualne, przedmioty i niewykorzystany czas Przepustki Bitewnej, z subskrypcji lub ze sklepu internetowego, kończą się wraz z kontem, zgodnie z naszym [Regulaminem](/termsofservice).",
-            "**Tego nie da się cofnąć.** Nie ma okresu karencji ani kopii zapasowej, z której można by przywrócić dane.",
+            "**Masz 14 dni na zmianę decyzji.** Konto usunięte w grze jest usuwane 14 dni po Twojej prośbie. Do tego czasu możesz je zachować, logując się na nie na dowolnym urządzeniu. Potem nie da się tego cofnąć: nie ma kopii zapasowej, z której można by przywrócić dane.",
+            "**Żadnych zakupów w sklepie internetowym przez te 14 dni.** Sklep internetowy nie przyjmuje Kodu gracza konta, które czeka na usunięcie.",
             "**Dotyczy każdego urządzenia.** Konto znika z każdego urządzenia, z którym było powiązane, nie tylko z tego, na którym je usuwasz.",
           ],
         },
@@ -82,7 +83,11 @@ Dziękuję.`,
       blocks: [
         {
           type: "p",
-          text: "Otwórz swój profil, dotknij **Usuń moje konto** i wpisz swoją nazwę użytkownika, aby potwierdzić. Konto jest usuwane natychmiast. Przy następnym uruchomieniu gry na tym urządzeniu tworzone jest nowe, puste konto.",
+          text: "Otwórz swój profil, dotknij **Usuń moje konto** i wpisz wyświetlony kod, aby potwierdzić. Zostaniesz wylogowany, a konto zostanie usunięte 14 dni później. Do tego czasu nadal istnieje i inni gracze nadal mogą je widzieć, na przykład w rankingach.",
+        },
+        {
+          type: "p",
+          text: "Jeśli w ciągu tych 14 dni zalogujesz się na konto, gra pokaże datę usunięcia i zapyta, co chcesz zrobić: **Zachowaj moje konto** anuluje usunięcie i Cię zaloguje, **Kontynuuj usuwanie** pozostawia je zgodnie z planem. Po 14 dniach konto i wszystko, co w nim jest, znika na zawsze.",
         },
       ],
     },

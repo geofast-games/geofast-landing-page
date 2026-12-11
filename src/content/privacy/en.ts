@@ -13,7 +13,7 @@ export const en: PrivacyContent = {
     "What data Geofast: Battle of Nations collects, how it is used, who it is shared with, and how to request deletion.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacy Policy",
-  lastUpdated: "Last updated: December 9, 2026",
+  lastUpdated: "Last updated: December 11, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   legalBasisLabel: "Legal basis:",
@@ -388,6 +388,10 @@ export const en: PrivacyContent = {
             ["Login records with IP address, device identifier and phone model", "90 days, then deleted"],
             ["Account-creation records with device identifier", "One year, then deleted"],
             [
+              "A request to delete your account, with its date",
+              "Until the account is deleted 14 days later, or until you keep the account",
+            ],
+            [
               "Per-match participant records with IP address and device identifier",
               "30 days, then archived",
             ],
@@ -403,7 +407,7 @@ export const en: PrivacyContent = {
         },
         {
           type: "p",
-          text: "When you delete your account, we delete your personal data from the live systems within 30 days. We keep records we are legally required to keep, such as purchase records for accounting, and statistics that no longer identify you.",
+          text: "When you delete your account in the game, it is deleted 14 days after your request, unless you log in during that time and choose to keep it. Once your account is deleted, we delete your personal data from the live systems within 30 days. We keep records we are legally required to keep, such as purchase records for accounting, and statistics that no longer identify you.",
         },
       ],
     },

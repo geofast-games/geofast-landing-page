@@ -20,7 +20,7 @@ export const de: TermsContent = {
     "Die Regeln für das Spielen von Geofast: Battle of Nations: Konto, Verhalten, Moderation und Einspruch, Käufe, Battle Pass und Webshop, Änderungen und Ihre Rechte.",
   gameName: "Geofast: Battle of Nations",
   docName: "Nutzungsbedingungen",
-  lastUpdated: "Zuletzt aktualisiert: 10. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 11. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   contact: {
@@ -99,7 +99,7 @@ export const de: TermsContent = {
         },
         {
           type: "p",
-          text: "Wir löschen inaktive Konten nicht. Sie können Ihr Konto jederzeit im Spiel über Ihr Profil oder über unsere [Seite zur Datenlöschung](/datadeletion) löschen. Die Löschung ist endgültig und umfasst Ihren Fortschritt, Ihre virtuellen Währungen und Gegenstände.",
+          text: "Wir löschen inaktive Konten nicht. Sie können Ihr Konto jederzeit im Spiel über Ihr Profil oder über unsere [Seite zur Datenlöschung](/datadeletion) löschen. Ein Konto, das Sie im Spiel löschen, wird 14 Tage nach Ihrer Anfrage gelöscht; wenn Sie sich vorher darin anmelden, können Sie es behalten. Die Löschung ist endgültig und umfasst Ihren Fortschritt, Ihre virtuellen Währungen und Gegenstände.",
         },
       ],
     },

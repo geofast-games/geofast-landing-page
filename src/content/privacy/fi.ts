@@ -20,7 +20,7 @@ export const fi: PrivacyContent = {
     "Mitä tietoja Geofast: Battle of Nations kerää, miten niitä käytetään, kenelle niitä luovutetaan ja miten pyydät niiden poistamista.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Tietosuojakäytäntö",
-  lastUpdated: "Päivitetty viimeksi: 9. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 11. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   legalBasisLabel: "Oikeusperuste:",
@@ -395,6 +395,10 @@ export const fi: PrivacyContent = {
             ["Kirjautumistietueet IP-osoitteella, laitetunnisteella ja puhelimen mallilla", "90 päivää, sen jälkeen poistetaan"],
             ["Tilin luomisen tietueet laitetunnisteella", "Yksi vuosi, sen jälkeen poistetaan"],
             [
+              "Pyyntö poistaa tilisi ja sen päivämäärä",
+              "Kunnes tili poistetaan 14 päivää myöhemmin tai kunnes päätät pitää tilin",
+            ],
+            [
               "Ottelukohtaiset osallistujatietueet IP-osoitteella ja laitetunnisteella",
               "30 päivää, sen jälkeen arkistoidaan",
             ],
@@ -410,7 +414,7 @@ export const fi: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Kun poistat tilisi, poistamme henkilötietosi aktiivisista järjestelmistä 30 päivän kuluessa. Säilytämme tiedot, jotka meidän on lain mukaan säilytettävä, kuten ostotositteet kirjanpitoa varten, sekä tilastot, joista sinua ei enää voi tunnistaa.",
+          text: "Kun poistat tilisi pelissä, se poistetaan 14 päivän kuluttua pyynnöstäsi, ellet kirjaudu sisään sinä aikana ja päätä pitää sitä. Kun tilisi on poistettu, poistamme henkilötietosi aktiivisista järjestelmistä 30 päivän kuluessa. Säilytämme tiedot, jotka meidän on lain mukaan säilytettävä, kuten ostotositteet kirjanpitoa varten, sekä tilastot, joista sinua ei enää voi tunnistaa.",
         },
       ],
     },

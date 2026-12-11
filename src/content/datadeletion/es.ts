@@ -18,7 +18,7 @@ export const es: DataDeletionContent = {
     "Cómo eliminar tu cuenta y tus datos personales de Geofast: Battle of Nations, en el juego o por correo electrónico, qué se elimina, qué se conserva y cuánto tarda.",
   gameName: "Geofast: Battle of Nations",
   docName: "Solicitud de eliminación de datos",
-  lastUpdated: "Última actualización: 2 de diciembre de 2026",
+  lastUpdated: "Última actualización: 11 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   contact: {
@@ -52,7 +52,7 @@ Gracias.`,
       blocks: [
         {
           type: "p",
-          text: "Puedes hacer que se eliminen tu cuenta de *Geofast: Battle of Nations* y los datos personales vinculados a ella en cualquier momento, vivas donde vivas, sin dar ningún motivo. Hay dos formas: en el juego, que es inmediata, o por correo electrónico si ya no puedes abrir el juego.",
+          text: "Puedes hacer que se eliminen tu cuenta de *Geofast: Battle of Nations* y los datos personales vinculados a ella en cualquier momento, vivas donde vivas, sin dar ningún motivo. Hay dos formas: en el juego, donde la cuenta se elimina 14 días después de que lo pidas, o por correo electrónico si ya no puedes abrir el juego.",
         },
         {
           type: "p",
@@ -69,7 +69,8 @@ Gracias.`,
           items: [
             "**Cancela primero tu Pase de Batalla.** Una suscripción es un contrato con tu tienda de aplicaciones, y eliminar tu cuenta no la cancela. Cancélala en los ajustes de suscripciones de Google Play o de la App Store, o seguirá renovándose.",
             "**No se reembolsa nada.** Las monedas virtuales, los objetos y el tiempo de Pase de Batalla no utilizado, ya sea de una suscripción o de la tienda web, terminan con la cuenta, como establecen nuestras [condiciones del servicio](/termsofservice).",
-            "**No se puede deshacer.** No hay periodo de gracia ni copia de seguridad desde la que restaurar.",
+            "**Tienes 14 días para cambiar de opinión.** Una cuenta que eliminas en el juego se elimina 14 días después de que lo pidas. Hasta entonces puedes conservarla iniciando sesión en ella, en cualquier dispositivo. Después ya no se puede deshacer: no hay copia de seguridad desde la que restaurar.",
+            "**Sin compras en la tienda web durante esos 14 días.** La tienda web no acepta el Código de Jugador de una cuenta que está pendiente de eliminación.",
             "**Se aplica a todos los dispositivos.** La cuenta desaparece de todos los dispositivos a los que estaba vinculada, no solo de aquel desde el que la eliminas.",
           ],
         },
@@ -81,7 +82,11 @@ Gracias.`,
       blocks: [
         {
           type: "p",
-          text: "Abre tu perfil, toca **Eliminar mi cuenta** y escribe tu nombre de usuario para confirmar. La cuenta se elimina al instante. La próxima vez que el juego se inicie en ese dispositivo, crea una cuenta nueva y vacía.",
+          text: "Abre tu perfil, toca **Eliminar mi cuenta** y escribe el código que aparece para confirmar. Se cierra tu sesión y la cuenta se elimina 14 días después. Hasta entonces sigue existiendo y otros jugadores todavía pueden verla, por ejemplo en las clasificaciones.",
+        },
+        {
+          type: "p",
+          text: "Si inicias sesión en la cuenta durante esos 14 días, el juego muestra la fecha de la eliminación y te pregunta qué quieres hacer: **Conservar mi cuenta** cancela la eliminación e inicia tu sesión, **Continuar eliminación** la deja como estaba prevista. Pasados los 14 días, la cuenta y todo lo que contiene desaparecen para siempre.",
         },
       ],
     },

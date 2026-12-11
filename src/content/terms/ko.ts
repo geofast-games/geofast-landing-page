@@ -24,7 +24,7 @@ export const ko: TermsContent = {
     "Geofast: Battle of Nations 이용 규칙: 계정, 행동 규범, 운영 관리와 이의 제기, 구매, 배틀 패스와 웹 상점, 변경 사항, 그리고 귀하의 권리를 안내합니다.",
   gameName: "Geofast: Battle of Nations",
   docName: "서비스 이용약관",
-  lastUpdated: "최종 업데이트: 2026년 12월 10일",
+  lastUpdated: "최종 업데이트: 2026년 12월 11일",
   sectionsLabel: "항목",
   languageLabel: "언어",
   contact: {
@@ -103,7 +103,7 @@ export const ko: TermsContent = {
         },
         {
           type: "p",
-          text: "저희는 비활성 계정을 삭제하지 않습니다. 귀하는 게임 내 프로필에서, 또는 [데이터 삭제 페이지](/datadeletion)를 통해 언제든지 계정을 삭제할 수 있습니다. 삭제는 영구적이며 진행 상황, 가상 화폐, 아이템이 모두 포함됩니다.",
+          text: "저희는 비활성 계정을 삭제하지 않습니다. 귀하는 게임 내 프로필에서, 또는 [데이터 삭제 페이지](/datadeletion)를 통해 언제든지 계정을 삭제할 수 있습니다. 게임에서 삭제한 계정은 요청 후 14일 뒤에 삭제되며, 그 전에 로그인하면 계정을 유지할 수 있습니다. 삭제는 영구적이며 진행 상황, 가상 화폐, 아이템이 모두 포함됩니다.",
         },
       ],
     },

@@ -27,7 +27,7 @@ export const zhHans: TermsContent = {
     "Geofast: Battle of Nations 的游戏规则：账户、行为规范、管理与申诉、购买、战斗通行证与网页商店、条款变更以及您的权利。",
   gameName: "Geofast: Battle of Nations",
   docName: "服务条款",
-  lastUpdated: "最后更新：2026年12月10日",
+  lastUpdated: "最后更新：2026年12月11日",
   sectionsLabel: "章节",
   languageLabel: "语言",
   contact: {
@@ -106,7 +106,7 @@ export const zhHans: TermsContent = {
         },
         {
           type: "p",
-          text: "我们不删除不活跃的账户。您可以随时在游戏内通过您的个人资料，或通过我们的[数据删除页面](/datadeletion)删除您的账户。删除是永久性的，包括您的进度、虚拟货币和物品。",
+          text: "我们不删除不活跃的账户。您可以随时在游戏内通过您的个人资料，或通过我们的[数据删除页面](/datadeletion)删除您的账户。您在游戏内删除的账户会在您申请14天后删除；在此之前登录该账户即可保留它。删除是永久性的，包括您的进度、虚拟货币和物品。",
         },
       ],
     },

@@ -16,7 +16,7 @@ export const de: DataDeletionContent = {
     "Wie Sie Ihr Konto und Ihre personenbezogenen Daten bei Geofast: Battle of Nations löschen, im Spiel oder per E-Mail, was gelöscht wird, was bleibt und wie lange es dauert.",
   gameName: "Geofast: Battle of Nations",
   docName: "Antrag auf Datenlöschung",
-  lastUpdated: "Zuletzt aktualisiert: 2. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 11. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   contact: {
@@ -50,7 +50,7 @@ Vielen Dank.`,
       blocks: [
         {
           type: "p",
-          text: "Sie können Ihr Konto bei *Geofast: Battle of Nations* und die damit verknüpften personenbezogenen Daten jederzeit löschen lassen, wo immer Sie leben, ohne einen Grund anzugeben. Es gibt zwei Wege: im Spiel, was sofort geschieht, oder per E-Mail, wenn Sie das Spiel nicht mehr öffnen können.",
+          text: "Sie können Ihr Konto bei *Geofast: Battle of Nations* und die damit verknüpften personenbezogenen Daten jederzeit löschen lassen, wo immer Sie leben, ohne einen Grund anzugeben. Es gibt zwei Wege: im Spiel, wo das Konto 14 Tage nach Ihrer Anfrage gelöscht wird, oder per E-Mail, wenn Sie das Spiel nicht mehr öffnen können.",
         },
         {
           type: "p",
@@ -67,7 +67,8 @@ Vielen Dank.`,
           items: [
             "**Kündigen Sie zuerst Ihren Battle Pass.** Ein Abonnement ist ein Vertrag mit Ihrem App-Store, und das Löschen Ihres Kontos kündigt es nicht. Kündigen Sie es in den Abonnementeinstellungen von Google Play oder dem App Store, sonst verlängert es sich weiter.",
             "**Nichts wird erstattet.** Virtuelle Währungen, Gegenstände und ungenutzte Battle-Pass-Zeit, ob aus einem Abonnement oder dem Webshop, enden mit dem Konto, wie in unseren [Nutzungsbedingungen](/termsofservice) festgelegt.",
-            "**Es kann nicht rückgängig gemacht werden.** Es gibt keine Karenzzeit und keine Sicherung, aus der wiederhergestellt werden könnte.",
+            "**Sie haben 14 Tage Bedenkzeit.** Ein Konto, das Sie im Spiel löschen, wird 14 Tage nach Ihrer Anfrage gelöscht. Bis dahin können Sie es behalten, indem Sie sich auf einem beliebigen Gerät darin anmelden. Danach kann die Löschung nicht mehr rückgängig gemacht werden: Es gibt keine Sicherung, aus der wiederhergestellt werden könnte.",
+            "**Keine Webshop-Käufe in diesen 14 Tagen.** Der Webshop nimmt den Spieler-Code eines Kontos, das auf seine Löschung wartet, nicht an.",
             "**Es gilt für jedes Gerät.** Das Konto verschwindet von jedem Gerät, mit dem es verknüpft war, nicht nur von dem, von dem aus Sie löschen.",
           ],
         },
@@ -79,7 +80,11 @@ Vielen Dank.`,
       blocks: [
         {
           type: "p",
-          text: "Öffnen Sie Ihr Profil, tippen Sie auf **Mein Konto löschen** und geben Sie zur Bestätigung Ihren Benutzernamen ein. Das Konto wird sofort gelöscht. Beim nächsten Start des Spiels auf diesem Gerät wird ein neues, leeres Konto angelegt.",
+          text: "Öffnen Sie Ihr Profil, tippen Sie auf **Mein Konto löschen** und geben Sie zur Bestätigung den angezeigten Code ein. Sie werden abgemeldet, und das Konto wird 14 Tage später gelöscht. Bis dahin besteht es weiter, und andere Spieler können es noch sehen, zum Beispiel in Ranglisten.",
+        },
+        {
+          type: "p",
+          text: "Wenn Sie sich in diesen 14 Tagen in dem Konto anmelden, zeigt das Spiel das Datum der Löschung und fragt, was Sie möchten: **Konto behalten** bricht die Löschung ab und meldet Sie an, **Löschung fortsetzen** lässt sie wie geplant. Nach den 14 Tagen sind das Konto und alles darin endgültig gelöscht.",
         },
       ],
     },

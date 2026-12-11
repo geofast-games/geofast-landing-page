@@ -17,7 +17,7 @@ export const sv: DataDeletionContent = {
     "Hur du raderar ditt konto och dina personuppgifter i Geofast: Battle of Nations, i spelet eller via e-post, vad som raderas, vad som sparas och hur lång tid det tar.",
   gameName: "Geofast: Battle of Nations",
   docName: "Begäran om radering av uppgifter",
-  lastUpdated: "Senast uppdaterad: 2 december 2026",
+  lastUpdated: "Senast uppdaterad: 11 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {
@@ -51,7 +51,7 @@ Tack.`,
       blocks: [
         {
           type: "p",
-          text: "Du kan när som helst få ditt konto i *Geofast: Battle of Nations* och de personuppgifter som är kopplade till det raderade, oavsett var du bor och utan att ange något skäl. Det finns två sätt: i spelet, vilket sker omedelbart, eller via e-post om du inte längre kan öppna spelet.",
+          text: "Du kan när som helst få ditt konto i *Geofast: Battle of Nations* och de personuppgifter som är kopplade till det raderade, oavsett var du bor och utan att ange något skäl. Det finns två sätt: i spelet, där kontot raderas 14 dagar efter din begäran, eller via e-post om du inte längre kan öppna spelet.",
         },
         {
           type: "p",
@@ -68,7 +68,8 @@ Tack.`,
           items: [
             "**Säg upp din Battle Pass först.** En prenumeration är ett avtal med din appbutik, och att radera ditt konto säger inte upp den. Säg upp den i prenumerationsinställningarna i Google Play eller App Store, annars fortsätter den att förnyas.",
             "**Ingenting återbetalas.** Virtuella valutor, föremål och outnyttjad Battle Pass-tid, från en prenumeration eller webbutiken, upphör med kontot, enligt våra [användarvillkor](/termsofservice).",
-            "**Det kan inte ångras.** Det finns ingen ångerfrist och ingen säkerhetskopia att återställa från.",
+            "**Du har 14 dagar på dig att ångra dig.** Ett konto som du raderar i spelet raderas 14 dagar efter din begäran. Fram till dess kan du behålla det genom att logga in på det, på vilken enhet som helst. Därefter kan det inte ångras: det finns ingen säkerhetskopia att återställa från.",
+            "**Inga köp i webbutiken under de 14 dagarna.** Webbutiken tar inte emot Spelarkoden för ett konto som väntar på att raderas.",
             "**Det gäller alla enheter.** Kontot försvinner från alla enheter det var kopplat till, inte bara den du raderar från.",
           ],
         },
@@ -80,7 +81,11 @@ Tack.`,
       blocks: [
         {
           type: "p",
-          text: "Öppna din profil, tryck på **Ta bort mitt konto** och skriv ditt användarnamn för att bekräfta. Kontot raderas direkt. Nästa gång spelet startar på den enheten skapar det ett nytt, tomt konto.",
+          text: "Öppna din profil, tryck på **Ta bort mitt konto** och skriv koden som visas för att bekräfta. Du loggas ut, och kontot raderas 14 dagar senare. Fram till dess finns det kvar, och andra spelare kan fortfarande se det, till exempel i topplistor.",
+        },
+        {
+          type: "p",
+          text: "Om du loggar in på kontot under de 14 dagarna visar spelet datumet för raderingen och frågar vad du vill: **Behåll mitt konto** avbryter raderingen och loggar in dig, **Fortsätt radering** låter den ske som planerat. Efter de 14 dagarna är kontot och allt i det borta för gott.",
         },
       ],
     },

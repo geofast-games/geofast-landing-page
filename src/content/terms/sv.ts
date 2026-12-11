@@ -21,7 +21,7 @@ export const sv: TermsContent = {
     "Reglerna för att spela Geofast: Battle of Nations: konton, uppförande, moderering och överklaganden, köp, Battle Pass och webbutiken, ändringar och dina rättigheter.",
   gameName: "Geofast: Battle of Nations",
   docName: "Användarvillkor",
-  lastUpdated: "Senast uppdaterad: 10 december 2026",
+  lastUpdated: "Senast uppdaterad: 11 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {
@@ -100,7 +100,7 @@ export const sv: TermsContent = {
         },
         {
           type: "p",
-          text: "Vi raderar inte inaktiva konton. Du kan radera ditt konto när som helst i spelet, via din profil, eller via vår [sida för radering av uppgifter](/datadeletion). Raderingen är permanent och omfattar dina framsteg, virtuella valutor och föremål.",
+          text: "Vi raderar inte inaktiva konton. Du kan radera ditt konto när som helst i spelet, via din profil, eller via vår [sida för radering av uppgifter](/datadeletion). Ett konto som du raderar i spelet raderas 14 dagar efter din begäran; loggar du in på det innan dess kan du behålla det. Raderingen är permanent och omfattar dina framsteg, virtuella valutor och föremål.",
         },
       ],
     },

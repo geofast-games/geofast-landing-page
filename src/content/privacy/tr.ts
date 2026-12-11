@@ -19,7 +19,7 @@ export const tr: PrivacyContent = {
     "Geofast: Battle of Nations hangi verileri toplar, bunları nasıl kullanır, kimlerle paylaşır ve silinmelerini nasıl talep edebilirsiniz.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Gizlilik Politikası",
-  lastUpdated: "Son güncelleme: 9 Aralık 2026",
+  lastUpdated: "Son güncelleme: 11 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   legalBasisLabel: "Hukuki dayanak:",
@@ -394,6 +394,10 @@ export const tr: PrivacyContent = {
             ["IP adresi, cihaz tanımlayıcısı ve telefon modeli içeren giriş kayıtları", "90 gün, ardından silinir"],
             ["Cihaz tanımlayıcısı içeren hesap oluşturma kayıtları", "Bir yıl, ardından silinir"],
             [
+              "Hesabınızı silme talebi ve tarihi",
+              "Hesap 14 gün sonra silinene ya da siz hesabı korumayı seçene kadar",
+            ],
+            [
               "IP adresi ve cihaz tanımlayıcısı içeren maç başına katılımcı kayıtları",
               "30 gün, ardından arşivlenir",
             ],
@@ -409,7 +413,7 @@ export const tr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Hesabınızı sildiğinizde kişisel verilerinizi 30 gün içinde canlı sistemlerden sileriz. Kanunen saklamakla yükümlü olduğumuz kayıtları, örneğin muhasebe için satın alma kayıtlarını, ve sizi artık tanımlamayan istatistikleri saklarız.",
+          text: "Hesabınızı oyunda sildiğinizde hesap, talebinizden 14 gün sonra silinir; bu süre içinde giriş yapıp hesabı korumayı seçerseniz silinmez. Hesabınız silindikten sonra kişisel verilerinizi 30 gün içinde canlı sistemlerden sileriz. Kanunen saklamakla yükümlü olduğumuz kayıtları, örneğin muhasebe için satın alma kayıtlarını, ve sizi artık tanımlamayan istatistikleri saklarız.",
         },
       ],
     },
