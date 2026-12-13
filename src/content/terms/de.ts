@@ -20,7 +20,7 @@ export const de: TermsContent = {
     "Die Regeln für das Spielen von Geofast: Battle of Nations: Konto, Verhalten, Moderation und Einspruch, Käufe, Battle Pass und Webshop, Änderungen und Ihre Rechte.",
   gameName: "Geofast: Battle of Nations",
   docName: "Nutzungsbedingungen",
-  lastUpdated: "Zuletzt aktualisiert: 10. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 13. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   contact: {
@@ -315,7 +315,11 @@ export const de: TermsContent = {
         },
         {
           type: "p",
-          text: "Unser Content-Creator-Programm belohnt Spieler, die Videos über das Spiel veröffentlichen, sobald ihre Inhalte bestimmte Aufrufzahlen erreichen. Die Schwellen, Belohnungen und Teilnahmebedingungen werden im Spiel veröffentlicht und können sich ändern. Belohnungen werden von uns von Hand geprüft und gewährt, und im Zweifel entscheiden wir. Belohnungen, die mit gefälschten Aufrufen oder mit Inhalten beansprucht werden, die gegen diese Nutzungsbedingungen verstoßen, werden verweigert oder entfernt.",
+          text: "Unser Content-Creator-Programm belohnt Spieler, die Videos über das Spiel veröffentlichen: einmal für das erste Video und danach jedes Mal, wenn die Aufrufe ihrer Videos eine Schwelle erreichen. Es läuft im Spiel, im Creator Hub, wo die Schwellen, Belohnungen und Regeln angezeigt werden; sie können sich ändern. Um teilzunehmen, verknüpfen Sie dort Ihre Social-Media-Konten und zeigen, dass jedes davon Ihnen gehört, indem Sie einen Text mit Ihrem Spieler-Code in dessen öffentliche Profilbeschreibung (Bio) setzen. Ein Social-Media-Konto kann nur mit einem einzigen Spielkonto verknüpft werden. Videos zählen, wenn sie öffentlich sind, vom Spiel handeln und #geofast in ihrer Beschreibung tragen; das Spiel liest ihre öffentlichen Aufrufzahlen selbst aus.",
+        },
+        {
+          type: "p",
+          text: "Jede Belohnung beantragen Sie im Creator Hub. Ein Mitglied unseres Teams prüft jeden Antrag, und im Zweifel entscheiden wir. Jede Belohnung wird einmal gewährt; einen Antrag, den wir ablehnen, können Sie später erneut stellen. Halten Sie die Regeln jeder Plattform ein, auf der Sie veröffentlichen. Belohnungen, die mit gefälschten Aufrufen oder mit Inhalten beansprucht werden, die gegen diese Nutzungsbedingungen verstoßen, werden verweigert oder entfernt.",
         },
       ],
     },

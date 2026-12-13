@@ -11,7 +11,7 @@ export const de: PrivacyContent = {
     "Welche Daten Geofast: Battle of Nations erhebt, wie sie verwendet werden, mit wem sie geteilt werden und wie Sie ihre Löschung beantragen.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Datenschutzerklärung",
-  lastUpdated: "Zuletzt aktualisiert: 9. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 13. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   legalBasisLabel: "Rechtsgrundlage:",
@@ -73,6 +73,11 @@ export const de: PrivacyContent = {
               "Bis Sie Ihr Konto löschen",
             ],
             [
+              "Content-Creator-Programm, wenn Sie teilnehmen: die Social-Media-Konten, die Sie verknüpfen, deren öffentliche Videos und Aufrufzahlen, Ihre Belohnungsanträge und Ihre Nachrichten an unser Team",
+              "Um zu prüfen, dass die Konten Ihnen gehören, die Aufrufe Ihrer Videos zu zählen, Ihre Belohnungsanträge zu bearbeiten und Ihnen zu antworten",
+              "Bis Sie Ihr Konto löschen",
+            ],
+            [
               "Push-Token",
               "Um Benachrichtigungen zu senden, die Sie abschalten können",
               "Bis das Token ungültig wird (zum Beispiel nach dem Deinstallieren) oder Sie Ihr Konto löschen",
@@ -95,7 +100,7 @@ export const de: PrivacyContent = {
           items: [
             "Der Chat ist nicht privat. Nachrichten werden bis zu 15 Tage (Schlacht-Chat) bzw. 90 Tage (übriger Chat) aufbewahrt, damit Moderatoren Meldungen prüfen können; jede Nachricht durchläuft einen automatischen Filter, und wenn wir die Funktion einschalten, werden Nachrichten zusätzlich vom Gemini-Dienst von Google eingestuft.",
             "Wir erfassen Ihre IP-Adresse und eine Gerätekennung, wenn Sie sich anmelden und wenn Sie spielen, um Betrug und das Teilen von Konten zu erkennen und Sperren durchzusetzen.",
-            "Unsere Server stehen in Frankfurt am Main. Einige Anbieter, die wir nutzen (Google, Apple, Xsolla), verarbeiten Daten außerhalb der Europäischen Union.",
+            "Unsere Server stehen in Frankfurt am Main. Einige Anbieter, die wir nutzen (Google, Apple, Xsolla, Discord, ScrapeCreators), verarbeiten Daten außerhalb der Europäischen Union.",
             "Einträge, die aus unserer Live-Datenbank ablaufen (Chat außer Schlacht-Chat, Partiedaten, Analysedaten und mehr), werden in Frankfurt archiviert statt vernichtet. Siehe „Wie lange wir Daten aufbewahren“.",
           ],
         },
@@ -284,6 +289,32 @@ export const de: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Content-Creator-Programm",
+      blocks: [
+        {
+          type: "p",
+          text: "Das Content-Creator-Programm ist freiwillig. Wenn Sie ihm im Creator Hub des Spiels beitreten, speichern wir, dass Sie beigetreten sind, und die Social-Media-Konten, die Sie verknüpfen: die Plattform (TikTok, YouTube, Instagram, Facebook oder eine andere), den Namen des Kontos und seinen Link. Um zu prüfen, dass ein Konto Ihnen gehört, lesen wir dessen öffentliche Profilbeschreibung (Bio) und suchen darin Ihren Spieler-Code. Den gelesenen Bio-Text bewahren wir nur auf, wenn der Code nicht darin steht, damit Sie und unser Team sehen können, was gelesen wurde. Ein verifiziertes Konto bleibt für Ihr Spielkonto reserviert, auch nachdem Sie es entfernt haben, damit kein anderer Spieler es verwenden kann.",
+        },
+        {
+          type: "p",
+          text: "Für Ihre verifizierten Konten lesen wir die öffentliche Liste der Videos und speichern zu jedem seit dem 24. Januar 2026 veröffentlichten Video dessen Kennung, Link, Datum und öffentliche Aufrufzahl sowie, ob seine Beschreibung das Spiel erwähnt oder #geofast trägt. Wir lesen nur, was öffentlich ist, und fragen nie nach den Zugangsdaten Ihrer Social-Media-Konten. Das Auslesen erfolgt über die öffentlichen Seiten der Plattformen, über die API-Dienste von YouTube (es gilt die [Datenschutzerklärung](https://policies.google.com/privacy) von Google) und über einen Auslesedienst, ScrapeCreators, der den Namen oder Link des auszulesenden Kontos erhält.",
+        },
+        {
+          type: "p",
+          text: "Wenn Sie eine Belohnung beantragen, sieht unser Team Ihren Benutzernamen, Ihre verifizierten Konten, die gezählten Aufrufe und die Belohnungen, die Sie bereits erhalten haben, und entscheidet. Sie können unserem Team auch aus dem Creator Hub schreiben. Ihre Nachrichten durchlaufen denselben automatischen Filter wie der Chat, und Ihre Nachrichten sowie die Antworten unseres Teams werden von einem automatisierten Dienst (Gemini von Google) übersetzt, der ihren Text erhält. Anträge und Nachrichten erreichen unser Team in einem privaten Kanal unseres Discord-Servers, gemäß der [Datenschutzerklärung von Discord](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Andere Spieler können in Ihrem Profil Ihr Creator-Abzeichen und damit Ihre verifizierten Konten und gezählten Aufrufe sehen; ein Schalter im Creator Hub blendet die Konten und die Aufrufe aus. Die Daten des Content-Creator-Programms bewahren wir auf, bis Sie Ihr Konto löschen.",
+        },
+        {
+          type: "basis",
+          text: "Erfüllung unseres Vertrags mit Ihnen (Durchführung des Programms, dem Sie beigetreten sind) und unser berechtigtes Interesse, Missbrauch seiner Belohnungen zu verhindern.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Support und Community",
       blocks: [
@@ -326,7 +357,7 @@ export const de: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Einstufung von Benutzernamen und, wenn eingeschaltet, von Chatnachrichten",
+              "Einstufung von Benutzernamen und, wenn eingeschaltet, von Chatnachrichten; Übersetzung der Nachrichten zwischen Ihnen und unserem Team im Content-Creator-Programm",
               "Weltweit: Google legt sich für diese API auf keine Region fest",
             ],
             ["Google AdMob", "Belohnungsanzeigen, die Sie ansehen können, wenn Sie möchten", "Vereinigte Staaten"],
@@ -343,6 +374,16 @@ export const de: PrivacyContent = {
               "Xsolla",
               "Verkäufer und Zahlungsabwickler des Geofast-Webshops, als eigenständiger Verantwortlicher; erhält den Benutzernamen zu einem dort eingegebenen Spieler-Code",
               "Vereinigte Staaten und andere Länder, nach seiner eigenen Richtlinie",
+            ],
+            [
+              "Discord",
+              "Privater Team-Kanal, in dem Anträge und Nachrichten des Content-Creator-Programms bearbeitet werden",
+              "Vereinigte Staaten und andere Länder, nach seiner eigenen Richtlinie",
+            ],
+            [
+              "ScrapeCreators",
+              "Auslesen der öffentlichen Bio und Videoliste der im Content-Creator-Programm verknüpften Social-Media-Konten; erhält den Namen oder Link des Kontos",
+              "Vereinigte Staaten",
             ],
           ],
         },
@@ -371,6 +412,10 @@ export const de: PrivacyContent = {
           head: ["Daten", "Aufbewahrt"],
           rows: [
             ["Konto, Fortschritt, Inventar, Freunde, Kaufbestätigungen, Webshop-Bestellungen", "Bis Sie Ihr Konto löschen"],
+            [
+              "Content-Creator-Programm: verknüpfte Social-Media-Konten, Videos und Aufrufzahlen, Belohnungsanträge, Nachrichten",
+              "Bis Sie Ihr Konto löschen",
+            ],
             [
               "Verlauf von Chat-Verstößen und Chat-Sperren, Verlauf von Strafen wegen Absprachen",
               "Lebensdauer des Kontos (die Sperren selbst sind vorübergehend)",

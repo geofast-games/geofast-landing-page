@@ -22,7 +22,7 @@ export const zhHant: DataDeletionContent = {
     "如何在遊戲內或透過電子郵件刪除您的 Geofast: Battle of Nations 帳戶和個人資料，哪些內容會被刪除，哪些會被保留，以及需要多長時間。",
   gameName: "Geofast: Battle of Nations",
   docName: "資料刪除請求",
-  lastUpdated: "最後更新：2026年12月2日",
+  lastUpdated: "最後更新：2026年12月13日",
   sectionsLabel: "章節",
   languageLabel: "語言",
   contact: {
@@ -117,6 +117,7 @@ export const zhHant: DataDeletionContent = {
             "您的帳戶、用戶名，以及與之連結的裝置、電子郵件、Google或Apple連結；",
             "您的進度：排名、物品、虛擬貨幣、升級、成就、賽季進度和戰鬥歷史；",
             "您的好友清單和推薦碼；",
+            "您的創作者計畫資料：已連結的社群媒體帳號、已統計的影片、獎勵申請和訊息；",
             "您的推播通知權杖。",
           ],
         },

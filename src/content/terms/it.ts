@@ -21,7 +21,7 @@ export const it: TermsContent = {
     "Le regole per giocare a Geofast: Battle of Nations: account, condotta, moderazione e reclami, acquisti, Battle Pass e negozio online, modifiche e i tuoi diritti.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termini di servizio",
-  lastUpdated: "Ultimo aggiornamento: 10 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 13 dicembre 2026",
   sectionsLabel: "Sezioni",
   languageLabel: "Lingua",
   contact: {
@@ -316,7 +316,11 @@ export const it: TermsContent = {
         },
         {
           type: "p",
-          text: "Il nostro programma per creatori ricompensa i giocatori che pubblicano video sul gioco quando i loro contenuti raggiungono determinate soglie di visualizzazioni. Le soglie, le ricompense e i requisiti di ammissibilità sono pubblicati nel gioco e possono cambiare. Le ricompense vengono verificate e concesse da noi manualmente, e in caso di dubbio decidiamo noi. Le ricompense richieste con visualizzazioni falsificate, o con contenuti che violano questi Termini, vengono rifiutate o rimosse.",
+          text: "Il nostro programma per creatori ricompensa i giocatori che pubblicano video sul gioco: una volta per il primo video e poi ogni volta che le visualizzazioni dei loro video raggiungono una soglia. Si svolge nel gioco, nel Creator Hub, dove sono mostrati le soglie, le ricompense e le regole; possono cambiare. Per partecipare, colleghi lì i tuoi account social e dimostri che ciascuno è tuo inserendo un testo con il tuo Codice Giocatore nella sua bio pubblica. Un account social può essere collegato a un solo account di gioco. I video contano quando sono pubblici, riguardano il gioco e riportano #geofast nella descrizione; il gioco legge da sé i loro conteggi pubblici di visualizzazioni.",
+        },
+        {
+          type: "p",
+          text: "Richiedi ogni ricompensa nel Creator Hub. Un membro del nostro staff esamina ogni richiesta, e in caso di dubbio decidiamo noi. Ogni ricompensa viene concessa una sola volta; una richiesta che rifiutiamo può essere ripresentata in seguito. Rispetta le regole di ogni piattaforma su cui pubblichi. Le ricompense richieste con visualizzazioni falsificate, o con contenuti che violano questi Termini, vengono rifiutate o rimosse.",
         },
       ],
     },

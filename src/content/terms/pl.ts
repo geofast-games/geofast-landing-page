@@ -22,7 +22,7 @@ export const pl: TermsContent = {
     "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy, Przepustka Bitewna i sklep internetowy, zmiany oraz Twoje prawa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Regulamin",
-  lastUpdated: "Ostatnia aktualizacja: 10 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 13 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {
@@ -317,7 +317,11 @@ export const pl: TermsContent = {
         },
         {
           type: "p",
-          text: "Nasz program twórców nagradza graczy publikujących filmy o grze, gdy ich treści osiągną określone progi wyświetleń. Progi, nagrody i warunki uczestnictwa są publikowane w grze i mogą się zmieniać. Nagrody weryfikujemy i przyznajemy ręcznie, a w razie wątpliwości decydujemy my. Nagrody, o które ubiegano się przy użyciu sfałszowanych wyświetleń lub treści łamiących Regulamin, są odmawiane lub odbierane.",
+          text: "Nasz program twórców nagradza graczy publikujących filmy o grze: raz za pierwszy film, a potem za każdym razem, gdy wyświetlenia ich filmów osiągną kolejny próg. Program działa w grze, w Creator Hub, gdzie pokazane są progi, nagrody i zasady; mogą się one zmieniać. Aby wziąć udział, łączysz tam swoje konta w mediach społecznościowych i wykazujesz, że każde z nich należy do Ciebie, umieszczając tekst ze swoim Kodem gracza w jego publicznym opisie profilu (bio). Konto w mediach społecznościowych można połączyć tylko z jednym kontem w grze. Filmy liczą się, gdy są publiczne, dotyczą gry i mają #geofast w opisie; gra sama odczytuje ich publiczne liczby wyświetleń.",
+        },
+        {
+          type: "p",
+          text: "O każdą nagrodę występujesz w Creator Hub. Każdy wniosek sprawdza członek naszego zespołu, a w razie wątpliwości decydujemy my. Każda nagroda jest przyznawana raz; wniosek, który odrzucimy, można złożyć ponownie później. Przestrzegaj zasad każdej platformy, na której publikujesz. Nagrody, o które ubiegano się przy użyciu sfałszowanych wyświetleń lub treści łamiących Regulamin, są odmawiane lub odbierane.",
         },
       ],
     },
