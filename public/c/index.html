@@ -78,11 +78,12 @@
             : '/attribution/click',
           playPackage: 'com.geofast.geofastbattleofnations',
           appleAppId: '6740595527',
-          // Apple requires BOTH pt and ct. Until a provider token is generated
-          // in App Store Connect (Analytics > Acquisition > Campaigns), a ct on
-          // its own never registers — so the iOS link deliberately degrades to
-          // an untagged store URL rather than carrying a token Apple discards.
-          applePT: '',
+          // Apple requires BOTH pt and ct; a ct on its own never registers.
+          // The provider token was generated in App Store Connect on
+          // 2026-12-14 (Analytics > Acquisition > Campaigns). src/lib/
+          // storeLinks.ts (APPLE_PT) and the backend (AttributionApplePT) hold
+          // the same value: change all three together.
+          applePT: '127561726',
           utmSource: 'geofast',
           utmMedium: 'link',
           codeLength: 6,
