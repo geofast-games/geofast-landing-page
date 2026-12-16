@@ -17,7 +17,7 @@ export const tr: DataDeletionContent = {
     "Geofast: Battle of Nations hesabınızı ve kişisel verilerinizi oyun içinden veya e-postayla nasıl silersiniz, neler silinir, neler saklanır ve ne kadar sürer.",
   gameName: "Geofast: Battle of Nations",
   docName: "Veri Silme Talebi",
-  lastUpdated: "Son güncelleme: 17 Aralık 2026",
+  lastUpdated: "Son güncelleme: 16 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {

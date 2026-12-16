@@ -18,7 +18,7 @@ export const es: PrivacyContent = {
     "Qué datos recoge Geofast: Battle of Nations, cómo se usan, con quién se comparten y cómo solicitar su supresión.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Política de privacidad",
-  lastUpdated: "Última actualización: 17 de diciembre de 2026",
+  lastUpdated: "Última actualización: 16 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   legalBasisLabel: "Base jurídica:",

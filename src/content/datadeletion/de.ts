@@ -16,7 +16,7 @@ export const de: DataDeletionContent = {
     "Wie Sie Ihr Konto und Ihre personenbezogenen Daten bei Geofast: Battle of Nations löschen, im Spiel oder per E-Mail, was gelöscht wird, was bleibt und wie lange es dauert.",
   gameName: "Geofast: Battle of Nations",
   docName: "Antrag auf Datenlöschung",
-  lastUpdated: "Zuletzt aktualisiert: 17. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 16. Dezember 2026",
   sectionsLabel: "Abschnitte",
   languageLabel: "Sprache",
   contact: {

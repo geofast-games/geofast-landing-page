@@ -17,7 +17,7 @@ export const id: DataDeletionContent = {
     "Cara menghapus akun dan data pribadi Anda di Geofast: Battle of Nations, di dalam gim atau melalui email, apa yang dihapus, apa yang disimpan, dan berapa lama prosesnya.",
   gameName: "Geofast: Battle of Nations",
   docName: "Permintaan Penghapusan Data",
-  lastUpdated: "Terakhir diperbarui: 17 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 16 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {

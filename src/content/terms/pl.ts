@@ -22,7 +22,7 @@ export const pl: TermsContent = {
     "Zasady gry w Geofast: Battle of Nations: konta, zasady zachowania, moderacja i odwołania, zakupy, Przepustka Bitewna i sklep internetowy, zmiany oraz Twoje prawa.",
   gameName: "Geofast: Battle of Nations",
   docName: "Regulamin",
-  lastUpdated: "Ostatnia aktualizacja: 17 grudnia 2026 r.",
+  lastUpdated: "Ostatnia aktualizacja: 16 grudnia 2026 r.",
   sectionsLabel: "Sekcje",
   languageLabel: "Język",
   contact: {

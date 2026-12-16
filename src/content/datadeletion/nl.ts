@@ -17,7 +17,7 @@ export const nl: DataDeletionContent = {
     "Hoe je je account en persoonsgegevens bij Geofast: Battle of Nations verwijdert, in de game of per e-mail, wat er wordt verwijderd, wat we bewaren en hoe lang het duurt.",
   gameName: "Geofast: Battle of Nations",
   docName: "Verzoek tot gegevensverwijdering",
-  lastUpdated: "Laatst bijgewerkt: 17 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 16 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {

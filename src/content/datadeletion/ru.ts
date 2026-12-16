@@ -20,7 +20,7 @@ export const ru: DataDeletionContent = {
     "Как удалить аккаунт и персональные данные в Geofast: Battle of Nations — в игре или по электронной почте, что удаляется, что сохраняется и сколько это занимает.",
   gameName: "Geofast: Battle of Nations",
   docName: "Запрос на удаление данных",
-  lastUpdated: "Последнее обновление: 17 декабря 2026 г.",
+  lastUpdated: "Последнее обновление: 16 декабря 2026 г.",
   sectionsLabel: "Разделы",
   languageLabel: "Язык",
   contact: {

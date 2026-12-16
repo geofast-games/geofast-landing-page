@@ -22,7 +22,7 @@ export const ar: DataDeletionContent = {
     "كيف تحذف حسابك وبياناتك الشخصية في Geofast: Battle of Nations، داخل اللعبة أو عبر البريد الإلكتروني، وما يُحذف، وما يُحتفظ به، وكم يستغرق ذلك.",
   gameName: "Geofast: Battle of Nations",
   docName: "طلب حذف البيانات",
-  lastUpdated: "آخر تحديث: 17 ديسمبر 2026",
+  lastUpdated: "آخر تحديث: 16 ديسمبر 2026",
   sectionsLabel: "الأقسام",
   languageLabel: "اللغة",
   contact: {

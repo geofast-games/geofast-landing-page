@@ -17,7 +17,7 @@ export const sv: DataDeletionContent = {
     "Hur du raderar ditt konto och dina personuppgifter i Geofast: Battle of Nations, i spelet eller via e-post, vad som raderas, vad som sparas och hur lång tid det tar.",
   gameName: "Geofast: Battle of Nations",
   docName: "Begäran om radering av uppgifter",
-  lastUpdated: "Senast uppdaterad: 17 december 2026",
+  lastUpdated: "Senast uppdaterad: 16 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {

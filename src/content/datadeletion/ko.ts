@@ -19,7 +19,7 @@ export const ko: DataDeletionContent = {
     "Geofast: Battle of Nations 계정과 개인정보를 게임 내에서 또는 이메일로 삭제하는 방법, 삭제되는 항목, 유지되는 항목, 소요 기간을 안내합니다.",
   gameName: "Geofast: Battle of Nations",
   docName: "데이터 삭제 요청",
-  lastUpdated: "최종 업데이트: 2026년 12월 17일",
+  lastUpdated: "최종 업데이트: 2026년 12월 16일",
   sectionsLabel: "항목",
   languageLabel: "언어",
   contact: {

@@ -19,7 +19,7 @@ export const fi: DataDeletionContent = {
     "Miten poistat Geofast: Battle of Nations -tilisi ja henkilötietosi pelissä tai sähköpostilla, mitä poistetaan, mitä säilytetään ja kuinka kauan se kestää.",
   gameName: "Geofast: Battle of Nations",
   docName: "Tietojen poistopyyntö",
-  lastUpdated: "Päivitetty viimeksi: 17. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 16. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
