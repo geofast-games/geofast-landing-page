@@ -69,7 +69,7 @@ export const fi: PrivacyContent = {
             [
               "Chat-viestit",
               "Viestien välittämiseen ja väärinkäytösten moderointiin",
-              "Taistelu-chat 15 päivää, sen jälkeen poistetaan; muu chat 90 päivää, sen jälkeen arkistoidaan",
+              "Taistelu-chat 30 päivää, sen jälkeen poistetaan; muu chat 90 päivää, sen jälkeen arkistoidaan",
             ],
             [
               "IP-osoite, laitetunniste, puhelimen malli",
@@ -102,7 +102,7 @@ export const fi: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Chat ei ole yksityinen. Viestit säilytetään enintään 15 päivää (taistelu-chat) tai 90 päivää (muu chat), jotta moderaattorit voivat käsitellä ilmoituksia; jokainen viesti kulkee automaattisen suodattimen läpi, ja kun otamme toiminnon käyttöön, viestit luokittelee lisäksi Googlen Gemini-palvelu.",
+            "Chat ei ole yksityinen. Viestit säilytetään enintään 30 päivää (taistelu-chat) tai 90 päivää (muu chat), jotta moderaattorit voivat käsitellä ilmoituksia; jokainen viesti kulkee automaattisen suodattimen läpi, ja kun otamme toiminnon käyttöön, viestit luokittelee lisäksi Googlen Gemini-palvelu.",
             "Tallennamme IP-osoitteesi ja laitetunnisteen, kun kirjaudut sisään ja kun pelaat, huijaamisen ja tilien jakamisen havaitsemiseksi ja porttikieltojen pitämiseksi voimassa.",
             "Palvelimemme sijaitsevat Frankfurtissa, Saksassa. Muutama käyttämämme palveluntarjoaja (Google, Apple, Xsolla) käsittelee tietoja Euroopan unionin ulkopuolella.",
             "Tietueet, jotka vanhenevat aktiivisesta tietokannastamme (muu chat kuin taistelu-chat, ottelutietueet, analytiikka ja muut), arkistoidaan Frankfurtissa sen sijaan, että ne tuhottaisiin. Katso ”Kuinka pitkään säilytämme tietoja”.",
@@ -175,7 +175,7 @@ export const fi: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Pelissä on pelaajien välinen chat. Viestit välitetään kyseisen chatin muille pelaajille ja tallennetaan palvelimillemme: taistelun sisäinen chat 15 päiväksi, minkä jälkeen se poistetaan; kaikki muu chat 90 päiväksi, minkä jälkeen se arkistoidaan (katso ”Kuinka pitkään säilytämme tietoja”). Säilytämme ne, jotta moderaattorit voivat tutkia ilmoituksia väärinkäytöksistä tai huijaamisesta. Jokainen moderaattorin haku kirjataan lokiin.",
+          text: "Pelissä on pelaajien välinen chat. Viestit välitetään kyseisen chatin muille pelaajille ja tallennetaan palvelimillemme: taistelun sisäinen chat 30 päiväksi, minkä jälkeen se poistetaan; kaikki muu chat 90 päiväksi, minkä jälkeen se arkistoidaan (katso ”Kuinka pitkään säilytämme tietoja”). Säilytämme ne, jotta moderaattorit voivat tutkia ilmoituksia väärinkäytöksistä tai huijaamisesta. Jokainen moderaattorin haku kirjataan lokiin.",
         },
         {
           type: "p",
@@ -403,7 +403,7 @@ export const fi: PrivacyContent = {
               "30 päivää, sen jälkeen arkistoidaan",
             ],
             ["Välitetyt ilmoitukset, päivittäinen edistyminen", "30 päivää, sen jälkeen arkistoidaan"],
-            ["Taistelu-chat", "15 päivää, sen jälkeen poistetaan"],
+            ["Taistelu-chat", "30 päivää, sen jälkeen poistetaan"],
             ["Taistelutoistot", "7 päivää, sen jälkeen arkistoidaan"],
             ["Kaupan selaustapahtumat", "3 päivää, sen jälkeen poistetaan"],
           ],

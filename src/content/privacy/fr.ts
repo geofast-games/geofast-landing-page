@@ -61,7 +61,7 @@ export const fr: PrivacyContent = {
             [
               "Messages de chat",
               "Pour les acheminer et modérer les abus",
-              "Chat de bataille 15 jours, puis supprimé ; autres chats 90 jours, puis archivés",
+              "Chat de bataille 30 jours, puis supprimé ; autres chats 90 jours, puis archivés",
             ],
             [
               "Adresse IP, identifiant d'appareil, modèle de téléphone",
@@ -94,7 +94,7 @@ export const fr: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Le chat n'est pas privé. Les messages sont conservés jusqu'à 15 jours (chat de bataille) ou 90 jours (autres chats) pour que les modérateurs puissent examiner les signalements ; chaque message passe par un filtre automatique et, lorsque nous activons cette fonction, les messages sont aussi classifiés par le service Gemini de Google.",
+            "Le chat n'est pas privé. Les messages sont conservés jusqu'à 30 jours (chat de bataille) ou 90 jours (autres chats) pour que les modérateurs puissent examiner les signalements ; chaque message passe par un filtre automatique et, lorsque nous activons cette fonction, les messages sont aussi classifiés par le service Gemini de Google.",
             "Nous enregistrons votre adresse IP et un identifiant d'appareil lorsque vous vous connectez et lorsque vous jouez, pour repérer la tricherie et le partage de compte et faire respecter les bannissements.",
             "Nos serveurs se trouvent à Francfort, en Allemagne. Quelques prestataires que nous utilisons (Google, Apple, Xsolla) traitent des données en dehors de l'Union européenne.",
             "Les enregistrements qui expirent de notre base de données active (chats autres que le chat de bataille, enregistrements de partie, données d'analyse et autres) sont archivés à Francfort plutôt que détruits. Voir « Combien de temps nous conservons les données ».",
@@ -167,7 +167,7 @@ export const fr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Le jeu comporte un chat entre joueurs. Les messages sont acheminés aux autres joueurs de ce chat et stockés sur nos serveurs : le chat au sein d'une bataille pendant 15 jours, après quoi il est supprimé ; tous les autres chats pendant 90 jours, après quoi ils sont archivés (voir « Combien de temps nous conservons les données »). Nous les conservons pour que les modérateurs puissent enquêter sur les signalements d'abus ou de tricherie. Chaque consultation par un modérateur est journalisée.",
+          text: "Le jeu comporte un chat entre joueurs. Les messages sont acheminés aux autres joueurs de ce chat et stockés sur nos serveurs : le chat au sein d'une bataille pendant 30 jours, après quoi il est supprimé ; tous les autres chats pendant 90 jours, après quoi ils sont archivés (voir « Combien de temps nous conservons les données »). Nous les conservons pour que les modérateurs puissent enquêter sur les signalements d'abus ou de tricherie. Chaque consultation par un modérateur est journalisée.",
         },
         {
           type: "p",
@@ -395,7 +395,7 @@ export const fr: PrivacyContent = {
               "30 jours, puis archivés",
             ],
             ["Notifications envoyées, progression quotidienne", "30 jours, puis archivées"],
-            ["Chat de bataille", "15 jours, puis supprimé"],
+            ["Chat de bataille", "30 jours, puis supprimé"],
             ["Replays de bataille", "7 jours, puis archivés"],
             ["Événements de navigation dans la boutique", "3 jours, puis supprimés"],
           ],

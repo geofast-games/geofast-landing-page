@@ -67,7 +67,7 @@ export const es: PrivacyContent = {
             [
               "Mensajes de chat",
               "Para entregarlos y moderar los abusos",
-              "Chat de batalla 15 días, después se elimina; el resto del chat 90 días, después se archiva",
+              "Chat de batalla 30 días, después se elimina; el resto del chat 90 días, después se archiva",
             ],
             [
               "Dirección IP, identificador del dispositivo, modelo de teléfono",
@@ -100,7 +100,7 @@ export const es: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "El chat no es privado. Los mensajes se conservan hasta 15 días (chat de batalla) o 90 días (resto del chat) para que los moderadores puedan revisar las denuncias; cada mensaje pasa por un filtro automático y, cuando activemos esa función, los mensajes también serán clasificados por el servicio Gemini de Google.",
+            "El chat no es privado. Los mensajes se conservan hasta 30 días (chat de batalla) o 90 días (resto del chat) para que los moderadores puedan revisar las denuncias; cada mensaje pasa por un filtro automático y, cuando activemos esa función, los mensajes también serán clasificados por el servicio Gemini de Google.",
             "Registramos tu dirección IP y un identificador del dispositivo cuando inicias sesión y cuando juegas, para detectar trampas y el uso compartido de cuentas y hacer que los bloqueos sean efectivos.",
             "Nuestros servidores están en Fráncfort, Alemania. Algunos proveedores que usamos (Google, Apple, Xsolla) tratan datos fuera de la Unión Europea.",
             "Los registros que caducan en nuestra base de datos activa (el chat distinto del chat de batalla, los registros de partida, los datos de análisis y otros) se archivan en Fráncfort en lugar de destruirse. Consulta «Cuánto tiempo conservamos los datos».",
@@ -173,7 +173,7 @@ export const es: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "El juego tiene chat entre jugadores. Los mensajes se entregan a los demás jugadores de ese chat y se almacenan en nuestros servidores: el chat dentro de una batalla durante 15 días, tras los cuales se elimina; el resto del chat durante 90 días, tras los cuales se archiva (consulta «Cuánto tiempo conservamos los datos»). Los conservamos para que los moderadores puedan investigar las denuncias de abuso o trampas. Cada consulta de un moderador queda registrada.",
+          text: "El juego tiene chat entre jugadores. Los mensajes se entregan a los demás jugadores de ese chat y se almacenan en nuestros servidores: el chat dentro de una batalla durante 30 días, tras los cuales se elimina; el resto del chat durante 90 días, tras los cuales se archiva (consulta «Cuánto tiempo conservamos los datos»). Los conservamos para que los moderadores puedan investigar las denuncias de abuso o trampas. Cada consulta de un moderador queda registrada.",
         },
         {
           type: "p",
@@ -401,7 +401,7 @@ export const es: PrivacyContent = {
               "30 días, después se archivan",
             ],
             ["Notificaciones entregadas, progreso diario", "30 días, después se archivan"],
-            ["Chat de batalla", "15 días, después se elimina"],
+            ["Chat de batalla", "30 días, después se elimina"],
             ["Repeticiones de batalla", "7 días, después se archivan"],
             ["Eventos de navegación por la tienda", "3 días, después se eliminan"],
           ],

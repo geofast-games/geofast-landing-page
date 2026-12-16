@@ -69,7 +69,7 @@ export const sv: PrivacyContent = {
             [
               "Chattmeddelanden",
               "För att leverera dem och moderera missbruk",
-              "Stridschatt 15 dagar, därefter raderad; övrig chatt 90 dagar, därefter arkiverad",
+              "Stridschatt 30 dagar, därefter raderad; övrig chatt 90 dagar, därefter arkiverad",
             ],
             [
               "IP-adress, enhetsidentifierare, telefonmodell",
@@ -102,7 +102,7 @@ export const sv: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Chatten är inte privat. Meddelanden sparas i upp till 15 dagar (stridschatt) eller 90 dagar (övrig chatt) så att moderatorer kan granska anmälningar; varje meddelande passerar ett automatiskt filter, och när vi slår på funktionen klassificeras meddelanden även av Googles tjänst Gemini.",
+            "Chatten är inte privat. Meddelanden sparas i upp till 30 dagar (stridschatt) eller 90 dagar (övrig chatt) så att moderatorer kan granska anmälningar; varje meddelande passerar ett automatiskt filter, och när vi slår på funktionen klassificeras meddelanden även av Googles tjänst Gemini.",
             "Vi registrerar din IP-adress och en enhetsidentifierare när du loggar in och när du spelar, för att upptäcka fusk och kontodelning och få avstängningar att hålla.",
             "Våra servrar står i Frankfurt, Tyskland. Några leverantörer vi använder (Google, Apple, Xsolla) behandlar uppgifter utanför Europeiska unionen.",
             "Poster som löper ut ur vår aktiva databas (annan chatt än stridschatt, matchposter, analysdata med mera) arkiveras i Frankfurt i stället för att förstöras. Se ”Hur länge vi sparar uppgifter”.",
@@ -175,7 +175,7 @@ export const sv: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Spelet har chatt mellan spelare. Meddelanden levereras till de andra spelarna i den chatten och lagras på våra servrar: chatt inne i en strid i 15 dagar, varefter den raderas; all annan chatt i 90 dagar, varefter den arkiveras (se ”Hur länge vi sparar uppgifter”). Vi sparar dem så att moderatorer kan utreda anmälningar om missbruk eller fusk. Varje uppslag som en moderator gör loggas.",
+          text: "Spelet har chatt mellan spelare. Meddelanden levereras till de andra spelarna i den chatten och lagras på våra servrar: chatt inne i en strid i 30 dagar, varefter den raderas; all annan chatt i 90 dagar, varefter den arkiveras (se ”Hur länge vi sparar uppgifter”). Vi sparar dem så att moderatorer kan utreda anmälningar om missbruk eller fusk. Varje uppslag som en moderator gör loggas.",
         },
         {
           type: "p",
@@ -403,7 +403,7 @@ export const sv: PrivacyContent = {
               "30 dagar, därefter arkiverade",
             ],
             ["Levererade notiser, dagliga framsteg", "30 dagar, därefter arkiverade"],
-            ["Stridschatt", "15 dagar, därefter raderad"],
+            ["Stridschatt", "30 dagar, därefter raderad"],
             ["Stridsrepriser", "7 dagar, därefter arkiverade"],
             ["Händelser när du bläddrar i butiken", "3 dagar, därefter raderade"],
           ],

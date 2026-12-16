@@ -61,7 +61,7 @@ export const nl: PrivacyContent = {
             [
               "Chatberichten",
               "Om ze te bezorgen en misbruik te modereren",
-              "Gevechtschat 15 dagen, daarna verwijderd; andere chat 90 dagen, daarna gearchiveerd",
+              "Gevechtschat 30 dagen, daarna verwijderd; andere chat 90 dagen, daarna gearchiveerd",
             ],
             [
               "IP-adres, apparaat-ID, telefoonmodel",
@@ -94,7 +94,7 @@ export const nl: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Chat is niet privé. Berichten worden tot 15 dagen (gevechtschat) of 90 dagen (andere chat) bewaard zodat moderators meldingen kunnen bekijken; elk bericht gaat door een automatisch filter, en wanneer we die functie inschakelen, worden berichten ook geclassificeerd door de Gemini-dienst van Google.",
+            "Chat is niet privé. Berichten worden tot 30 dagen (gevechtschat) of 90 dagen (andere chat) bewaard zodat moderators meldingen kunnen bekijken; elk bericht gaat door een automatisch filter, en wanneer we die functie inschakelen, worden berichten ook geclassificeerd door de Gemini-dienst van Google.",
             "We registreren je IP-adres en een apparaat-ID wanneer je inlogt en wanneer je speelt, om valsspelen en het delen van accounts op te sporen en bans te laten standhouden.",
             "Onze servers staan in Frankfurt, Duitsland. Enkele leveranciers die we gebruiken (Google, Apple, Xsolla) verwerken gegevens buiten de Europese Unie.",
             "Records die uit onze live database verlopen (chat behalve gevechtschat, gevechtsrecords, analysegegevens en meer) worden in Frankfurt gearchiveerd in plaats van vernietigd. Zie 'Hoe lang we gegevens bewaren'.",
@@ -167,7 +167,7 @@ export const nl: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "De game heeft chat tussen spelers. Berichten worden bezorgd bij de andere spelers in die chat en opgeslagen op onze servers: chat binnen een gevecht 15 dagen, waarna hij wordt verwijderd; alle andere chat 90 dagen, waarna hij wordt gearchiveerd (zie 'Hoe lang we gegevens bewaren'). We bewaren ze zodat moderators meldingen van misbruik of valsspelen kunnen onderzoeken. Elke raadpleging door een moderator wordt gelogd.",
+          text: "De game heeft chat tussen spelers. Berichten worden bezorgd bij de andere spelers in die chat en opgeslagen op onze servers: chat binnen een gevecht 30 dagen, waarna hij wordt verwijderd; alle andere chat 90 dagen, waarna hij wordt gearchiveerd (zie 'Hoe lang we gegevens bewaren'). We bewaren ze zodat moderators meldingen van misbruik of valsspelen kunnen onderzoeken. Elke raadpleging door een moderator wordt gelogd.",
         },
         {
           type: "p",
@@ -395,7 +395,7 @@ export const nl: PrivacyContent = {
               "30 dagen, daarna gearchiveerd",
             ],
             ["Bezorgde meldingen, dagelijkse voortgang", "30 dagen, daarna gearchiveerd"],
-            ["Gevechtschat", "15 dagen, daarna verwijderd"],
+            ["Gevechtschat", "30 dagen, daarna verwijderd"],
             ["Herhalingen van gevechten", "7 dagen, daarna gearchiveerd"],
             ["Gebeurtenissen bij het bladeren in de shop", "3 dagen, daarna verwijderd"],
           ],

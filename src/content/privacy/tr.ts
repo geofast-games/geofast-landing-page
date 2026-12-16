@@ -68,7 +68,7 @@ export const tr: PrivacyContent = {
             [
               "Sohbet mesajları",
               "Mesajları iletmek ve kötüye kullanımı denetlemek için",
-              "Savaş sohbeti 15 gün, ardından silinir; diğer sohbetler 90 gün, ardından arşivlenir",
+              "Savaş sohbeti 30 gün, ardından silinir; diğer sohbetler 90 gün, ardından arşivlenir",
             ],
             [
               "IP adresi, cihaz tanımlayıcısı, telefon modeli",
@@ -101,7 +101,7 @@ export const tr: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Sohbet özel değildir. Mesajlar, moderatörlerin şikâyetleri inceleyebilmesi için en fazla 15 gün (savaş sohbeti) veya 90 gün (diğer sohbetler) saklanır; her mesaj otomatik bir filtreden geçer ve bu özelliği açtığımızda mesajlar ayrıca Google'ın Gemini hizmeti tarafından sınıflandırılır.",
+            "Sohbet özel değildir. Mesajlar, moderatörlerin şikâyetleri inceleyebilmesi için en fazla 30 gün (savaş sohbeti) veya 90 gün (diğer sohbetler) saklanır; her mesaj otomatik bir filtreden geçer ve bu özelliği açtığımızda mesajlar ayrıca Google'ın Gemini hizmeti tarafından sınıflandırılır.",
             "Hileyi ve hesap paylaşımını yakalamak ve yasaklamaların etkili olmasını sağlamak için giriş yaptığınızda ve oynarken IP adresinizi ve bir cihaz tanımlayıcısını kaydediyoruz.",
             "Sunucularımız Almanya'nın Frankfurt şehrindedir. Kullandığımız birkaç sağlayıcı (Google, Apple, Xsolla) verileri Avrupa Birliği dışında işler.",
             "Canlı veritabanımızda süresi dolan kayıtlar (savaş sohbeti dışındaki sohbetler, maç kayıtları, analiz verileri ve daha fazlası) yok edilmez, Frankfurt'ta arşivlenir. Bkz. “Verileri ne kadar süre saklıyoruz”.",
@@ -174,7 +174,7 @@ export const tr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Oyunda oyuncular arasında sohbet vardır. Mesajlar o sohbetteki diğer oyunculara iletilir ve sunucularımızda saklanır: bir savaş içindeki sohbet 15 gün, ardından silinir; diğer tüm sohbetler 90 gün, ardından arşivlenir (bkz. “Verileri ne kadar süre saklıyoruz”). Bunları, moderatörlerin kötüye kullanım veya hile şikâyetlerini inceleyebilmesi için saklarız. Her moderatör sorgusu kayda geçer.",
+          text: "Oyunda oyuncular arasında sohbet vardır. Mesajlar o sohbetteki diğer oyunculara iletilir ve sunucularımızda saklanır: bir savaş içindeki sohbet 30 gün, ardından silinir; diğer tüm sohbetler 90 gün, ardından arşivlenir (bkz. “Verileri ne kadar süre saklıyoruz”). Bunları, moderatörlerin kötüye kullanım veya hile şikâyetlerini inceleyebilmesi için saklarız. Her moderatör sorgusu kayda geçer.",
         },
         {
           type: "p",
@@ -402,7 +402,7 @@ export const tr: PrivacyContent = {
               "30 gün, ardından arşivlenir",
             ],
             ["İletilen bildirimler, günlük ilerleme", "30 gün, ardından arşivlenir"],
-            ["Savaş sohbeti", "15 gün, ardından silinir"],
+            ["Savaş sohbeti", "30 gün, ardından silinir"],
             ["Savaş tekrarları", "7 gün, ardından arşivlenir"],
             ["Mağazada gezinme olayları", "3 gün, ardından silinir"],
           ],

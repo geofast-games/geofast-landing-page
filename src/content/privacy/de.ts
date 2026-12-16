@@ -60,7 +60,7 @@ export const de: PrivacyContent = {
             [
               "Chatnachrichten",
               "Um sie zuzustellen und Missbrauch zu moderieren",
-              "Schlacht-Chat 15 Tage, danach gelöscht; übriger Chat 90 Tage, danach archiviert",
+              "Schlacht-Chat 30 Tage, danach gelöscht; übriger Chat 90 Tage, danach archiviert",
             ],
             [
               "IP-Adresse, Gerätekennung, Telefonmodell",
@@ -93,7 +93,7 @@ export const de: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Der Chat ist nicht privat. Nachrichten werden bis zu 15 Tage (Schlacht-Chat) bzw. 90 Tage (übriger Chat) aufbewahrt, damit Moderatoren Meldungen prüfen können; jede Nachricht durchläuft einen automatischen Filter, und wenn wir die Funktion einschalten, werden Nachrichten zusätzlich vom Gemini-Dienst von Google eingestuft.",
+            "Der Chat ist nicht privat. Nachrichten werden bis zu 30 Tage (Schlacht-Chat) bzw. 90 Tage (übriger Chat) aufbewahrt, damit Moderatoren Meldungen prüfen können; jede Nachricht durchläuft einen automatischen Filter, und wenn wir die Funktion einschalten, werden Nachrichten zusätzlich vom Gemini-Dienst von Google eingestuft.",
             "Wir erfassen Ihre IP-Adresse und eine Gerätekennung, wenn Sie sich anmelden und wenn Sie spielen, um Betrug und das Teilen von Konten zu erkennen und Sperren durchzusetzen.",
             "Unsere Server stehen in Frankfurt am Main. Einige Anbieter, die wir nutzen (Google, Apple, Xsolla), verarbeiten Daten außerhalb der Europäischen Union.",
             "Einträge, die aus unserer Live-Datenbank ablaufen (Chat außer Schlacht-Chat, Partiedaten, Analysedaten und mehr), werden in Frankfurt archiviert statt vernichtet. Siehe „Wie lange wir Daten aufbewahren“.",
@@ -166,7 +166,7 @@ export const de: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Das Spiel hat einen Chat zwischen Spielern. Nachrichten werden an die anderen Spieler in diesem Chat zugestellt und auf unseren Servern gespeichert: Chat innerhalb einer Schlacht 15 Tage, danach wird er gelöscht; jeder andere Chat 90 Tage, danach wird er archiviert (siehe „Wie lange wir Daten aufbewahren“). Wir bewahren sie auf, damit Moderatoren Meldungen über Missbrauch oder Betrug untersuchen können. Jeder Zugriff eines Moderators wird protokolliert.",
+          text: "Das Spiel hat einen Chat zwischen Spielern. Nachrichten werden an die anderen Spieler in diesem Chat zugestellt und auf unseren Servern gespeichert: Chat innerhalb einer Schlacht 30 Tage, danach wird er gelöscht; jeder andere Chat 90 Tage, danach wird er archiviert (siehe „Wie lange wir Daten aufbewahren“). Wir bewahren sie auf, damit Moderatoren Meldungen über Missbrauch oder Betrug untersuchen können. Jeder Zugriff eines Moderators wird protokolliert.",
         },
         {
           type: "p",
@@ -394,7 +394,7 @@ export const de: PrivacyContent = {
               "30 Tage, danach archiviert",
             ],
             ["Zugestellte Benachrichtigungen, Tagesfortschritt", "30 Tage, danach archiviert"],
-            ["Schlacht-Chat", "15 Tage, danach gelöscht"],
+            ["Schlacht-Chat", "30 Tage, danach gelöscht"],
             ["Wiederholungen von Schlachten", "7 Tage, danach archiviert"],
             ["Ereignisse beim Stöbern im Shop", "3 Tage, danach gelöscht"],
           ],

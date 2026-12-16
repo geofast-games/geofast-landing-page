@@ -69,7 +69,7 @@ export const id: PrivacyContent = {
             [
               "Pesan obrolan",
               "Untuk menyampaikannya dan memoderasi penyalahgunaan",
-              "Obrolan pertempuran 15 hari, lalu dihapus; obrolan lainnya 90 hari, lalu diarsipkan",
+              "Obrolan pertempuran 30 hari, lalu dihapus; obrolan lainnya 90 hari, lalu diarsipkan",
             ],
             [
               "Alamat IP, pengenal perangkat, model ponsel",
@@ -102,7 +102,7 @@ export const id: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Obrolan tidak bersifat privat. Pesan disimpan hingga 15 hari (obrolan pertempuran) atau 90 hari (obrolan lainnya) agar moderator dapat meninjau laporan; setiap pesan melewati filter otomatis, dan ketika kami mengaktifkannya, pesan juga diklasifikasikan oleh layanan Gemini dari Google.",
+            "Obrolan tidak bersifat privat. Pesan disimpan hingga 30 hari (obrolan pertempuran) atau 90 hari (obrolan lainnya) agar moderator dapat meninjau laporan; setiap pesan melewati filter otomatis, dan ketika kami mengaktifkannya, pesan juga diklasifikasikan oleh layanan Gemini dari Google.",
             "Kami mencatat alamat IP Anda dan pengenal perangkat saat Anda login dan saat Anda bermain, untuk menangkap kecurangan dan berbagi akun serta membuat pemblokiran tetap berlaku.",
             "Server kami berada di Frankfurt, Jerman. Beberapa penyedia yang kami gunakan (Google, Apple, Xsolla) memproses data di luar Uni Eropa.",
             "Catatan yang kedaluwarsa dari basis data aktif kami (obrolan selain obrolan pertempuran, catatan pertandingan, analitik, dan lainnya) diarsipkan di Frankfurt, bukan dihancurkan. Lihat “Berapa lama kami menyimpan data”.",
@@ -175,7 +175,7 @@ export const id: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Gim ini memiliki obrolan antarpemain. Pesan disampaikan kepada pemain lain di obrolan tersebut dan disimpan di server kami: obrolan di dalam pertempuran selama 15 hari, setelah itu dihapus; semua obrolan lainnya selama 90 hari, setelah itu diarsipkan (lihat “Berapa lama kami menyimpan data”). Kami menyimpannya agar moderator dapat menyelidiki laporan penyalahgunaan atau kecurangan. Setiap pencarian oleh moderator dicatat.",
+          text: "Gim ini memiliki obrolan antarpemain. Pesan disampaikan kepada pemain lain di obrolan tersebut dan disimpan di server kami: obrolan di dalam pertempuran selama 30 hari, setelah itu dihapus; semua obrolan lainnya selama 90 hari, setelah itu diarsipkan (lihat “Berapa lama kami menyimpan data”). Kami menyimpannya agar moderator dapat menyelidiki laporan penyalahgunaan atau kecurangan. Setiap pencarian oleh moderator dicatat.",
         },
         {
           type: "p",
@@ -403,7 +403,7 @@ export const id: PrivacyContent = {
               "30 hari, lalu diarsipkan",
             ],
             ["Notifikasi yang telah disampaikan, kemajuan harian", "30 hari, lalu diarsipkan"],
-            ["Obrolan pertempuran", "15 hari, lalu dihapus"],
+            ["Obrolan pertempuran", "30 hari, lalu dihapus"],
             ["Tayangan ulang pertempuran", "7 hari, lalu diarsipkan"],
             ["Peristiwa penelusuran toko", "3 hari, lalu dihapus"],
           ],

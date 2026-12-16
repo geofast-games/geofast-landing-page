@@ -62,7 +62,7 @@ export const en: PrivacyContent = {
             [
               "Chat messages",
               "To deliver them and to moderate abuse",
-              "Battle chat 15 days, then deleted; other chat 90 days, then archived",
+              "Battle chat 30 days, then deleted; other chat 90 days, then archived",
             ],
             [
               "IP address, device identifier, phone model",
@@ -95,7 +95,7 @@ export const en: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Chat is not private. Messages are kept for up to 15 days (battle chat) or 90 days (other chat) so moderators can review reports, every message passes an automated filter, and when we switch it on, messages are also classified by Google's Gemini service.",
+            "Chat is not private. Messages are kept for up to 30 days (battle chat) or 90 days (other chat) so moderators can review reports, every message passes an automated filter, and when we switch it on, messages are also classified by Google's Gemini service.",
             "We record your IP address and a device identifier when you log in and when you play, to catch cheating and account sharing and to make bans stick.",
             "Our servers are in Frankfurt, Germany. A few providers we use (Google, Apple, Xsolla) process data outside the European Union.",
             "Records that expire from our live database (chat other than battle chat, match records, analytics and more) are archived in Frankfurt rather than destroyed. See how long we keep data.",
@@ -168,7 +168,7 @@ export const en: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "The game has chat between players. Messages are delivered to the other players in that chat and stored on our servers: chat inside a battle for 15 days, after which it is deleted; all other chat for 90 days, after which it is archived (see how long we keep data). We keep them so that moderators can investigate reports of abuse or cheating. Every moderator lookup is logged.",
+          text: "The game has chat between players. Messages are delivered to the other players in that chat and stored on our servers: chat inside a battle for 30 days, after which it is deleted; all other chat for 90 days, after which it is archived (see how long we keep data). We keep them so that moderators can investigate reports of abuse or cheating. Every moderator lookup is logged.",
         },
         {
           type: "p",
@@ -396,7 +396,7 @@ export const en: PrivacyContent = {
               "30 days, then archived",
             ],
             ["Delivered notifications, daily progress", "30 days, then archived"],
-            ["Battle chat", "15 days, then deleted"],
+            ["Battle chat", "30 days, then deleted"],
             ["Battle replays", "7 days, then archived"],
             ["Shop browsing events", "3 days, then deleted"],
           ],

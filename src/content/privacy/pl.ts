@@ -68,7 +68,7 @@ export const pl: PrivacyContent = {
             [
               "Wiadomości na czacie",
               "Aby je dostarczać i moderować nadużycia",
-              "Czat bitewny 15 dni, następnie usuwany; pozostały czat 90 dni, następnie archiwizowany",
+              "Czat bitewny 30 dni, następnie usuwany; pozostały czat 90 dni, następnie archiwizowany",
             ],
             [
               "Adres IP, identyfikator urządzenia, model telefonu",
@@ -101,7 +101,7 @@ export const pl: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Czat nie jest prywatny. Wiadomości są przechowywane do 15 dni (czat bitewny) lub 90 dni (pozostały czat), aby moderatorzy mogli rozpatrywać zgłoszenia; każda wiadomość przechodzi przez automatyczny filtr, a gdy włączymy tę funkcję, wiadomości będą dodatkowo klasyfikowane przez usługę Gemini firmy Google.",
+            "Czat nie jest prywatny. Wiadomości są przechowywane do 30 dni (czat bitewny) lub 90 dni (pozostały czat), aby moderatorzy mogli rozpatrywać zgłoszenia; każda wiadomość przechodzi przez automatyczny filtr, a gdy włączymy tę funkcję, wiadomości będą dodatkowo klasyfikowane przez usługę Gemini firmy Google.",
             "Gdy się logujesz i gdy grasz, zapisujemy Twój adres IP i identyfikator urządzenia, aby wykrywać oszustwa i współdzielenie kont oraz skutecznie egzekwować blokady.",
             "Nasze serwery znajdują się we Frankfurcie w Niemczech. Kilku dostawców, z których korzystamy (Google, Apple, Xsolla), przetwarza dane poza Unią Europejską.",
             "Wpisy, które wygasają w naszej bazie produkcyjnej (czat inny niż bitewny, zapisy meczów, dane analityczne i inne), są archiwizowane we Frankfurcie, a nie niszczone. Zobacz „Jak długo przechowujemy dane”.",
@@ -174,7 +174,7 @@ export const pl: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Gra ma czat między graczami. Wiadomości są dostarczane pozostałym graczom na danym czacie i przechowywane na naszych serwerach: czat w trakcie bitwy przez 15 dni, po czym jest usuwany; cały pozostały czat przez 90 dni, po czym jest archiwizowany (zobacz „Jak długo przechowujemy dane”). Przechowujemy je, aby moderatorzy mogli badać zgłoszenia nadużyć lub oszustw. Każde sprawdzenie przez moderatora jest rejestrowane.",
+          text: "Gra ma czat między graczami. Wiadomości są dostarczane pozostałym graczom na danym czacie i przechowywane na naszych serwerach: czat w trakcie bitwy przez 30 dni, po czym jest usuwany; cały pozostały czat przez 90 dni, po czym jest archiwizowany (zobacz „Jak długo przechowujemy dane”). Przechowujemy je, aby moderatorzy mogli badać zgłoszenia nadużyć lub oszustw. Każde sprawdzenie przez moderatora jest rejestrowane.",
         },
         {
           type: "p",
@@ -402,7 +402,7 @@ export const pl: PrivacyContent = {
               "30 dni, następnie archiwizowane",
             ],
             ["Dostarczone powiadomienia, postępy dzienne", "30 dni, następnie archiwizowane"],
-            ["Czat bitewny", "15 dni, następnie usuwany"],
+            ["Czat bitewny", "30 dni, następnie usuwany"],
             ["Powtórzenia bitew", "7 dni, następnie archiwizowane"],
             ["Zdarzenia przeglądania sklepu", "3 dni, następnie usuwane"],
           ],
