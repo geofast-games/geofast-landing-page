@@ -20,7 +20,7 @@ export const fi: PrivacyContent = {
     "Mitä tietoja Geofast: Battle of Nations kerää, miten niitä käytetään, kenelle niitä luovutetaan ja miten pyydät niiden poistamista.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Tietosuojakäytäntö",
-  lastUpdated: "Päivitetty viimeksi: 11. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 17. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   legalBasisLabel: "Oikeusperuste:",
@@ -82,6 +82,11 @@ export const fi: PrivacyContent = {
               "Kunnes poistat tilisi",
             ],
             [
+              "Sisällöntuottajaohjelma, jos liityt siihen: liittämäsi sosiaalisen median tilit, niiden julkiset videot ja katselukerrat, palkintopyyntösi ja viestisi henkilökunnallemme",
+              "Sen tarkistamiseen, että tilit ovat sinun, videoidesi katselukertojen laskemiseen, palkintopyyntöjesi käsittelyyn ja sinulle vastaamiseen",
+              "Kunnes poistat tilisi",
+            ],
+            [
               "Push-ilmoitusten tunniste (token)",
               "Ilmoitusten lähettämiseen, jotka voit kytkeä pois",
               "Kunnes tunniste lakkaa toimimasta (esimerkiksi pelin poistamisen jälkeen) tai poistat tilisi",
@@ -104,7 +109,7 @@ export const fi: PrivacyContent = {
           items: [
             "Chat ei ole yksityinen. Viestit säilytetään enintään 30 päivää (taistelu-chat) tai 90 päivää (muu chat), jotta moderaattorit voivat käsitellä ilmoituksia; jokainen viesti kulkee automaattisen suodattimen läpi, ja kun otamme toiminnon käyttöön, viestit luokittelee lisäksi Googlen Gemini-palvelu.",
             "Tallennamme IP-osoitteesi ja laitetunnisteen, kun kirjaudut sisään ja kun pelaat, huijaamisen ja tilien jakamisen havaitsemiseksi ja porttikieltojen pitämiseksi voimassa.",
-            "Palvelimemme sijaitsevat Frankfurtissa, Saksassa. Muutama käyttämämme palveluntarjoaja (Google, Apple, Xsolla) käsittelee tietoja Euroopan unionin ulkopuolella.",
+            "Palvelimemme sijaitsevat Frankfurtissa, Saksassa. Muutama käyttämämme palveluntarjoaja (Google, Apple, Xsolla, Discord, ScrapeCreators) käsittelee tietoja Euroopan unionin ulkopuolella.",
             "Tietueet, jotka vanhenevat aktiivisesta tietokannastamme (muu chat kuin taistelu-chat, ottelutietueet, analytiikka ja muut), arkistoidaan Frankfurtissa sen sijaan, että ne tuhottaisiin. Katso ”Kuinka pitkään säilytämme tietoja”.",
           ],
         },
@@ -293,6 +298,32 @@ export const fi: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Sisällöntuottajaohjelma",
+      blocks: [
+        {
+          type: "p",
+          text: "Sisällöntuottajaohjelma on vapaaehtoinen. Jos liityt siihen pelin Creator Hubissa, tallennamme tiedon liittymisestäsi ja liittämäsi sosiaalisen median tilit: alustan (TikTok, YouTube, Instagram, Facebook tai muu), tilin nimen ja sen linkin. Tarkistaaksemme, että tili on sinun, luemme sen julkisen esittelytekstin (bion) ja etsimme siitä Pelaajakoodiasi. Säilytämme lukemamme bion tekstin vain, jos koodia ei ole siinä, jotta sinä ja henkilökuntamme näette, mitä luettiin. Vahvistettu tili pysyy varattuna pelitilillesi myös sen jälkeen, kun poistat sen, jotta kukaan muu pelaaja ei voi käyttää sitä.",
+        },
+        {
+          type: "p",
+          text: "Vahvistetuilta tileiltäsi luemme julkisen videoluettelon ja tallennamme jokaisesta 24. tammikuuta 2026 alkaen julkaistusta videosta sen tunnisteen, linkin, päivämäärän ja julkisen katselukertojen määrän sekä sen, mainitaanko kuvauksessa peli tai onko siinä #geofast. Luemme vain julkista tietoa emmekä koskaan pyydä sosiaalisen median tiliesi kirjautumistietoja. Lukeminen tapahtuu alustojen julkisten sivujen, YouTuben API-palvelujen (sovelletaan Googlen [tietosuojakäytäntöä](https://policies.google.com/privacy)) ja lukupalvelu ScrapeCreatorsin kautta; viimeksi mainittu saa luettavan tilin nimen tai linkin.",
+        },
+        {
+          type: "p",
+          text: "Kun pyydät palkintoa, henkilökuntamme näkee käyttäjänimesi, vahvistetut tilisi, lasketut katselukerrat ja jo saamasi palkinnot ja tekee päätöksen. Voit myös kirjoittaa henkilökunnallemme Creator Hubista. Viestisi kulkevat saman automaattisen suodattimen läpi kuin chat, ja viestisi sekä henkilökuntamme vastaukset kääntää automaattinen palvelu (Googlen Gemini), joka saa niiden tekstin. Pyynnöt ja viestit saapuvat henkilökunnallemme Discord-palvelimemme yksityiselle kanavalle [Discordin tietosuojakäytännön](https://discord.com/privacy) mukaisesti.",
+        },
+        {
+          type: "p",
+          text: "Muut pelaajat voivat nähdä profiilissasi sisällöntuottajamerkkisi ja sen yhteydessä vahvistetut tilisi ja lasketut katselukertasi; Creator Hubin kytkin piilottaa tilit ja katselukerrat. Säilytämme sisällöntuottajaohjelman tiedot, kunnes poistat tilisi.",
+        },
+        {
+          type: "basis",
+          text: "kanssasi tehdyn sopimuksen täyttäminen (sen ohjelman toteuttaminen, johon päätit liittyä) ja oikeutettu etumme estää ohjelman palkintojen väärinkäyttö.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Tuki ja yhteisö",
       blocks: [
@@ -335,7 +366,7 @@ export const fi: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Käyttäjänimien ja, kun toiminto on käytössä, chat-viestien luokittelu",
+              "Käyttäjänimien ja, kun toiminto on käytössä, chat-viestien luokittelu; sinun ja henkilökuntamme välisten viestien kääntäminen sisällöntuottajaohjelmassa",
               "Maailmanlaajuisesti: Google ei sitoudu tämän API:n osalta mihinkään alueeseen",
             ],
             ["Google AdMob", "Palkintomainokset, jotka päätät katsoa", "Yhdysvallat"],
@@ -352,6 +383,16 @@ export const fi: PrivacyContent = {
               "Xsolla",
               "Geofastin verkkokaupan myyjä ja maksujen käsittelijä itsenäisenä rekisterinpitäjänä; saa siellä syötettyyn Pelaajakoodiin liittyvän käyttäjänimen",
               "Yhdysvallat ja muut maat, oman käytäntönsä mukaisesti",
+            ],
+            [
+              "Discord",
+              "Henkilökunnan yksityinen kanava, jolla sisällöntuottajaohjelman pyynnöt ja viestit käsitellään",
+              "Yhdysvallat ja muut maat, oman käytäntönsä mukaisesti",
+            ],
+            [
+              "ScrapeCreators",
+              "Sisällöntuottajaohjelmassa liitettyjen sosiaalisen median tilien julkisen bion ja videoluettelon lukeminen; saa tilin nimen tai linkin",
+              "Yhdysvallat",
             ],
           ],
         },
@@ -380,6 +421,10 @@ export const fi: PrivacyContent = {
           head: ["Tiedot", "Säilytysaika"],
           rows: [
             ["Tili, edistyminen, varasto, kaverit, ostovahvistukset, verkkokaupan tilaukset", "Kunnes poistat tilisi"],
+            [
+              "Sisällöntuottajaohjelma: liitetyt sosiaalisen median tilit, videot ja katselukerrat, palkintopyynnöt, viestit",
+              "Kunnes poistat tilisi",
+            ],
             [
               "Chat-rikkomusten ja mykistysten historia, salaisesta yhteistyöstä annettujen rangaistusten historia",
               "Tilin koko elinkaari (mykistykset itsessään ovat tilapäisiä)",

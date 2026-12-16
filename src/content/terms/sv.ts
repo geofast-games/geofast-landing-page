@@ -21,7 +21,7 @@ export const sv: TermsContent = {
     "Reglerna för att spela Geofast: Battle of Nations: konton, uppförande, moderering och överklaganden, köp, Battle Pass och webbutiken, ändringar och dina rättigheter.",
   gameName: "Geofast: Battle of Nations",
   docName: "Användarvillkor",
-  lastUpdated: "Senast uppdaterad: 11 december 2026",
+  lastUpdated: "Senast uppdaterad: 17 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   contact: {
@@ -316,7 +316,11 @@ export const sv: TermsContent = {
         },
         {
           type: "p",
-          text: "Vårt program för innehållsskapare belönar spelare som publicerar videor om spelet när deras innehåll når vissa visningsmilstolpar. Milstolparna, belöningarna och behörighetsreglerna publiceras i spelet och kan ändras. Belöningar verifieras och beviljas av oss manuellt, och vid tveksamhet avgör vi. Belöningar som begärs med förfalskade visningar, eller med innehåll som bryter mot dessa villkor, nekas eller tas bort.",
+          text: "Vårt program för innehållsskapare belönar spelare som publicerar videor om spelet: en gång för den första videon och därefter varje gång visningarna av deras videor når en milstolpe. Det sköts i spelet, i Creator Hub, där milstolparna, belöningarna och reglerna visas; de kan ändras. För att delta kopplar du dina konton på sociala medier där och visar att vart och ett är ditt genom att lägga en text med din Spelarkod i kontots offentliga bio. Ett konto på sociala medier kan bara kopplas till ett enda spelkonto. Videor räknas när de är offentliga, handlar om spelet och har #geofast i beskrivningen; spelet läser själv av deras offentliga visningssiffror.",
+        },
+        {
+          type: "p",
+          text: "Du begär varje belöning i Creator Hub. En medlem av vår personal granskar varje begäran, och vid tveksamhet avgör vi. Varje belöning ges en gång; en begäran som vi avslår kan göras igen senare. Följ reglerna på varje plattform där du publicerar. Belöningar som begärs med förfalskade visningar, eller med innehåll som bryter mot dessa villkor, nekas eller tas bort.",
         },
       ],
     },

@@ -15,7 +15,7 @@ export const en: TermsContent = {
     "The rules for playing Geofast: Battle of Nations: accounts, conduct, moderation and appeals, purchases, the Battle Pass and the web shop, changes, and your rights.",
   gameName: "Geofast: Battle of Nations",
   docName: "Terms of Service",
-  lastUpdated: "Last updated: December 11, 2026",
+  lastUpdated: "Last updated: December 17, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   contact: {
@@ -310,7 +310,11 @@ export const en: TermsContent = {
         },
         {
           type: "p",
-          text: "Our creator program rewards players who publish videos about the game once their content reaches view milestones. The milestones, rewards and eligibility rules are published in the game and can change. Rewards are verified and granted by us by hand, and we decide in case of doubt. Rewards claimed with faked views, or with content that breaks these Terms, are refused or removed.",
+          text: "Our creator program rewards players who publish videos about the game: once for a first video, then each time the views of their videos reach a milestone. It runs in the game, in the Creator Hub, where the milestones, rewards and rules are shown; they can change. To take part, you link your social media accounts there and show that each one is yours by placing a text with your Player Code in its public bio. A social media account can be linked to one game account only. Videos count when they are public, are about the game and carry #geofast in their description; the game reads their public view counts itself.",
+        },
+        {
+          type: "p",
+          text: "You ask for each reward in the Creator Hub. A member of our staff reviews every request, and we decide in case of doubt. Each reward is given once; a request we decline can be made again later. Follow the rules of every platform you publish on. Rewards claimed with faked views, or with content that breaks these Terms, are refused or removed.",
         },
       ],
     },

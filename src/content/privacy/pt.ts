@@ -20,7 +20,7 @@ export const pt: PrivacyContent = {
     "Quais dados o Geofast: Battle of Nations coleta, como são usados, com quem são compartilhados e como solicitar a exclusão.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Política de Privacidade",
-  lastUpdated: "Última atualização: 11 de dezembro de 2026",
+  lastUpdated: "Última atualização: 17 de dezembro de 2026",
   sectionsLabel: "Seções",
   languageLabel: "Idioma",
   legalBasisLabel: "Base legal:",
@@ -82,6 +82,11 @@ export const pt: PrivacyContent = {
               "Até você excluir sua conta",
             ],
             [
+              "Programa de criadores, se você participar: as contas de redes sociais que você vincula, seus vídeos públicos e contagens de visualizações, suas solicitações de recompensa e suas mensagens para nossa equipe",
+              "Para verificar que as contas são suas, contar as visualizações dos seus vídeos, tratar suas solicitações de recompensa e responder a você",
+              "Até você excluir sua conta",
+            ],
+            [
               "Token de notificações push",
               "Para enviar notificações que você pode desativar",
               "Até o token deixar de funcionar (por exemplo, após a desinstalação) ou até você excluir sua conta",
@@ -104,7 +109,7 @@ export const pt: PrivacyContent = {
           items: [
             "O chat não é privado. As mensagens ficam guardadas por até 30 dias (chat de batalha) ou 90 dias (demais chats) para que os moderadores possam analisar denúncias; toda mensagem passa por um filtro automático e, quando ativarmos esse recurso, as mensagens também serão classificadas pelo serviço Gemini do Google.",
             "Registramos seu endereço IP e um identificador do dispositivo quando você faz login e quando joga, para detectar trapaças e compartilhamento de contas e fazer os banimentos valerem.",
-            "Nossos servidores ficam em Frankfurt, na Alemanha. Alguns fornecedores que usamos (Google, Apple, Xsolla) tratam dados fora da União Europeia.",
+            "Nossos servidores ficam em Frankfurt, na Alemanha. Alguns fornecedores que usamos (Google, Apple, Xsolla, Discord, ScrapeCreators) tratam dados fora da União Europeia.",
             "Registros que expiram do nosso banco de dados ativo (chats além do chat de batalha, registros de partida, dados de análise e outros) são arquivados em Frankfurt em vez de destruídos. Veja “Por quanto tempo guardamos os dados”.",
           ],
         },
@@ -293,6 +298,32 @@ export const pt: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Programa de criadores",
+      blocks: [
+        {
+          type: "p",
+          text: "O programa de criadores é opcional. Se você entrar nele no Creator Hub do jogo, armazenamos que você entrou e as contas de redes sociais que você vincula: a plataforma (TikTok, YouTube, Instagram, Facebook ou outra), o nome da conta e o link dela. Para verificar que uma conta é sua, lemos a bio pública dela e procuramos nela seu Código do Jogador. Só guardamos o texto da bio que lemos se o código não estiver nele, para que você e nossa equipe possam ver o que foi lido. Uma conta verificada fica reservada para sua conta do jogo, mesmo depois que você a remove, para que nenhum outro jogador possa usá-la.",
+        },
+        {
+          type: "p",
+          text: "Para suas contas verificadas, lemos a lista pública de vídeos e armazenamos, para cada vídeo publicado desde 24 de janeiro de 2026, seu identificador, link, data, contagem pública de visualizações e se a descrição menciona o jogo ou traz #geofast. Lemos apenas o que é público e nunca pedimos os dados de login das suas contas de redes sociais. As leituras passam pelas páginas públicas das plataformas, pelos serviços de API do YouTube (aplica-se a [política de privacidade](https://policies.google.com/privacy) do Google) e por um serviço de leitura, o ScrapeCreators, que recebe o nome ou o link da conta a ser lida.",
+        },
+        {
+          type: "p",
+          text: "Quando você solicita uma recompensa, nossa equipe vê seu nome de usuário, suas contas verificadas, as visualizações contadas e as recompensas que você já recebeu, e decide. Você também pode escrever para nossa equipe pelo Creator Hub. Suas mensagens passam pelo mesmo filtro automático do chat, e suas mensagens e as respostas da nossa equipe são traduzidas por um serviço automatizado (Gemini, do Google), que recebe o texto delas. As solicitações e as mensagens chegam à nossa equipe em um canal privado do nosso servidor do Discord, sob a [política de privacidade do Discord](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Outros jogadores podem ver no seu perfil seu emblema de criador e, com ele, suas contas verificadas e visualizações contadas; uma chave no Creator Hub oculta as contas e as visualizações. Mantemos os dados do programa de criadores até você excluir sua conta.",
+        },
+        {
+          type: "basis",
+          text: "execução do nosso contrato com você (operar o programa do qual você escolheu participar) e nosso legítimo interesse em evitar o abuso de suas recompensas.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Suporte e comunidade",
       blocks: [
@@ -335,7 +366,7 @@ export const pt: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Classificação de nomes de usuário e, quando ativada, de mensagens de chat",
+              "Classificação de nomes de usuário e, quando ativada, de mensagens de chat; tradução das mensagens entre você e nossa equipe no programa de criadores",
               "Mundo todo: o Google não se compromete com uma região para essa API",
             ],
             ["Google AdMob", "Anúncios recompensados que você escolhe assistir", "Estados Unidos"],
@@ -352,6 +383,16 @@ export const pt: PrivacyContent = {
               "Xsolla",
               "Vendedora e processadora de pagamentos da loja web da Geofast, como controladora independente; recebe o nome de usuário correspondente a um Código do Jogador informado lá",
               "Estados Unidos e outros países, sob a própria política",
+            ],
+            [
+              "Discord",
+              "Canal privado da equipe onde são tratadas as solicitações e as mensagens do programa de criadores",
+              "Estados Unidos e outros países, sob a própria política",
+            ],
+            [
+              "ScrapeCreators",
+              "Leitura da bio pública e da lista de vídeos das contas de redes sociais vinculadas no programa de criadores; recebe o nome ou o link da conta",
+              "Estados Unidos",
             ],
           ],
         },
@@ -380,6 +421,10 @@ export const pt: PrivacyContent = {
           head: ["Dados", "Guardados por"],
           rows: [
             ["Conta, progresso, inventário, amigos, confirmações de compra, pedidos da loja web", "Até você excluir sua conta"],
+            [
+              "Programa de criadores: contas de redes sociais vinculadas, vídeos e contagens de visualizações, solicitações de recompensa, mensagens",
+              "Até você excluir sua conta",
+            ],
             [
               "Histórico de violações e silenciamentos no chat, histórico de penalidades por conluio",
               "Toda a vida da conta (os silenciamentos em si são temporários)",

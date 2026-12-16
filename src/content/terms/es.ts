@@ -23,7 +23,7 @@ export const es: TermsContent = {
     "Las reglas para jugar a Geofast: Battle of Nations: cuentas, conducta, moderación y reclamaciones, compras, Pase de Batalla y tienda web, cambios y tus derechos.",
   gameName: "Geofast: Battle of Nations",
   docName: "Condiciones del servicio",
-  lastUpdated: "Última actualización: 11 de diciembre de 2026",
+  lastUpdated: "Última actualización: 17 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   contact: {
@@ -318,7 +318,11 @@ export const es: TermsContent = {
         },
         {
           type: "p",
-          text: "Nuestro programa de creadores recompensa a los jugadores que publican vídeos sobre el juego cuando su contenido alcanza ciertos hitos de visualizaciones. Los hitos, las recompensas y los requisitos se publican en el juego y pueden cambiar. Las recompensas las verificamos y concedemos manualmente, y en caso de duda decidimos nosotros. Las recompensas reclamadas con visualizaciones falsas, o con contenido que incumpla estas condiciones, se rechazan o se retiran.",
+          text: "Nuestro programa de creadores recompensa a los jugadores que publican vídeos sobre el juego: una vez por el primer vídeo y, después, cada vez que las visualizaciones de sus vídeos alcanzan un hito. Funciona dentro del juego, en el Creator Hub, donde se muestran los hitos, las recompensas y las reglas; pueden cambiar. Para participar, vinculas allí tus cuentas de redes sociales y demuestras que cada una es tuya poniendo un texto con tu Código de Jugador en su biografía pública. Una cuenta de red social solo puede vincularse a una cuenta del juego. Los vídeos cuentan cuando son públicos, tratan sobre el juego y llevan #geofast en su descripción; el juego lee por sí mismo sus recuentos públicos de visualizaciones.",
+        },
+        {
+          type: "p",
+          text: "Solicitas cada recompensa en el Creator Hub. Un miembro de nuestro equipo revisa cada solicitud, y en caso de duda decidimos nosotros. Cada recompensa se concede una sola vez; una solicitud que rechacemos puede volver a presentarse más adelante. Respeta las normas de cada plataforma en la que publiques. Las recompensas reclamadas con visualizaciones falsas, o con contenido que incumpla estas condiciones, se rechazan o se retiran.",
         },
       ],
     },

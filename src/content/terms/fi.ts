@@ -23,7 +23,7 @@ export const fi: TermsContent = {
     "Säännöt Geofast: Battle of Nations -pelin pelaamiseen: tilit, käytös, moderointi ja valitukset, ostokset, Taistelupassi ja verkkokauppa, muutokset ja oikeutesi.",
   gameName: "Geofast: Battle of Nations",
   docName: "Käyttöehdot",
-  lastUpdated: "Päivitetty viimeksi: 11. joulukuuta 2026",
+  lastUpdated: "Päivitetty viimeksi: 17. joulukuuta 2026",
   sectionsLabel: "Osiot",
   languageLabel: "Kieli",
   contact: {
@@ -318,7 +318,11 @@ export const fi: TermsContent = {
         },
         {
           type: "p",
-          text: "Sisällöntuottajaohjelmamme palkitsee pelaajia, jotka julkaisevat videoita pelistä, kun heidän sisältönsä saavuttaa katselukertojen rajapyykkejä. Rajapyykit, palkinnot ja osallistumisehdot julkaistaan pelissä, ja ne voivat muuttua. Palkinnot tarkistamme ja myönnämme käsin, ja epäselvissä tapauksissa päätämme me. Palkinnot, joita haetaan väärennetyillä katselukerroilla tai näitä ehtoja rikkovalla sisällöllä, evätään tai poistetaan.",
+          text: "Sisällöntuottajaohjelmamme palkitsee pelaajia, jotka julkaisevat videoita pelistä: kerran ensimmäisestä videosta ja sen jälkeen aina, kun heidän videoidensa katselukerrat saavuttavat rajapyykin. Ohjelma toimii pelissä, Creator Hubissa, jossa rajapyykit, palkinnot ja säännöt näytetään; ne voivat muuttua. Osallistuaksesi liität siellä sosiaalisen median tilisi ja osoitat, että kukin niistä on sinun, lisäämällä tilin julkiseen esittelytekstiin (bioon) tekstin, jossa on Pelaajakoodisi. Sosiaalisen median tilin voi liittää vain yhteen pelitiliin. Videot lasketaan mukaan, kun ne ovat julkisia, käsittelevät peliä ja niiden kuvauksessa on #geofast; peli lukee niiden julkiset katselukerrat itse.",
+        },
+        {
+          type: "p",
+          text: "Pyydät jokaista palkintoa Creator Hubissa. Henkilökuntamme jäsen tarkistaa jokaisen pyynnön, ja epäselvissä tapauksissa päätämme me. Jokainen palkinto myönnetään kerran; hylkäämämme pyynnön voi tehdä myöhemmin uudelleen. Noudata jokaisen sellaisen alustan sääntöjä, jolla julkaiset. Palkinnot, joita haetaan väärennetyillä katselukerroilla tai näitä ehtoja rikkovalla sisällöllä, evätään tai poistetaan.",
         },
       ],
     },
