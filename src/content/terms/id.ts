@@ -21,7 +21,7 @@ export const id: TermsContent = {
     "Aturan bermain Geofast: Battle of Nations: akun, perilaku, moderasi dan banding, pembelian, Battle Pass, dan toko web, perubahan, serta hak Anda.",
   gameName: "Geofast: Battle of Nations",
   docName: "Ketentuan Layanan",
-  lastUpdated: "Terakhir diperbarui: 10 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 16 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   contact: {
@@ -100,7 +100,7 @@ export const id: TermsContent = {
         },
         {
           type: "p",
-          text: "Kami tidak menghapus akun yang tidak aktif. Anda dapat menghapus akun Anda kapan saja di dalam gim, dari profil Anda, atau melalui [halaman penghapusan data](/datadeletion) kami. Penghapusan bersifat permanen dan mencakup kemajuan, mata uang virtual, dan item Anda.",
+          text: "Kami tidak menghapus akun yang tidak aktif. Anda dapat menghapus akun Anda kapan saja di dalam gim, dari profil Anda, atau melalui [halaman penghapusan data](/datadeletion) kami. Akun yang Anda hapus di dalam gim akan dihapus 14 hari setelah Anda memintanya; dengan masuk ke akun tersebut sebelum itu, Anda dapat mempertahankannya. Penghapusan bersifat permanen dan mencakup kemajuan, mata uang virtual, dan item Anda.",
         },
       ],
     },
@@ -316,7 +316,11 @@ export const id: TermsContent = {
         },
         {
           type: "p",
-          text: "Program kreator konten kami memberi hadiah kepada pemain yang memublikasikan video tentang gim setelah konten mereka mencapai tonggak jumlah tayangan. Tonggak, hadiah, dan syarat kelayakan dipublikasikan di dalam gim dan dapat berubah. Hadiah diverifikasi dan diberikan oleh kami secara manual, dan kami memutuskan jika ada keraguan. Hadiah yang diklaim dengan jumlah tayangan palsu, atau dengan konten yang melanggar Ketentuan ini, ditolak atau dihapus.",
+          text: "Program kreator konten kami memberi hadiah kepada pemain yang memublikasikan video tentang gim: sekali untuk video pertama, lalu setiap kali jumlah tayangan video mereka mencapai sebuah tonggak. Program ini berjalan di dalam gim, di Creator Hub, tempat tonggak, hadiah, dan aturannya ditampilkan; semuanya dapat berubah. Untuk ikut serta, Anda menautkan akun media sosial Anda di sana dan menunjukkan bahwa setiap akun adalah milik Anda dengan menaruh teks berisi Kode Pemain Anda di bio publik akun tersebut. Satu akun media sosial hanya dapat ditautkan ke satu akun gim. Video dihitung jika bersifat publik, membahas gim, dan memuat #geofast dalam deskripsinya; gim membaca sendiri jumlah tayangan publiknya.",
+        },
+        {
+          type: "p",
+          text: "Anda meminta setiap hadiah di Creator Hub. Seorang anggota staf kami meninjau setiap permintaan, dan kami memutuskan jika ada keraguan. Setiap hadiah diberikan satu kali; permintaan yang kami tolak dapat diajukan lagi di kemudian hari. Patuhi aturan setiap platform tempat Anda memublikasikan. Hadiah yang diklaim dengan jumlah tayangan palsu, atau dengan konten yang melanggar Ketentuan ini, ditolak atau dihapus.",
         },
       ],
     },

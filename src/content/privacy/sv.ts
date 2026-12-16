@@ -20,7 +20,7 @@ export const sv: PrivacyContent = {
     "Vilka uppgifter Geofast: Battle of Nations samlar in, hur de används, vem de delas med och hur du begär radering.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Integritetspolicy",
-  lastUpdated: "Senast uppdaterad: 9 december 2026",
+  lastUpdated: "Senast uppdaterad: 16 december 2026",
   sectionsLabel: "Avsnitt",
   languageLabel: "Språk",
   legalBasisLabel: "Rättslig grund:",
@@ -69,7 +69,7 @@ export const sv: PrivacyContent = {
             [
               "Chattmeddelanden",
               "För att leverera dem och moderera missbruk",
-              "Stridschatt 15 dagar, därefter raderad; övrig chatt 90 dagar, därefter arkiverad",
+              "Stridschatt 30 dagar, därefter raderad; övrig chatt 90 dagar, därefter arkiverad",
             ],
             [
               "IP-adress, enhetsidentifierare, telefonmodell",
@@ -79,6 +79,11 @@ export const sv: PrivacyContent = {
             [
               "Beställningar i webbutiken: Spelarkod, vad som köptes, pris, valuta, land, återbetalningsstatus",
               "För att leverera köp som gjorts i webbutiken och hjälpa till med support",
+              "Tills du raderar ditt konto",
+            ],
+            [
+              "Programmet för innehållsskapare, om du går med: de konton på sociala medier som du kopplar, deras offentliga videor och visningssiffror, dina belöningsförfrågningar och dina meddelanden till vår personal",
+              "För att kontrollera att kontona är dina, räkna visningarna av dina videor, hantera dina belöningsförfrågningar och svara dig",
               "Tills du raderar ditt konto",
             ],
             [
@@ -102,9 +107,9 @@ export const sv: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Chatten är inte privat. Meddelanden sparas i upp till 15 dagar (stridschatt) eller 90 dagar (övrig chatt) så att moderatorer kan granska anmälningar; varje meddelande passerar ett automatiskt filter, och när vi slår på funktionen klassificeras meddelanden även av Googles tjänst Gemini.",
+            "Chatten är inte privat. Meddelanden sparas i upp till 30 dagar (stridschatt) eller 90 dagar (övrig chatt) så att moderatorer kan granska anmälningar; varje meddelande passerar ett automatiskt filter, och när vi slår på funktionen klassificeras meddelanden även av Googles tjänst Gemini.",
             "Vi registrerar din IP-adress och en enhetsidentifierare när du loggar in och när du spelar, för att upptäcka fusk och kontodelning och få avstängningar att hålla.",
-            "Våra servrar står i Frankfurt, Tyskland. Några leverantörer vi använder (Google, Apple, Xsolla) behandlar uppgifter utanför Europeiska unionen.",
+            "Våra servrar står i Frankfurt, Tyskland. Några leverantörer vi använder (Google, Apple, Xsolla, Discord, ScrapeCreators) behandlar uppgifter utanför Europeiska unionen.",
             "Poster som löper ut ur vår aktiva databas (annan chatt än stridschatt, matchposter, analysdata med mera) arkiveras i Frankfurt i stället för att förstöras. Se ”Hur länge vi sparar uppgifter”.",
           ],
         },
@@ -175,7 +180,7 @@ export const sv: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Spelet har chatt mellan spelare. Meddelanden levereras till de andra spelarna i den chatten och lagras på våra servrar: chatt inne i en strid i 15 dagar, varefter den raderas; all annan chatt i 90 dagar, varefter den arkiveras (se ”Hur länge vi sparar uppgifter”). Vi sparar dem så att moderatorer kan utreda anmälningar om missbruk eller fusk. Varje uppslag som en moderator gör loggas.",
+          text: "Spelet har chatt mellan spelare. Meddelanden levereras till de andra spelarna i den chatten och lagras på våra servrar: chatt inne i en strid i 30 dagar, varefter den raderas; all annan chatt i 90 dagar, varefter den arkiveras (se ”Hur länge vi sparar uppgifter”). Vi sparar dem så att moderatorer kan utreda anmälningar om missbruk eller fusk. Varje uppslag som en moderator gör loggas.",
         },
         {
           type: "p",
@@ -293,6 +298,32 @@ export const sv: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Programmet för innehållsskapare",
+      blocks: [
+        {
+          type: "p",
+          text: "Programmet för innehållsskapare är frivilligt. Om du går med i det i spelets Creator Hub sparar vi att du har gått med och de konton på sociala medier som du kopplar: plattformen (TikTok, YouTube, Instagram, Facebook eller en annan), kontots namn och dess länk. För att kontrollera att ett konto är ditt läser vi dess offentliga bio och letar efter din Spelarkod i den. Vi sparar den lästa biotexten bara om koden inte finns i den, så att du och vår personal kan se vad som lästes. Ett verifierat konto förblir reserverat för ditt spelkonto, även efter att du har tagit bort det, så att ingen annan spelare kan använda det.",
+        },
+        {
+          type: "p",
+          text: "För dina verifierade konton läser vi den offentliga listan över videor och sparar, för varje video som publicerats sedan den 24 januari 2026, dess identifierare, länk, datum och offentliga visningssiffra samt om beskrivningen nämner spelet eller innehåller #geofast. Vi läser bara det som är offentligt och ber aldrig om inloggningsuppgifterna till dina konton på sociala medier. Läsningarna görs via plattformarnas offentliga sidor, YouTubes API-tjänster (Googles [integritetspolicy](https://policies.google.com/privacy) gäller) och en lästjänst, ScrapeCreators, som tar emot namnet på eller länken till det konto som ska läsas.",
+        },
+        {
+          type: "p",
+          text: "När du begär en belöning ser vår personal ditt användarnamn, dina verifierade konton, de räknade visningarna och de belöningar du redan har fått, och fattar beslutet. Du kan också skriva till vår personal från Creator Hub. Dina meddelanden passerar samma automatiska filter som chatten, och dina meddelanden och vår personals svar översätts av en automatiserad tjänst (Googles Gemini), som tar emot deras text. Förfrågningar och meddelanden når vår personal i en privat kanal på vår Discord-server, enligt [Discords integritetspolicy](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Andra spelare kan se ditt skaparmärke på din profil och tillsammans med det dina verifierade konton och räknade visningar; ett reglage i Creator Hub döljer kontona och visningarna. Vi sparar uppgifterna i programmet för innehållsskapare tills du raderar ditt konto.",
+        },
+        {
+          type: "basis",
+          text: "fullgörande av vårt avtal med dig (att driva det program du har valt att gå med i) och vårt berättigade intresse av att förhindra missbruk av dess belöningar.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Support och community",
       blocks: [
@@ -335,7 +366,7 @@ export const sv: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Klassificering av användarnamn och, när funktionen är påslagen, chattmeddelanden",
+              "Klassificering av användarnamn och, när funktionen är påslagen, chattmeddelanden; översättning av meddelanden mellan dig och vår personal i programmet för innehållsskapare",
               "Hela världen: Google förbinder sig inte till någon region för detta API",
             ],
             ["Google AdMob", "Belöningsannonser som du väljer att titta på", "USA"],
@@ -352,6 +383,16 @@ export const sv: PrivacyContent = {
               "Xsolla",
               "Säljare och betalningsförmedlare för Geofasts webbutik, som självständigt personuppgiftsansvarig; tar emot användarnamnet för en Spelarkod som anges där",
               "USA och andra länder, enligt sin egen policy",
+            ],
+            [
+              "Discord",
+              "Privat personalkanal där förfrågningar och meddelanden i programmet för innehållsskapare hanteras",
+              "USA och andra länder, enligt sin egen policy",
+            ],
+            [
+              "ScrapeCreators",
+              "Läsning av den offentliga bion och videolistan för konton på sociala medier som kopplats i programmet för innehållsskapare; tar emot kontots namn eller länk",
+              "USA",
             ],
           ],
         },
@@ -381,6 +422,10 @@ export const sv: PrivacyContent = {
           rows: [
             ["Konto, framsteg, förråd, vänner, köpbekräftelser, beställningar i webbutiken", "Tills du raderar ditt konto"],
             [
+              "Programmet för innehållsskapare: kopplade konton på sociala medier, videor och visningssiffror, belöningsförfrågningar, meddelanden",
+              "Tills du raderar ditt konto",
+            ],
+            [
               "Historik över chattöverträdelser och chattspärrar, historik över påföljder för maskopi",
               "Kontots hela livstid (chattspärrarna i sig är tillfälliga)",
             ],
@@ -395,11 +440,15 @@ export const sv: PrivacyContent = {
             ["Inloggningsposter med IP-adress, enhetsidentifierare och telefonmodell", "90 dagar, därefter raderade"],
             ["Poster om skapade konton med enhetsidentifierare", "Ett år, därefter raderade"],
             [
+              "En begäran om att radera ditt konto, med dess datum",
+              "Tills kontot raderas 14 dagar senare, eller tills du behåller kontot",
+            ],
+            [
               "Deltagarposter per match med IP-adress och enhetsidentifierare",
               "30 dagar, därefter arkiverade",
             ],
             ["Levererade notiser, dagliga framsteg", "30 dagar, därefter arkiverade"],
-            ["Stridschatt", "15 dagar, därefter raderad"],
+            ["Stridschatt", "30 dagar, därefter raderad"],
             ["Stridsrepriser", "7 dagar, därefter arkiverade"],
             ["Händelser när du bläddrar i butiken", "3 dagar, därefter raderade"],
           ],
@@ -410,7 +459,7 @@ export const sv: PrivacyContent = {
         },
         {
           type: "p",
-          text: "När du raderar ditt konto raderar vi dina personuppgifter från de aktiva systemen inom 30 dagar. Vi behåller uppgifter som vi enligt lag måste spara, till exempel köpunderlag för bokföringen, och statistik som inte längre identifierar dig.",
+          text: "När du raderar ditt konto i spelet raderas det 14 dagar efter din begäran, om du inte loggar in under den tiden och väljer att behålla det. När ditt konto har raderats raderar vi dina personuppgifter från de aktiva systemen inom 30 dagar. Vi behåller uppgifter som vi enligt lag måste spara, till exempel köpunderlag för bokföringen, och statistik som inte längre identifierar dig.",
         },
       ],
     },

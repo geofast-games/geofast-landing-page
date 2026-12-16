@@ -19,7 +19,7 @@ export const tr: PrivacyContent = {
     "Geofast: Battle of Nations hangi verileri toplar, bunları nasıl kullanır, kimlerle paylaşır ve silinmelerini nasıl talep edebilirsiniz.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Gizlilik Politikası",
-  lastUpdated: "Son güncelleme: 9 Aralık 2026",
+  lastUpdated: "Son güncelleme: 16 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   legalBasisLabel: "Hukuki dayanak:",
@@ -68,7 +68,7 @@ export const tr: PrivacyContent = {
             [
               "Sohbet mesajları",
               "Mesajları iletmek ve kötüye kullanımı denetlemek için",
-              "Savaş sohbeti 15 gün, ardından silinir; diğer sohbetler 90 gün, ardından arşivlenir",
+              "Savaş sohbeti 30 gün, ardından silinir; diğer sohbetler 90 gün, ardından arşivlenir",
             ],
             [
               "IP adresi, cihaz tanımlayıcısı, telefon modeli",
@@ -78,6 +78,11 @@ export const tr: PrivacyContent = {
             [
               "Web mağazası siparişleri: Oyuncu Kodu, satın alınan ürün, fiyat, para birimi, ülke, iade durumu",
               "Web mağazasında yapılan satın almaları teslim etmek ve destek sağlamak için",
+              "Hesabınızı silene kadar",
+            ],
+            [
+              "İçerik üreticisi programı, katılırsanız: bağladığınız sosyal medya hesapları, bunların herkese açık videoları ve izlenme sayıları, ödül talepleriniz ve ekibimize gönderdiğiniz mesajlar",
+              "Hesapların size ait olduğunu kontrol etmek, videolarınızın izlenmelerini saymak, ödül taleplerinizi işleme almak ve size yanıt vermek için",
               "Hesabınızı silene kadar",
             ],
             [
@@ -101,9 +106,9 @@ export const tr: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Sohbet özel değildir. Mesajlar, moderatörlerin şikâyetleri inceleyebilmesi için en fazla 15 gün (savaş sohbeti) veya 90 gün (diğer sohbetler) saklanır; her mesaj otomatik bir filtreden geçer ve bu özelliği açtığımızda mesajlar ayrıca Google'ın Gemini hizmeti tarafından sınıflandırılır.",
+            "Sohbet özel değildir. Mesajlar, moderatörlerin şikâyetleri inceleyebilmesi için en fazla 30 gün (savaş sohbeti) veya 90 gün (diğer sohbetler) saklanır; her mesaj otomatik bir filtreden geçer ve bu özelliği açtığımızda mesajlar ayrıca Google'ın Gemini hizmeti tarafından sınıflandırılır.",
             "Hileyi ve hesap paylaşımını yakalamak ve yasaklamaların etkili olmasını sağlamak için giriş yaptığınızda ve oynarken IP adresinizi ve bir cihaz tanımlayıcısını kaydediyoruz.",
-            "Sunucularımız Almanya'nın Frankfurt şehrindedir. Kullandığımız birkaç sağlayıcı (Google, Apple, Xsolla) verileri Avrupa Birliği dışında işler.",
+            "Sunucularımız Almanya'nın Frankfurt şehrindedir. Kullandığımız birkaç sağlayıcı (Google, Apple, Xsolla, Discord, ScrapeCreators) verileri Avrupa Birliği dışında işler.",
             "Canlı veritabanımızda süresi dolan kayıtlar (savaş sohbeti dışındaki sohbetler, maç kayıtları, analiz verileri ve daha fazlası) yok edilmez, Frankfurt'ta arşivlenir. Bkz. “Verileri ne kadar süre saklıyoruz”.",
           ],
         },
@@ -174,7 +179,7 @@ export const tr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Oyunda oyuncular arasında sohbet vardır. Mesajlar o sohbetteki diğer oyunculara iletilir ve sunucularımızda saklanır: bir savaş içindeki sohbet 15 gün, ardından silinir; diğer tüm sohbetler 90 gün, ardından arşivlenir (bkz. “Verileri ne kadar süre saklıyoruz”). Bunları, moderatörlerin kötüye kullanım veya hile şikâyetlerini inceleyebilmesi için saklarız. Her moderatör sorgusu kayda geçer.",
+          text: "Oyunda oyuncular arasında sohbet vardır. Mesajlar o sohbetteki diğer oyunculara iletilir ve sunucularımızda saklanır: bir savaş içindeki sohbet 30 gün, ardından silinir; diğer tüm sohbetler 90 gün, ardından arşivlenir (bkz. “Verileri ne kadar süre saklıyoruz”). Bunları, moderatörlerin kötüye kullanım veya hile şikâyetlerini inceleyebilmesi için saklarız. Her moderatör sorgusu kayda geçer.",
         },
         {
           type: "p",
@@ -292,6 +297,32 @@ export const tr: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "İçerik üreticisi programı",
+      blocks: [
+        {
+          type: "p",
+          text: "İçerik üreticisi programı isteğe bağlıdır. Oyundaki Creator Hub'da programa katılırsanız, katıldığınızı ve bağladığınız sosyal medya hesaplarını saklarız: platform (TikTok, YouTube, Instagram, Facebook veya başka biri), hesabın adı ve bağlantısı. Bir hesabın size ait olduğunu kontrol etmek için hesabın herkese açık biyografisini okur ve içinde Oyuncu Kodunuzu ararız. Okuduğumuz biyografi metnini yalnızca kod içinde yoksa saklarız; böylece siz ve ekibimiz neyin okunduğunu görebilirsiniz. Doğrulanmış bir hesap, siz onu kaldırdıktan sonra da oyun hesabınız için ayrılmış kalır; böylece başka hiçbir oyuncu onu kullanamaz.",
+        },
+        {
+          type: "p",
+          text: "Doğrulanmış hesaplarınız için herkese açık video listesini okur ve 24 Ocak 2026'dan itibaren yayınlanan her video için kimliğini, bağlantısını, tarihini, herkese açık izlenme sayısını ve açıklamasının oyundan bahsedip bahsetmediğini veya #geofast içerip içermediğini saklarız. Yalnızca herkese açık olanı okuruz ve sosyal medya hesaplarınızın giriş bilgilerini asla istemeyiz. Okumalar platformların herkese açık sayfaları, YouTube'un API hizmetleri (Google'ın [gizlilik politikası](https://policies.google.com/privacy) geçerlidir) ve okunacak hesabın adını veya bağlantısını alan bir okuma hizmeti olan ScrapeCreators üzerinden yapılır.",
+        },
+        {
+          type: "p",
+          text: "Bir ödül talep ettiğinizde ekibimiz kullanıcı adınızı, doğrulanmış hesaplarınızı, sayılan izlenmeleri ve daha önce aldığınız ödülleri görür ve karar verir. Ekibimize Creator Hub'dan da yazabilirsiniz. Mesajlarınız sohbetle aynı otomatik filtreden geçer; mesajlarınız ve ekibimizin yanıtları, metinlerini alan otomatik bir hizmet (Google'ın Gemini hizmeti) tarafından çevrilir. Talepler ve mesajlar, [Discord'un gizlilik politikası](https://discord.com/privacy) kapsamında Discord sunucumuzdaki özel bir kanalda ekibimize ulaşır.",
+        },
+        {
+          type: "p",
+          text: "Diğer oyuncular profilinizde içerik üreticisi rozetinizi ve onunla birlikte doğrulanmış hesaplarınızı ve sayılan izlenmelerinizi görebilir; Creator Hub'daki bir anahtar hesapları ve izlenmeleri gizler. İçerik üreticisi programının verilerini hesabınızı silene kadar saklarız.",
+        },
+        {
+          type: "basis",
+          text: "sizinle olan sözleşmemizin ifası (katılmayı seçtiğiniz programın yürütülmesi) ve programın ödüllerinin kötüye kullanılmasını önlemeye ilişkin meşru menfaatimiz.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Destek ve topluluk",
       blocks: [
@@ -334,7 +365,7 @@ export const tr: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Kullanıcı adlarının ve, açıldığında, sohbet mesajlarının sınıflandırılması",
+              "Kullanıcı adlarının ve, açıldığında, sohbet mesajlarının sınıflandırılması; içerik üreticisi programında sizinle ekibimiz arasındaki mesajların çevirisi",
               "Dünya geneli: Google bu API için bir bölge taahhüt etmiyor",
             ],
             ["Google AdMob", "İzlemeyi seçtiğiniz ödüllü reklamlar", "Amerika Birleşik Devletleri"],
@@ -351,6 +382,16 @@ export const tr: PrivacyContent = {
               "Xsolla",
               "Bağımsız bir veri sorumlusu olarak Geofast web mağazasının satıcısı ve ödeme işlemcisi; orada girilen bir Oyuncu Kodu için kullanıcı adını alır",
               "Amerika Birleşik Devletleri ve diğer ülkeler, kendi politikası kapsamında",
+            ],
+            [
+              "Discord",
+              "İçerik üreticisi programının taleplerinin ve mesajlarının ele alındığı özel ekip kanalı",
+              "Amerika Birleşik Devletleri ve diğer ülkeler, kendi politikası kapsamında",
+            ],
+            [
+              "ScrapeCreators",
+              "İçerik üreticisi programında bağlanan sosyal medya hesaplarının herkese açık biyografisinin ve video listesinin okunması; hesabın adını veya bağlantısını alır",
+              "Amerika Birleşik Devletleri",
             ],
           ],
         },
@@ -380,6 +421,10 @@ export const tr: PrivacyContent = {
           rows: [
             ["Hesap, ilerleme, envanter, arkadaşlar, satın alma onayları, web mağazası siparişleri", "Hesabınızı silene kadar"],
             [
+              "İçerik üreticisi programı: bağlanan sosyal medya hesapları, videolar ve izlenme sayıları, ödül talepleri, mesajlar",
+              "Hesabınızı silene kadar",
+            ],
+            [
               "Sohbet ihlali ve susturma geçmişi, gizli iş birliği ceza geçmişi",
               "Hesabın ömrü boyunca (susturmaların kendisi geçicidir)",
             ],
@@ -394,11 +439,15 @@ export const tr: PrivacyContent = {
             ["IP adresi, cihaz tanımlayıcısı ve telefon modeli içeren giriş kayıtları", "90 gün, ardından silinir"],
             ["Cihaz tanımlayıcısı içeren hesap oluşturma kayıtları", "Bir yıl, ardından silinir"],
             [
+              "Hesabınızı silme talebi ve tarihi",
+              "Hesap 14 gün sonra silinene ya da siz hesabı korumayı seçene kadar",
+            ],
+            [
               "IP adresi ve cihaz tanımlayıcısı içeren maç başına katılımcı kayıtları",
               "30 gün, ardından arşivlenir",
             ],
             ["İletilen bildirimler, günlük ilerleme", "30 gün, ardından arşivlenir"],
-            ["Savaş sohbeti", "15 gün, ardından silinir"],
+            ["Savaş sohbeti", "30 gün, ardından silinir"],
             ["Savaş tekrarları", "7 gün, ardından arşivlenir"],
             ["Mağazada gezinme olayları", "3 gün, ardından silinir"],
           ],
@@ -409,7 +458,7 @@ export const tr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Hesabınızı sildiğinizde kişisel verilerinizi 30 gün içinde canlı sistemlerden sileriz. Kanunen saklamakla yükümlü olduğumuz kayıtları, örneğin muhasebe için satın alma kayıtlarını, ve sizi artık tanımlamayan istatistikleri saklarız.",
+          text: "Hesabınızı oyunda sildiğinizde hesap, talebinizden 14 gün sonra silinir; bu süre içinde giriş yapıp hesabı korumayı seçerseniz silinmez. Hesabınız silindikten sonra kişisel verilerinizi 30 gün içinde canlı sistemlerden sileriz. Kanunen saklamakla yükümlü olduğumuz kayıtları, örneğin muhasebe için satın alma kayıtlarını, ve sizi artık tanımlamayan istatistikleri saklarız.",
         },
       ],
     },

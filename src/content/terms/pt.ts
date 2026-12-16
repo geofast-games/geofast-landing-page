@@ -24,7 +24,7 @@ export const pt: TermsContent = {
     "As regras para jogar Geofast: Battle of Nations: contas, conduta, moderação e recursos, compras, Passe de Batalha e loja web, alterações e seus direitos.",
   gameName: "Geofast: Battle of Nations",
   docName: "Termos de Serviço",
-  lastUpdated: "Última atualização: 10 de dezembro de 2026",
+  lastUpdated: "Última atualização: 16 de dezembro de 2026",
   sectionsLabel: "Seções",
   languageLabel: "Idioma",
   contact: {
@@ -103,7 +103,7 @@ export const pt: TermsContent = {
         },
         {
           type: "p",
-          text: "Não excluímos contas inativas. Você pode excluir sua conta a qualquer momento no jogo, pelo seu perfil, ou pela nossa [página de exclusão de dados](/datadeletion). A exclusão é permanente e inclui seu progresso, moedas virtuais e itens.",
+          text: "Não excluímos contas inativas. Você pode excluir sua conta a qualquer momento no jogo, pelo seu perfil, ou pela nossa [página de exclusão de dados](/datadeletion). Uma conta que você exclui no jogo é excluída 14 dias depois do seu pedido; se você fizer login nela antes disso, pode mantê-la. A exclusão é permanente e inclui seu progresso, moedas virtuais e itens.",
         },
       ],
     },
@@ -319,7 +319,11 @@ export const pt: TermsContent = {
         },
         {
           type: "p",
-          text: "Nosso programa de criadores recompensa jogadores que publicam vídeos sobre o jogo quando seu conteúdo atinge marcos de visualizações. Os marcos, as recompensas e as regras de elegibilidade são publicados no jogo e podem mudar. As recompensas são verificadas e concedidas por nós manualmente, e em caso de dúvida a decisão é nossa. Recompensas reivindicadas com visualizações falsas, ou com conteúdo que viole estes Termos, são recusadas ou removidas.",
+          text: "Nosso programa de criadores recompensa jogadores que publicam vídeos sobre o jogo: uma vez pelo primeiro vídeo e, depois, cada vez que as visualizações de seus vídeos atingem um marco. Ele funciona dentro do jogo, no Creator Hub, onde os marcos, as recompensas e as regras são mostrados; eles podem mudar. Para participar, você vincula ali suas contas de redes sociais e mostra que cada uma é sua colocando um texto com seu Código do Jogador na bio pública dela. Uma conta de rede social só pode ser vinculada a uma conta do jogo. Os vídeos contam quando são públicos, tratam do jogo e trazem #geofast na descrição; o próprio jogo lê suas contagens públicas de visualizações.",
+        },
+        {
+          type: "p",
+          text: "Você solicita cada recompensa no Creator Hub. Um membro da nossa equipe analisa cada solicitação, e em caso de dúvida a decisão é nossa. Cada recompensa é concedida uma única vez; uma solicitação que recusarmos pode ser feita novamente mais tarde. Siga as regras de cada plataforma em que você publica. Recompensas reivindicadas com visualizações falsas, ou com conteúdo que viole estes Termos, são recusadas ou removidas.",
         },
       ],
     },

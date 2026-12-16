@@ -21,7 +21,7 @@ export const nl: TermsContent = {
     "De regels voor het spelen van Geofast: Battle of Nations: accounts, gedrag, moderatie en bezwaar, aankopen, de Battle Pass en de webshop, wijzigingen en je rechten.",
   gameName: "Geofast: Battle of Nations",
   docName: "Gebruiksvoorwaarden",
-  lastUpdated: "Laatst bijgewerkt: 10 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 16 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   contact: {
@@ -100,7 +100,7 @@ export const nl: TermsContent = {
         },
         {
           type: "p",
-          text: "We verwijderen inactieve accounts niet. Je kunt je account op elk moment verwijderen in de game, via je profiel, of via onze [pagina voor gegevensverwijdering](/datadeletion). Verwijdering is definitief en omvat je voortgang, virtuele valuta en items.",
+          text: "We verwijderen inactieve accounts niet. Je kunt je account op elk moment verwijderen in de game, via je profiel, of via onze [pagina voor gegevensverwijdering](/datadeletion). Een account dat je in de game verwijdert, wordt 14 dagen na je verzoek verwijderd; als je daarvoor inlogt, kun je het behouden. Verwijdering is definitief en omvat je voortgang, virtuele valuta en items.",
         },
       ],
     },
@@ -316,7 +316,11 @@ export const nl: TermsContent = {
         },
         {
           type: "p",
-          text: "Ons programma voor contentmakers beloont spelers die video's over de game publiceren zodra hun content bepaalde kijkcijfers bereikt. De drempels, beloningen en deelnamevoorwaarden worden in de game gepubliceerd en kunnen veranderen. Beloningen worden door ons handmatig gecontroleerd en toegekend, en bij twijfel beslissen wij. Beloningen die worden geclaimd met vervalste weergaven, of met content die deze voorwaarden overtreedt, worden geweigerd of verwijderd.",
+          text: "Ons programma voor contentmakers beloont spelers die video's over de game publiceren: één keer voor de eerste video en daarna telkens wanneer de weergaven van hun video's een drempel bereiken. Het loopt in de game, in de Creator Hub, waar de drempels, beloningen en regels staan; ze kunnen veranderen. Om deel te nemen koppel je daar je socialemedia-accounts en toon je aan dat elk account van jou is door een tekst met je Spelerscode in de openbare bio ervan te zetten. Een socialemedia-account kan maar aan één game-account worden gekoppeld. Video's tellen mee als ze openbaar zijn, over de game gaan en #geofast in hun beschrijving hebben; de game leest hun openbare aantal weergaven zelf uit.",
+        },
+        {
+          type: "p",
+          text: "Je vraagt elke beloning aan in de Creator Hub. Een lid van ons team beoordeelt elke aanvraag, en bij twijfel beslissen wij. Elke beloning wordt één keer toegekend; een aanvraag die we afwijzen, kun je later opnieuw indienen. Volg de regels van elk platform waarop je publiceert. Beloningen die worden geclaimd met vervalste weergaven, of met content die deze voorwaarden overtreedt, worden geweigerd of verwijderd.",
         },
       ],
     },

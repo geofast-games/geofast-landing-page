@@ -18,7 +18,7 @@ export const es: PrivacyContent = {
     "Qué datos recoge Geofast: Battle of Nations, cómo se usan, con quién se comparten y cómo solicitar su supresión.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Política de privacidad",
-  lastUpdated: "Última actualización: 9 de diciembre de 2026",
+  lastUpdated: "Última actualización: 16 de diciembre de 2026",
   sectionsLabel: "Secciones",
   languageLabel: "Idioma",
   legalBasisLabel: "Base jurídica:",
@@ -67,7 +67,7 @@ export const es: PrivacyContent = {
             [
               "Mensajes de chat",
               "Para entregarlos y moderar los abusos",
-              "Chat de batalla 15 días, después se elimina; el resto del chat 90 días, después se archiva",
+              "Chat de batalla 30 días, después se elimina; el resto del chat 90 días, después se archiva",
             ],
             [
               "Dirección IP, identificador del dispositivo, modelo de teléfono",
@@ -77,6 +77,11 @@ export const es: PrivacyContent = {
             [
               "Pedidos de la tienda web: Código de Jugador, qué se compró, precio, divisa, país, estado del reembolso",
               "Para entregar las compras hechas en la tienda web y ayudarte con el soporte",
+              "Hasta que elimines tu cuenta",
+            ],
+            [
+              "Programa de creadores, si te unes: las cuentas de redes sociales que vinculas, sus vídeos públicos y recuentos de visualizaciones, tus solicitudes de recompensa y tus mensajes a nuestro equipo",
+              "Para comprobar que las cuentas son tuyas, contar las visualizaciones de tus vídeos, tramitar tus solicitudes de recompensa y responderte",
               "Hasta que elimines tu cuenta",
             ],
             [
@@ -100,9 +105,9 @@ export const es: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "El chat no es privado. Los mensajes se conservan hasta 15 días (chat de batalla) o 90 días (resto del chat) para que los moderadores puedan revisar las denuncias; cada mensaje pasa por un filtro automático y, cuando activemos esa función, los mensajes también serán clasificados por el servicio Gemini de Google.",
+            "El chat no es privado. Los mensajes se conservan hasta 30 días (chat de batalla) o 90 días (resto del chat) para que los moderadores puedan revisar las denuncias; cada mensaje pasa por un filtro automático y, cuando activemos esa función, los mensajes también serán clasificados por el servicio Gemini de Google.",
             "Registramos tu dirección IP y un identificador del dispositivo cuando inicias sesión y cuando juegas, para detectar trampas y el uso compartido de cuentas y hacer que los bloqueos sean efectivos.",
-            "Nuestros servidores están en Fráncfort, Alemania. Algunos proveedores que usamos (Google, Apple, Xsolla) tratan datos fuera de la Unión Europea.",
+            "Nuestros servidores están en Fráncfort, Alemania. Algunos proveedores que usamos (Google, Apple, Xsolla, Discord, ScrapeCreators) tratan datos fuera de la Unión Europea.",
             "Los registros que caducan en nuestra base de datos activa (el chat distinto del chat de batalla, los registros de partida, los datos de análisis y otros) se archivan en Fráncfort en lugar de destruirse. Consulta «Cuánto tiempo conservamos los datos».",
           ],
         },
@@ -173,7 +178,7 @@ export const es: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "El juego tiene chat entre jugadores. Los mensajes se entregan a los demás jugadores de ese chat y se almacenan en nuestros servidores: el chat dentro de una batalla durante 15 días, tras los cuales se elimina; el resto del chat durante 90 días, tras los cuales se archiva (consulta «Cuánto tiempo conservamos los datos»). Los conservamos para que los moderadores puedan investigar las denuncias de abuso o trampas. Cada consulta de un moderador queda registrada.",
+          text: "El juego tiene chat entre jugadores. Los mensajes se entregan a los demás jugadores de ese chat y se almacenan en nuestros servidores: el chat dentro de una batalla durante 30 días, tras los cuales se elimina; el resto del chat durante 90 días, tras los cuales se archiva (consulta «Cuánto tiempo conservamos los datos»). Los conservamos para que los moderadores puedan investigar las denuncias de abuso o trampas. Cada consulta de un moderador queda registrada.",
         },
         {
           type: "p",
@@ -291,6 +296,32 @@ export const es: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Programa de creadores",
+      blocks: [
+        {
+          type: "p",
+          text: "El programa de creadores es opcional. Si te unes a él en el Creator Hub del juego, guardamos que te has unido y las cuentas de redes sociales que vinculas: la plataforma (TikTok, YouTube, Instagram, Facebook u otra), el nombre de la cuenta y su enlace. Para comprobar que una cuenta es tuya, leemos su biografía pública y buscamos en ella tu Código de Jugador. Solo conservamos el texto de la biografía que hemos leído si el código no está en él, para que tú y nuestro equipo podáis ver lo que se leyó. Una cuenta verificada queda reservada para tu cuenta del juego, también después de que la quites, para que ningún otro jugador pueda usarla.",
+        },
+        {
+          type: "p",
+          text: "De tus cuentas verificadas leemos la lista pública de vídeos y guardamos, de cada vídeo publicado desde el 24 de enero de 2026, su identificador, su enlace, su fecha, su recuento público de visualizaciones y si su descripción menciona el juego o lleva #geofast. Solo leemos lo que es público y nunca pedimos los datos de acceso de tus cuentas de redes sociales. Las lecturas se hacen a través de las páginas públicas de las plataformas, de los servicios de API de YouTube (se aplica la [política de privacidad](https://policies.google.com/privacy) de Google) y de un servicio de lectura, ScrapeCreators, que recibe el nombre o el enlace de la cuenta que se va a leer.",
+        },
+        {
+          type: "p",
+          text: "Cuando solicitas una recompensa, nuestro equipo ve tu nombre de usuario, tus cuentas verificadas, las visualizaciones contadas y las recompensas que ya has recibido, y decide. También puedes escribir a nuestro equipo desde el Creator Hub. Tus mensajes pasan por el mismo filtro automático que el chat, y tus mensajes y las respuestas de nuestro equipo los traduce un servicio automatizado (Gemini de Google), que recibe su texto. Las solicitudes y los mensajes llegan a nuestro equipo en un canal privado de nuestro servidor de Discord, conforme a la [política de privacidad de Discord](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Los demás jugadores pueden ver en tu perfil tu insignia de creador y, con ella, tus cuentas verificadas y tus visualizaciones contadas; un interruptor en el Creator Hub oculta las cuentas y las visualizaciones. Conservamos los datos del programa de creadores hasta que elimines tu cuenta.",
+        },
+        {
+          type: "basis",
+          text: "la ejecución de nuestro contrato contigo (gestionar el programa al que has decidido unirte) y nuestro interés legítimo en evitar el abuso de sus recompensas.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Soporte y comunidad",
       blocks: [
@@ -333,7 +364,7 @@ export const es: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Clasificación de nombres de usuario y, cuando esté activada, de mensajes de chat",
+              "Clasificación de nombres de usuario y, cuando esté activada, de mensajes de chat; traducción de los mensajes entre tú y nuestro equipo en el programa de creadores",
               "Todo el mundo: Google no se compromete a una región para esta API",
             ],
             ["Google AdMob", "Anuncios con recompensa que eliges ver", "Estados Unidos"],
@@ -350,6 +381,16 @@ export const es: PrivacyContent = {
               "Xsolla",
               "Vendedor y procesador de pagos de la tienda web de Geofast, como responsable del tratamiento independiente; recibe el nombre de usuario correspondiente a un Código de Jugador introducido allí",
               "Estados Unidos y otros países, conforme a su propia política",
+            ],
+            [
+              "Discord",
+              "Canal privado del equipo donde se tramitan las solicitudes y los mensajes del programa de creadores",
+              "Estados Unidos y otros países, conforme a su propia política",
+            ],
+            [
+              "ScrapeCreators",
+              "Lectura de la biografía pública y de la lista de vídeos de las cuentas de redes sociales vinculadas en el programa de creadores; recibe el nombre o el enlace de la cuenta",
+              "Estados Unidos",
             ],
           ],
         },
@@ -379,6 +420,10 @@ export const es: PrivacyContent = {
           rows: [
             ["Cuenta, progreso, inventario, amigos, confirmaciones de compra, pedidos de la tienda web", "Hasta que elimines tu cuenta"],
             [
+              "Programa de creadores: cuentas de redes sociales vinculadas, vídeos y recuentos de visualizaciones, solicitudes de recompensa, mensajes",
+              "Hasta que elimines tu cuenta",
+            ],
+            [
               "Historial de infracciones y silenciamientos del chat, historial de sanciones por colusión",
               "Toda la vida de la cuenta (los silenciamientos en sí son temporales)",
             ],
@@ -393,11 +438,15 @@ export const es: PrivacyContent = {
             ["Registros de inicio de sesión con dirección IP, identificador del dispositivo y modelo de teléfono", "90 días, después se eliminan"],
             ["Registros de creación de cuentas con identificador del dispositivo", "Un año, después se eliminan"],
             [
+              "Una solicitud de eliminación de tu cuenta, con su fecha",
+              "Hasta que la cuenta se elimina 14 días después, o hasta que decides conservarla",
+            ],
+            [
               "Registros de participantes por partida con dirección IP e identificador del dispositivo",
               "30 días, después se archivan",
             ],
             ["Notificaciones entregadas, progreso diario", "30 días, después se archivan"],
-            ["Chat de batalla", "15 días, después se elimina"],
+            ["Chat de batalla", "30 días, después se elimina"],
             ["Repeticiones de batalla", "7 días, después se archivan"],
             ["Eventos de navegación por la tienda", "3 días, después se eliminan"],
           ],
@@ -408,7 +457,7 @@ export const es: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Cuando eliminas tu cuenta, eliminamos tus datos personales de los sistemas activos en un plazo de 30 días. Conservamos los registros que la ley nos obliga a guardar, como los registros de compra a efectos contables, y las estadísticas que ya no te identifican.",
+          text: "Cuando eliminas tu cuenta en el juego, se elimina 14 días después de tu solicitud, salvo que inicies sesión durante ese tiempo y decidas conservarla. Una vez eliminada tu cuenta, eliminamos tus datos personales de los sistemas activos en un plazo de 30 días. Conservamos los registros que la ley nos obliga a guardar, como los registros de compra a efectos contables, y las estadísticas que ya no te identifican.",
         },
       ],
     },

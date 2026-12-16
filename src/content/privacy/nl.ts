@@ -12,7 +12,7 @@ export const nl: PrivacyContent = {
     "Welke gegevens Geofast: Battle of Nations verzamelt, hoe ze worden gebruikt, met wie ze worden gedeeld en hoe je verwijdering aanvraagt.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacyverklaring",
-  lastUpdated: "Laatst bijgewerkt: 9 december 2026",
+  lastUpdated: "Laatst bijgewerkt: 16 december 2026",
   sectionsLabel: "Onderdelen",
   languageLabel: "Taal",
   legalBasisLabel: "Rechtsgrond:",
@@ -61,7 +61,7 @@ export const nl: PrivacyContent = {
             [
               "Chatberichten",
               "Om ze te bezorgen en misbruik te modereren",
-              "Gevechtschat 15 dagen, daarna verwijderd; andere chat 90 dagen, daarna gearchiveerd",
+              "Gevechtschat 30 dagen, daarna verwijderd; andere chat 90 dagen, daarna gearchiveerd",
             ],
             [
               "IP-adres, apparaat-ID, telefoonmodel",
@@ -71,6 +71,11 @@ export const nl: PrivacyContent = {
             [
               "Webshopbestellingen: Spelerscode, wat er is gekocht, prijs, valuta, land, terugbetalingsstatus",
               "Om aankopen in de webshop te leveren en je te helpen bij vragen",
+              "Tot je je account verwijdert",
+            ],
+            [
+              "Programma voor contentmakers, als je meedoet: de socialemedia-accounts die je koppelt, hun openbare video's en aantallen weergaven, je beloningsaanvragen en je berichten aan ons team",
+              "Om te controleren dat de accounts van jou zijn, de weergaven van je video's te tellen, je beloningsaanvragen af te handelen en je te antwoorden",
               "Tot je je account verwijdert",
             ],
             [
@@ -94,9 +99,9 @@ export const nl: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Chat is niet privé. Berichten worden tot 15 dagen (gevechtschat) of 90 dagen (andere chat) bewaard zodat moderators meldingen kunnen bekijken; elk bericht gaat door een automatisch filter, en wanneer we die functie inschakelen, worden berichten ook geclassificeerd door de Gemini-dienst van Google.",
+            "Chat is niet privé. Berichten worden tot 30 dagen (gevechtschat) of 90 dagen (andere chat) bewaard zodat moderators meldingen kunnen bekijken; elk bericht gaat door een automatisch filter, en wanneer we die functie inschakelen, worden berichten ook geclassificeerd door de Gemini-dienst van Google.",
             "We registreren je IP-adres en een apparaat-ID wanneer je inlogt en wanneer je speelt, om valsspelen en het delen van accounts op te sporen en bans te laten standhouden.",
-            "Onze servers staan in Frankfurt, Duitsland. Enkele leveranciers die we gebruiken (Google, Apple, Xsolla) verwerken gegevens buiten de Europese Unie.",
+            "Onze servers staan in Frankfurt, Duitsland. Enkele leveranciers die we gebruiken (Google, Apple, Xsolla, Discord, ScrapeCreators) verwerken gegevens buiten de Europese Unie.",
             "Records die uit onze live database verlopen (chat behalve gevechtschat, gevechtsrecords, analysegegevens en meer) worden in Frankfurt gearchiveerd in plaats van vernietigd. Zie 'Hoe lang we gegevens bewaren'.",
           ],
         },
@@ -167,7 +172,7 @@ export const nl: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "De game heeft chat tussen spelers. Berichten worden bezorgd bij de andere spelers in die chat en opgeslagen op onze servers: chat binnen een gevecht 15 dagen, waarna hij wordt verwijderd; alle andere chat 90 dagen, waarna hij wordt gearchiveerd (zie 'Hoe lang we gegevens bewaren'). We bewaren ze zodat moderators meldingen van misbruik of valsspelen kunnen onderzoeken. Elke raadpleging door een moderator wordt gelogd.",
+          text: "De game heeft chat tussen spelers. Berichten worden bezorgd bij de andere spelers in die chat en opgeslagen op onze servers: chat binnen een gevecht 30 dagen, waarna hij wordt verwijderd; alle andere chat 90 dagen, waarna hij wordt gearchiveerd (zie 'Hoe lang we gegevens bewaren'). We bewaren ze zodat moderators meldingen van misbruik of valsspelen kunnen onderzoeken. Elke raadpleging door een moderator wordt gelogd.",
         },
         {
           type: "p",
@@ -285,6 +290,32 @@ export const nl: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Programma voor contentmakers",
+      blocks: [
+        {
+          type: "p",
+          text: "Het programma voor contentmakers is optioneel. Als je eraan deelneemt in de Creator Hub van de game, bewaren we dat je bent toegetreden en de socialemedia-accounts die je koppelt: het platform (TikTok, YouTube, Instagram, Facebook of een ander), de naam van het account en de link ernaar. Om te controleren dat een account van jou is, lezen we de openbare bio ervan en zoeken we daarin je Spelerscode. De biotekst die we hebben gelezen bewaren we alleen als de code er niet in staat, zodat jij en ons team kunnen zien wat er is gelezen. Een geverifieerd account blijft gereserveerd voor je game-account, ook nadat je het hebt verwijderd, zodat geen andere speler het kan gebruiken.",
+        },
+        {
+          type: "p",
+          text: "Voor je geverifieerde accounts lezen we de openbare lijst met video's en bewaren we van elke video die sinds 24 januari 2026 is geplaatst de identificatie, de link, de datum, het openbare aantal weergaven en of de beschrijving de game noemt of #geofast bevat. We lezen alleen wat openbaar is en vragen nooit om de inloggegevens van je socialemedia-accounts. Het uitlezen gebeurt via de openbare pagina's van de platforms, de API-diensten van YouTube (het [privacybeleid](https://policies.google.com/privacy) van Google is van toepassing) en een uitleesdienst, ScrapeCreators, die de naam of link van het uit te lezen account ontvangt.",
+        },
+        {
+          type: "p",
+          text: "Wanneer je een beloning aanvraagt, ziet ons team je gebruikersnaam, je geverifieerde accounts, de getelde weergaven en de beloningen die je al hebt ontvangen, en beslist het. Je kunt ons team ook schrijven vanuit de Creator Hub. Je berichten gaan door hetzelfde automatische filter als de chat, en je berichten en de antwoorden van ons team worden vertaald door een geautomatiseerde dienst (Gemini van Google), die de tekst ervan ontvangt. Aanvragen en berichten bereiken ons team in een privékanaal van onze Discord-server, onder het [privacybeleid van Discord](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Andere spelers kunnen op je profiel je makersbadge zien en daarbij je geverifieerde accounts en getelde weergaven; een schakelaar in de Creator Hub verbergt de accounts en de weergaven. We bewaren de gegevens van het programma voor contentmakers tot je je account verwijdert.",
+        },
+        {
+          type: "basis",
+          text: "uitvoering van onze overeenkomst met jou (het uitvoeren van het programma waaraan je hebt gekozen deel te nemen) en ons gerechtvaardigd belang om misbruik van de beloningen ervan te voorkomen.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Support en community",
       blocks: [
@@ -327,7 +358,7 @@ export const nl: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Classificatie van gebruikersnamen en, wanneer ingeschakeld, chatberichten",
+              "Classificatie van gebruikersnamen en, wanneer ingeschakeld, chatberichten; vertaling van berichten tussen jou en ons team in het programma voor contentmakers",
               "Wereldwijd: Google legt zich voor deze API niet vast op een regio",
             ],
             ["Google AdMob", "Beloningsadvertenties die je kunt kiezen te bekijken", "Verenigde Staten"],
@@ -344,6 +375,16 @@ export const nl: PrivacyContent = {
               "Xsolla",
               "Verkoper en betaalverwerker van de Geofast-webshop, als zelfstandige verwerkingsverantwoordelijke; ontvangt de gebruikersnaam bij een Spelerscode die daar wordt ingevuld",
               "Verenigde Staten en andere landen, onder zijn eigen beleid",
+            ],
+            [
+              "Discord",
+              "Privékanaal van het team waar aanvragen en berichten van het programma voor contentmakers worden afgehandeld",
+              "Verenigde Staten en andere landen, onder zijn eigen beleid",
+            ],
+            [
+              "ScrapeCreators",
+              "Uitlezen van de openbare bio en videolijst van socialemedia-accounts die in het programma voor contentmakers zijn gekoppeld; ontvangt de naam of link van het account",
+              "Verenigde Staten",
             ],
           ],
         },
@@ -373,6 +414,10 @@ export const nl: PrivacyContent = {
           rows: [
             ["Account, voortgang, inventaris, vrienden, aankoopbevestigingen, webshopbestellingen", "Tot je je account verwijdert"],
             [
+              "Programma voor contentmakers: gekoppelde socialemedia-accounts, video's en aantallen weergaven, beloningsaanvragen, berichten",
+              "Tot je je account verwijdert",
+            ],
+            [
               "Geschiedenis van chatovertredingen en chatblokkeringen, geschiedenis van straffen voor samenspel",
               "Levensduur van het account (de blokkeringen zelf zijn tijdelijk)",
             ],
@@ -387,11 +432,15 @@ export const nl: PrivacyContent = {
             ["Inlogrecords met IP-adres, apparaat-ID en telefoonmodel", "90 dagen, daarna verwijderd"],
             ["Records van het aanmaken van accounts met apparaat-ID", "Eén jaar, daarna verwijderd"],
             [
+              "Een verzoek om je account te verwijderen, met de datum ervan",
+              "Tot het account 14 dagen later wordt verwijderd, of tot je het account behoudt",
+            ],
+            [
               "Deelnemersrecords per gevecht met IP-adres en apparaat-ID",
               "30 dagen, daarna gearchiveerd",
             ],
             ["Bezorgde meldingen, dagelijkse voortgang", "30 dagen, daarna gearchiveerd"],
-            ["Gevechtschat", "15 dagen, daarna verwijderd"],
+            ["Gevechtschat", "30 dagen, daarna verwijderd"],
             ["Herhalingen van gevechten", "7 dagen, daarna gearchiveerd"],
             ["Gebeurtenissen bij het bladeren in de shop", "3 dagen, daarna verwijderd"],
           ],
@@ -402,7 +451,7 @@ export const nl: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Wanneer je je account verwijdert, verwijderen we je persoonsgegevens binnen 30 dagen uit de live systemen. We behouden gegevens die we wettelijk moeten bewaren, zoals aankoopgegevens voor de boekhouding, en statistieken die jou niet meer identificeren.",
+          text: "Wanneer je je account in de game verwijdert, wordt het 14 dagen na je verzoek verwijderd, tenzij je in die tijd inlogt en ervoor kiest het te behouden. Zodra je account verwijderd is, verwijderen we je persoonsgegevens binnen 30 dagen uit de live systemen. We behouden gegevens die we wettelijk moeten bewaren, zoals aankoopgegevens voor de boekhouding, en statistieken die jou niet meer identificeren.",
         },
       ],
     },

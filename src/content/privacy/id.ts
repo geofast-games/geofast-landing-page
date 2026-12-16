@@ -20,7 +20,7 @@ export const id: PrivacyContent = {
     "Data apa yang dikumpulkan Geofast: Battle of Nations, bagaimana data itu digunakan, dengan siapa dibagikan, dan cara meminta penghapusan.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Kebijakan Privasi",
-  lastUpdated: "Terakhir diperbarui: 9 Desember 2026",
+  lastUpdated: "Terakhir diperbarui: 16 Desember 2026",
   sectionsLabel: "Bagian",
   languageLabel: "Bahasa",
   legalBasisLabel: "Dasar hukum:",
@@ -69,7 +69,7 @@ export const id: PrivacyContent = {
             [
               "Pesan obrolan",
               "Untuk menyampaikannya dan memoderasi penyalahgunaan",
-              "Obrolan pertempuran 15 hari, lalu dihapus; obrolan lainnya 90 hari, lalu diarsipkan",
+              "Obrolan pertempuran 30 hari, lalu dihapus; obrolan lainnya 90 hari, lalu diarsipkan",
             ],
             [
               "Alamat IP, pengenal perangkat, model ponsel",
@@ -79,6 +79,11 @@ export const id: PrivacyContent = {
             [
               "Pesanan toko web: Kode Pemain, apa yang dibeli, harga, mata uang, negara, status pengembalian dana",
               "Untuk mengirimkan pembelian yang dilakukan di toko web dan membantu dalam dukungan",
+              "Sampai Anda menghapus akun",
+            ],
+            [
+              "Program kreator konten, jika Anda bergabung: akun media sosial yang Anda tautkan, video publik dan jumlah tayangannya, permintaan hadiah Anda, dan pesan Anda kepada staf kami",
+              "Untuk memeriksa bahwa akun tersebut milik Anda, menghitung tayangan video Anda, menangani permintaan hadiah Anda, dan menjawab Anda",
               "Sampai Anda menghapus akun",
             ],
             [
@@ -102,9 +107,9 @@ export const id: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Obrolan tidak bersifat privat. Pesan disimpan hingga 15 hari (obrolan pertempuran) atau 90 hari (obrolan lainnya) agar moderator dapat meninjau laporan; setiap pesan melewati filter otomatis, dan ketika kami mengaktifkannya, pesan juga diklasifikasikan oleh layanan Gemini dari Google.",
+            "Obrolan tidak bersifat privat. Pesan disimpan hingga 30 hari (obrolan pertempuran) atau 90 hari (obrolan lainnya) agar moderator dapat meninjau laporan; setiap pesan melewati filter otomatis, dan ketika kami mengaktifkannya, pesan juga diklasifikasikan oleh layanan Gemini dari Google.",
             "Kami mencatat alamat IP Anda dan pengenal perangkat saat Anda login dan saat Anda bermain, untuk menangkap kecurangan dan berbagi akun serta membuat pemblokiran tetap berlaku.",
-            "Server kami berada di Frankfurt, Jerman. Beberapa penyedia yang kami gunakan (Google, Apple, Xsolla) memproses data di luar Uni Eropa.",
+            "Server kami berada di Frankfurt, Jerman. Beberapa penyedia yang kami gunakan (Google, Apple, Xsolla, Discord, ScrapeCreators) memproses data di luar Uni Eropa.",
             "Catatan yang kedaluwarsa dari basis data aktif kami (obrolan selain obrolan pertempuran, catatan pertandingan, analitik, dan lainnya) diarsipkan di Frankfurt, bukan dihancurkan. Lihat “Berapa lama kami menyimpan data”.",
           ],
         },
@@ -175,7 +180,7 @@ export const id: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Gim ini memiliki obrolan antarpemain. Pesan disampaikan kepada pemain lain di obrolan tersebut dan disimpan di server kami: obrolan di dalam pertempuran selama 15 hari, setelah itu dihapus; semua obrolan lainnya selama 90 hari, setelah itu diarsipkan (lihat “Berapa lama kami menyimpan data”). Kami menyimpannya agar moderator dapat menyelidiki laporan penyalahgunaan atau kecurangan. Setiap pencarian oleh moderator dicatat.",
+          text: "Gim ini memiliki obrolan antarpemain. Pesan disampaikan kepada pemain lain di obrolan tersebut dan disimpan di server kami: obrolan di dalam pertempuran selama 30 hari, setelah itu dihapus; semua obrolan lainnya selama 90 hari, setelah itu diarsipkan (lihat “Berapa lama kami menyimpan data”). Kami menyimpannya agar moderator dapat menyelidiki laporan penyalahgunaan atau kecurangan. Setiap pencarian oleh moderator dicatat.",
         },
         {
           type: "p",
@@ -293,6 +298,32 @@ export const id: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Program kreator konten",
+      blocks: [
+        {
+          type: "p",
+          text: "Program kreator konten bersifat opsional. Jika Anda bergabung di Creator Hub dalam gim, kami menyimpan bahwa Anda bergabung dan akun media sosial yang Anda tautkan: platformnya (TikTok, YouTube, Instagram, Facebook, atau lainnya), nama akun, dan tautannya. Untuk memeriksa bahwa sebuah akun adalah milik Anda, kami membaca bio publiknya dan mencari Kode Pemain Anda di dalamnya. Teks bio yang kami baca hanya kami simpan jika kode itu tidak ada di dalamnya, agar Anda dan staf kami dapat melihat apa yang terbaca. Akun yang telah diverifikasi tetap dicadangkan untuk akun gim Anda, juga setelah Anda menghapusnya, sehingga tidak dapat digunakan pemain lain.",
+        },
+        {
+          type: "p",
+          text: "Untuk akun Anda yang telah diverifikasi, kami membaca daftar video publiknya dan menyimpan, untuk setiap video yang diunggah sejak 24 Januari 2026, pengenalnya, tautannya, tanggalnya, jumlah tayangan publiknya, serta apakah deskripsinya menyebut gim atau memuat #geofast. Kami hanya membaca apa yang bersifat publik dan tidak pernah meminta data masuk akun media sosial Anda. Pembacaan dilakukan melalui halaman publik platform, layanan API YouTube (berlaku [kebijakan privasi](https://policies.google.com/privacy) Google), dan sebuah layanan pembaca, ScrapeCreators, yang menerima nama atau tautan akun yang akan dibaca.",
+        },
+        {
+          type: "p",
+          text: "Saat Anda meminta hadiah, staf kami melihat nama pengguna Anda, akun Anda yang telah diverifikasi, tayangan yang terhitung, dan hadiah yang sudah Anda terima, lalu memutuskan. Anda juga dapat menulis kepada staf kami dari Creator Hub. Pesan Anda melewati filter otomatis yang sama seperti obrolan, dan pesan Anda serta jawaban staf kami diterjemahkan oleh layanan otomatis (Gemini dari Google), yang menerima teksnya. Permintaan dan pesan sampai kepada staf kami di saluran privat server Discord kami, berdasarkan [kebijakan privasi Discord](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Pemain lain dapat melihat lencana kreator di profil Anda dan, bersamanya, akun Anda yang telah diverifikasi serta tayangan yang terhitung; sebuah tombol di Creator Hub menyembunyikan akun dan tayangan tersebut. Kami menyimpan data program kreator konten sampai Anda menghapus akun.",
+        },
+        {
+          type: "basis",
+          text: "pelaksanaan perjanjian kami dengan Anda (menjalankan program yang Anda pilih untuk ikuti) dan kepentingan kami yang sah untuk mencegah penyalahgunaan hadiahnya.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Dukungan dan komunitas",
       blocks: [
@@ -335,7 +366,7 @@ export const id: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Klasifikasi nama pengguna dan, saat diaktifkan, pesan obrolan",
+              "Klasifikasi nama pengguna dan, saat diaktifkan, pesan obrolan; penerjemahan pesan antara Anda dan staf kami dalam program kreator konten",
               "Seluruh dunia: Google tidak menjamin wilayah tertentu untuk API ini",
             ],
             ["Google AdMob", "Iklan berhadiah yang Anda pilih untuk ditonton", "Amerika Serikat"],
@@ -352,6 +383,16 @@ export const id: PrivacyContent = {
               "Xsolla",
               "Penjual dan pemroses pembayaran toko web Geofast, sebagai pengendali data independen; menerima nama pengguna untuk Kode Pemain yang dimasukkan di sana",
               "Amerika Serikat dan negara lain, berdasarkan kebijakannya sendiri",
+            ],
+            [
+              "Discord",
+              "Saluran staf privat tempat permintaan dan pesan program kreator konten ditangani",
+              "Amerika Serikat dan negara lain, berdasarkan kebijakannya sendiri",
+            ],
+            [
+              "ScrapeCreators",
+              "Membaca bio publik dan daftar video akun media sosial yang ditautkan dalam program kreator konten; menerima nama atau tautan akun",
+              "Amerika Serikat",
             ],
           ],
         },
@@ -381,6 +422,10 @@ export const id: PrivacyContent = {
           rows: [
             ["Akun, kemajuan, inventaris, teman, konfirmasi pembelian, pesanan toko web", "Sampai Anda menghapus akun"],
             [
+              "Program kreator konten: akun media sosial yang ditautkan, video dan jumlah tayangan, permintaan hadiah, pesan",
+              "Sampai Anda menghapus akun",
+            ],
+            [
               "Riwayat pelanggaran dan pembisuan obrolan, riwayat sanksi persekongkolan",
               "Sepanjang masa akun (pembisuan itu sendiri bersifat sementara)",
             ],
@@ -395,11 +440,15 @@ export const id: PrivacyContent = {
             ["Catatan login dengan alamat IP, pengenal perangkat, dan model ponsel", "90 hari, lalu dihapus"],
             ["Catatan pembuatan akun dengan pengenal perangkat", "Satu tahun, lalu dihapus"],
             [
+              "Permintaan untuk menghapus akun Anda, beserta tanggalnya",
+              "Sampai akun dihapus 14 hari kemudian, atau sampai Anda memilih untuk mempertahankan akun",
+            ],
+            [
               "Catatan peserta per pertandingan dengan alamat IP dan pengenal perangkat",
               "30 hari, lalu diarsipkan",
             ],
             ["Notifikasi yang telah disampaikan, kemajuan harian", "30 hari, lalu diarsipkan"],
-            ["Obrolan pertempuran", "15 hari, lalu dihapus"],
+            ["Obrolan pertempuran", "30 hari, lalu dihapus"],
             ["Tayangan ulang pertempuran", "7 hari, lalu diarsipkan"],
             ["Peristiwa penelusuran toko", "3 hari, lalu dihapus"],
           ],
@@ -410,7 +459,7 @@ export const id: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Saat Anda menghapus akun, kami menghapus data pribadi Anda dari sistem aktif dalam 30 hari. Kami menyimpan catatan yang secara hukum wajib kami simpan, seperti catatan pembelian untuk pembukuan, dan statistik yang tidak lagi mengidentifikasi Anda.",
+          text: "Saat Anda menghapus akun di dalam gim, akun dihapus 14 hari setelah permintaan Anda, kecuali Anda masuk selama waktu itu dan memilih untuk mempertahankannya. Setelah akun Anda dihapus, kami menghapus data pribadi Anda dari sistem aktif dalam 30 hari. Kami menyimpan catatan yang secara hukum wajib kami simpan, seperti catatan pembelian untuk pembukuan, dan statistik yang tidak lagi mengidentifikasi Anda.",
         },
       ],
     },

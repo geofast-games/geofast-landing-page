@@ -12,7 +12,7 @@ export const fr: PrivacyContent = {
     "Quelles données Geofast: Battle of Nations collecte, comment elles sont utilisées, avec qui elles sont partagées et comment en demander la suppression.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Politique de confidentialité",
-  lastUpdated: "Dernière mise à jour : 9 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 16 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   legalBasisLabel: "Base légale :",
@@ -61,7 +61,7 @@ export const fr: PrivacyContent = {
             [
               "Messages de chat",
               "Pour les acheminer et modérer les abus",
-              "Chat de bataille 15 jours, puis supprimé ; autres chats 90 jours, puis archivés",
+              "Chat de bataille 30 jours, puis supprimé ; autres chats 90 jours, puis archivés",
             ],
             [
               "Adresse IP, identifiant d'appareil, modèle de téléphone",
@@ -71,6 +71,11 @@ export const fr: PrivacyContent = {
             [
               "Commandes de la boutique web : Code Joueur, article acheté, prix, devise, pays, statut de remboursement",
               "Pour livrer les achats effectués sur la boutique web et vous aider en cas de besoin",
+              "Jusqu'à la suppression de votre compte",
+            ],
+            [
+              "Programme de créateurs, si vous y participez : les comptes de réseaux sociaux que vous associez, leurs vidéos publiques et leurs nombres de vues, vos demandes de récompense et vos messages à notre équipe",
+              "Pour vérifier que les comptes sont les vôtres, compter les vues de vos vidéos, traiter vos demandes de récompense et vous répondre",
               "Jusqu'à la suppression de votre compte",
             ],
             [
@@ -94,9 +99,9 @@ export const fr: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Le chat n'est pas privé. Les messages sont conservés jusqu'à 15 jours (chat de bataille) ou 90 jours (autres chats) pour que les modérateurs puissent examiner les signalements ; chaque message passe par un filtre automatique et, lorsque nous activons cette fonction, les messages sont aussi classifiés par le service Gemini de Google.",
+            "Le chat n'est pas privé. Les messages sont conservés jusqu'à 30 jours (chat de bataille) ou 90 jours (autres chats) pour que les modérateurs puissent examiner les signalements ; chaque message passe par un filtre automatique et, lorsque nous activons cette fonction, les messages sont aussi classifiés par le service Gemini de Google.",
             "Nous enregistrons votre adresse IP et un identifiant d'appareil lorsque vous vous connectez et lorsque vous jouez, pour repérer la tricherie et le partage de compte et faire respecter les bannissements.",
-            "Nos serveurs se trouvent à Francfort, en Allemagne. Quelques prestataires que nous utilisons (Google, Apple, Xsolla) traitent des données en dehors de l'Union européenne.",
+            "Nos serveurs se trouvent à Francfort, en Allemagne. Quelques prestataires que nous utilisons (Google, Apple, Xsolla, Discord, ScrapeCreators) traitent des données en dehors de l'Union européenne.",
             "Les enregistrements qui expirent de notre base de données active (chats autres que le chat de bataille, enregistrements de partie, données d'analyse et autres) sont archivés à Francfort plutôt que détruits. Voir « Combien de temps nous conservons les données ».",
           ],
         },
@@ -167,7 +172,7 @@ export const fr: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "Le jeu comporte un chat entre joueurs. Les messages sont acheminés aux autres joueurs de ce chat et stockés sur nos serveurs : le chat au sein d'une bataille pendant 15 jours, après quoi il est supprimé ; tous les autres chats pendant 90 jours, après quoi ils sont archivés (voir « Combien de temps nous conservons les données »). Nous les conservons pour que les modérateurs puissent enquêter sur les signalements d'abus ou de tricherie. Chaque consultation par un modérateur est journalisée.",
+          text: "Le jeu comporte un chat entre joueurs. Les messages sont acheminés aux autres joueurs de ce chat et stockés sur nos serveurs : le chat au sein d'une bataille pendant 30 jours, après quoi il est supprimé ; tous les autres chats pendant 90 jours, après quoi ils sont archivés (voir « Combien de temps nous conservons les données »). Nous les conservons pour que les modérateurs puissent enquêter sur les signalements d'abus ou de tricherie. Chaque consultation par un modérateur est journalisée.",
         },
         {
           type: "p",
@@ -285,6 +290,32 @@ export const fr: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Programme de créateurs",
+      blocks: [
+        {
+          type: "p",
+          text: "Le programme de créateurs est facultatif. Si vous le rejoignez dans le Creator Hub du jeu, nous enregistrons votre inscription et les comptes de réseaux sociaux que vous associez : la plateforme (TikTok, YouTube, Instagram, Facebook ou une autre), le nom du compte et son lien. Pour vérifier qu'un compte est le vôtre, nous lisons sa bio publique et y cherchons votre Code Joueur. Nous ne conservons le texte de la bio lu que si le code n'y figure pas, afin que vous et notre équipe puissiez voir ce qui a été lu. Un compte vérifié reste réservé à votre compte de jeu, même après que vous l'avez retiré, afin qu'aucun autre joueur ne puisse l'utiliser.",
+        },
+        {
+          type: "p",
+          text: "Pour vos comptes vérifiés, nous lisons la liste publique des vidéos et enregistrons, pour chaque vidéo publiée depuis le 24 janvier 2026, son identifiant, son lien, sa date, son nombre de vues public, et si sa description mentionne le jeu ou contient #geofast. Nous ne lisons que ce qui est public et ne demandons jamais les identifiants de connexion de vos comptes de réseaux sociaux. Les lectures passent par les pages publiques des plateformes, par les services d'API de YouTube (la [politique de confidentialité](https://policies.google.com/privacy) de Google s'applique) et par un service de lecture, ScrapeCreators, qui reçoit le nom ou le lien du compte à lire.",
+        },
+        {
+          type: "p",
+          text: "Lorsque vous demandez une récompense, notre équipe voit votre nom d'utilisateur, vos comptes vérifiés, les vues comptées et les récompenses que vous avez déjà reçues, puis décide. Vous pouvez aussi écrire à notre équipe depuis le Creator Hub. Vos messages passent par le même filtre automatique que le chat, et vos messages ainsi que les réponses de notre équipe sont traduits par un service automatisé (Gemini de Google), qui en reçoit le texte. Les demandes et les messages parviennent à notre équipe dans un salon privé de notre serveur Discord, selon la [politique de confidentialité de Discord](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Les autres joueurs peuvent voir votre badge de créateur sur votre profil et, avec lui, vos comptes vérifiés et vos vues comptées ; un interrupteur dans le Creator Hub masque les comptes et les vues. Nous conservons les données du programme de créateurs jusqu'à la suppression de votre compte.",
+        },
+        {
+          type: "basis",
+          text: "l'exécution de notre contrat avec vous (la gestion du programme que vous avez choisi de rejoindre) et notre intérêt légitime à empêcher l'abus de ses récompenses.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Support et communauté",
       blocks: [
@@ -327,7 +358,7 @@ export const fr: PrivacyContent = {
             ],
             [
               "Google (API Gemini)",
-              "Classification des noms d'utilisateur et, lorsqu'elle est activée, des messages de chat",
+              "Classification des noms d'utilisateur et, lorsqu'elle est activée, des messages de chat ; traduction des messages entre vous et notre équipe dans le programme de créateurs",
               "Monde entier : Google ne s'engage sur aucune région pour cette API",
             ],
             ["Google AdMob", "Publicités récompensées que vous choisissez de regarder", "États-Unis"],
@@ -344,6 +375,16 @@ export const fr: PrivacyContent = {
               "Xsolla",
               "Vendeur et prestataire de paiement de la boutique web Geofast, en tant que responsable du traitement indépendant ; reçoit le nom d'utilisateur correspondant à un Code Joueur qui y est saisi",
               "États-Unis et autres pays, selon sa propre politique",
+            ],
+            [
+              "Discord",
+              "Salon privé de l'équipe où sont traités les demandes et les messages du programme de créateurs",
+              "États-Unis et autres pays, selon sa propre politique",
+            ],
+            [
+              "ScrapeCreators",
+              "Lecture de la bio publique et de la liste des vidéos des comptes de réseaux sociaux associés dans le programme de créateurs ; reçoit le nom ou le lien du compte",
+              "États-Unis",
             ],
           ],
         },
@@ -373,6 +414,10 @@ export const fr: PrivacyContent = {
           rows: [
             ["Compte, progression, inventaire, amis, confirmations d'achat, commandes de la boutique web", "Jusqu'à la suppression de votre compte"],
             [
+              "Programme de créateurs : comptes de réseaux sociaux associés, vidéos et nombres de vues, demandes de récompense, messages",
+              "Jusqu'à la suppression de votre compte",
+            ],
+            [
               "Historique des infractions et réductions au silence dans le chat, historique des sanctions pour collusion",
               "Durée de vie du compte (les réductions au silence elles-mêmes sont temporaires)",
             ],
@@ -387,11 +432,15 @@ export const fr: PrivacyContent = {
             ["Enregistrements de connexion avec adresse IP, identifiant d'appareil et modèle de téléphone", "90 jours, puis supprimés"],
             ["Enregistrements de création de compte avec identifiant d'appareil", "Un an, puis supprimés"],
             [
+              "Une demande de suppression de votre compte, avec sa date",
+              "Jusqu'à la suppression du compte 14 jours plus tard, ou jusqu'à ce que vous le conserviez",
+            ],
+            [
               "Enregistrements des participants par partie avec adresse IP et identifiant d'appareil",
               "30 jours, puis archivés",
             ],
             ["Notifications envoyées, progression quotidienne", "30 jours, puis archivées"],
-            ["Chat de bataille", "15 jours, puis supprimé"],
+            ["Chat de bataille", "30 jours, puis supprimé"],
             ["Replays de bataille", "7 jours, puis archivés"],
             ["Événements de navigation dans la boutique", "3 jours, puis supprimés"],
           ],
@@ -402,7 +451,7 @@ export const fr: PrivacyContent = {
         },
         {
           type: "p",
-          text: "Lorsque vous supprimez votre compte, nous supprimons vos données personnelles des systèmes actifs dans un délai de 30 jours. Nous conservons les documents que la loi nous impose de garder, comme les justificatifs d'achat pour la comptabilité, ainsi que les statistiques qui ne vous identifient plus.",
+          text: "Lorsque vous supprimez votre compte dans le jeu, il est supprimé 14 jours après votre demande, sauf si vous vous connectez pendant ce délai et choisissez de le conserver. Une fois votre compte supprimé, nous supprimons vos données personnelles des systèmes actifs dans un délai de 30 jours. Nous conservons les documents que la loi nous impose de garder, comme les justificatifs d'achat pour la comptabilité, ainsi que les statistiques qui ne vous identifient plus.",
         },
       ],
     },

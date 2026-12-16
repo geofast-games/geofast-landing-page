@@ -13,7 +13,7 @@ export const en: PrivacyContent = {
     "What data Geofast: Battle of Nations collects, how it is used, who it is shared with, and how to request deletion.",
   gameName: "Geofast: Battle of Nations",
   policyName: "Privacy Policy",
-  lastUpdated: "Last updated: December 9, 2026",
+  lastUpdated: "Last updated: December 16, 2026",
   sectionsLabel: "Sections",
   languageLabel: "Language",
   legalBasisLabel: "Legal basis:",
@@ -62,7 +62,7 @@ export const en: PrivacyContent = {
             [
               "Chat messages",
               "To deliver them and to moderate abuse",
-              "Battle chat 15 days, then deleted; other chat 90 days, then archived",
+              "Battle chat 30 days, then deleted; other chat 90 days, then archived",
             ],
             [
               "IP address, device identifier, phone model",
@@ -72,6 +72,11 @@ export const en: PrivacyContent = {
             [
               "Web shop orders: Player Code, what was bought, price, currency, country, refund status",
               "To deliver purchases made on the web shop and help with support",
+              "Until you delete your account",
+            ],
+            [
+              "Creator program, if you join: the social media accounts you link, their public videos and view counts, your reward requests and your messages to our staff",
+              "To check that the accounts are yours, count the views of your videos, handle your reward requests and answer you",
               "Until you delete your account",
             ],
             [
@@ -95,9 +100,9 @@ export const en: PrivacyContent = {
         {
           type: "ul",
           items: [
-            "Chat is not private. Messages are kept for up to 15 days (battle chat) or 90 days (other chat) so moderators can review reports, every message passes an automated filter, and when we switch it on, messages are also classified by Google's Gemini service.",
+            "Chat is not private. Messages are kept for up to 30 days (battle chat) or 90 days (other chat) so moderators can review reports, every message passes an automated filter, and when we switch it on, messages are also classified by Google's Gemini service.",
             "We record your IP address and a device identifier when you log in and when you play, to catch cheating and account sharing and to make bans stick.",
-            "Our servers are in Frankfurt, Germany. A few providers we use (Google, Apple, Xsolla) process data outside the European Union.",
+            "Our servers are in Frankfurt, Germany. A few providers we use (Google, Apple, Xsolla, Discord, ScrapeCreators) process data outside the European Union.",
             "Records that expire from our live database (chat other than battle chat, match records, analytics and more) are archived in Frankfurt rather than destroyed. See how long we keep data.",
           ],
         },
@@ -168,7 +173,7 @@ export const en: PrivacyContent = {
       blocks: [
         {
           type: "p",
-          text: "The game has chat between players. Messages are delivered to the other players in that chat and stored on our servers: chat inside a battle for 15 days, after which it is deleted; all other chat for 90 days, after which it is archived (see how long we keep data). We keep them so that moderators can investigate reports of abuse or cheating. Every moderator lookup is logged.",
+          text: "The game has chat between players. Messages are delivered to the other players in that chat and stored on our servers: chat inside a battle for 30 days, after which it is deleted; all other chat for 90 days, after which it is archived (see how long we keep data). We keep them so that moderators can investigate reports of abuse or cheating. Every moderator lookup is logged.",
         },
         {
           type: "p",
@@ -286,6 +291,32 @@ export const en: PrivacyContent = {
       ],
     },
     {
+      id: "creator-program",
+      title: "Creator program",
+      blocks: [
+        {
+          type: "p",
+          text: "The creator program is optional. If you join it in the game's Creator Hub, we store that you joined and the social media accounts you link: the platform (TikTok, YouTube, Instagram, Facebook or another), the account's name and its link. To check that an account is yours, we read its public bio and look for your Player Code in it. We keep the bio text we read only if the code is not in it, so that you and our staff can see what was read. A verified account stays reserved for your game account, also after you remove it, so that no other player can use it.",
+        },
+        {
+          type: "p",
+          text: "For your verified accounts we read the public list of videos and store, for each video posted since 24 January 2026, its identifier, link, date, public view count, and whether its description mentions the game or carries #geofast. We read only what is public and never ask for the login details of your social media accounts. The reads go through the platforms' public pages, YouTube's API services (Google's [privacy policy](https://policies.google.com/privacy) applies) and a reading service, ScrapeCreators, which receives the name or link of the account to read.",
+        },
+        {
+          type: "p",
+          text: "When you ask for a reward, our staff see your username, your verified accounts, the counted views and the rewards you already received, and decide. You can also write to our staff from the Creator Hub. Your messages pass the same automated filter as chat, and your messages and our staff's answers are translated by an automated service (Google's Gemini), which receives their text. Requests and messages reach our staff in a private channel of our Discord server, under [Discord's privacy policy](https://discord.com/privacy).",
+        },
+        {
+          type: "p",
+          text: "Other players can see your creator badge on your profile and, with it, your verified accounts and counted views; a switch in the Creator Hub hides the accounts and the views. We keep the data of the creator program until you delete your account.",
+        },
+        {
+          type: "basis",
+          text: "performance of our contract with you (running the program you chose to join) and our legitimate interest in preventing abuse of its rewards.",
+        },
+      ],
+    },
+    {
       id: "support",
       title: "Support and community",
       blocks: [
@@ -328,7 +359,7 @@ export const en: PrivacyContent = {
             ],
             [
               "Google (Gemini API)",
-              "Classification of usernames and, when switched on, chat messages",
+              "Classification of usernames and, when switched on, chat messages; translation of messages between you and our staff in the creator program",
               "Worldwide: Google does not commit to a region for this API",
             ],
             ["Google AdMob", "Rewarded ads you choose to watch", "United States"],
@@ -345,6 +376,16 @@ export const en: PrivacyContent = {
               "Xsolla",
               "Seller and payment processor of the Geofast web shop, as an independent controller; receives the username for a Player Code entered there",
               "United States and other countries, under its own policy",
+            ],
+            [
+              "Discord",
+              "Private staff channel where creator program requests and messages are handled",
+              "United States and other countries, under its own policy",
+            ],
+            [
+              "ScrapeCreators",
+              "Reading the public bio and video list of social media accounts linked in the creator program; receives the account's name or link",
+              "United States",
             ],
           ],
         },
@@ -374,6 +415,10 @@ export const en: PrivacyContent = {
           rows: [
             ["Account, progress, inventory, friends, purchase confirmations, web shop orders", "Until you delete your account"],
             [
+              "Creator program: linked social media accounts, videos and view counts, reward requests, messages",
+              "Until you delete your account",
+            ],
+            [
               "Chat violation and mute history, collusion penalty history",
               "Life of the account (the mutes themselves are temporary)",
             ],
@@ -388,11 +433,15 @@ export const en: PrivacyContent = {
             ["Login records with IP address, device identifier and phone model", "90 days, then deleted"],
             ["Account-creation records with device identifier", "One year, then deleted"],
             [
+              "A request to delete your account, with its date",
+              "Until the account is deleted 14 days later, or until you keep the account",
+            ],
+            [
               "Per-match participant records with IP address and device identifier",
               "30 days, then archived",
             ],
             ["Delivered notifications, daily progress", "30 days, then archived"],
-            ["Battle chat", "15 days, then deleted"],
+            ["Battle chat", "30 days, then deleted"],
             ["Battle replays", "7 days, then archived"],
             ["Shop browsing events", "3 days, then deleted"],
           ],
@@ -403,7 +452,7 @@ export const en: PrivacyContent = {
         },
         {
           type: "p",
-          text: "When you delete your account, we delete your personal data from the live systems within 30 days. We keep records we are legally required to keep, such as purchase records for accounting, and statistics that no longer identify you.",
+          text: "When you delete your account in the game, it is deleted 14 days after your request, unless you log in during that time and choose to keep it. Once your account is deleted, we delete your personal data from the live systems within 30 days. We keep records we are legally required to keep, such as purchase records for accounting, and statistics that no longer identify you.",
         },
       ],
     },

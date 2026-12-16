@@ -25,7 +25,7 @@ export const tr: TermsContent = {
     "Geofast: Battle of Nations oynama kuralları: hesaplar, davranış, moderasyon ve itiraz, satın almalar, Savaş Bileti ve web mağazası, değişiklikler ve haklarınız.",
   gameName: "Geofast: Battle of Nations",
   docName: "Hizmet Şartları",
-  lastUpdated: "Son güncelleme: 10 Aralık 2026",
+  lastUpdated: "Son güncelleme: 16 Aralık 2026",
   sectionsLabel: "Bölümler",
   languageLabel: "Dil",
   contact: {
@@ -104,7 +104,7 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
-          text: "Etkin olmayan hesapları silmiyoruz. Hesabınızı istediğiniz zaman oyun içinden, profilinizden veya [veri silme sayfamızdan](/datadeletion) silebilirsiniz. Silme işlemi kalıcıdır ve ilerlemenizi, sanal para birimlerinizi ve eşyalarınızı kapsar.",
+          text: "Etkin olmayan hesapları silmiyoruz. Hesabınızı istediğiniz zaman oyun içinden, profilinizden veya [veri silme sayfamızdan](/datadeletion) silebilirsiniz. Oyunda sildiğiniz bir hesap, talebinizden 14 gün sonra silinir; bundan önce hesaba giriş yaparsanız hesabı koruyabilirsiniz. Silme işlemi kalıcıdır ve ilerlemenizi, sanal para birimlerinizi ve eşyalarınızı kapsar.",
         },
       ],
     },
@@ -320,7 +320,11 @@ export const tr: TermsContent = {
         },
         {
           type: "p",
-          text: "İçerik üreticisi programımız, oyun hakkında video yayınlayan oyuncuları içerikleri belirli izlenme eşiklerine ulaştığında ödüllendirir. Eşikler, ödüller ve uygunluk kuralları oyunda yayınlanır ve değişebilir. Ödüller tarafımızca elle doğrulanır ve verilir; şüphe halinde karar bize aittir. Sahte izlenmelerle veya bu Şartları ihlal eden içerikle talep edilen ödüller reddedilir veya kaldırılır.",
+          text: "İçerik üreticisi programımız, oyun hakkında video yayınlayan oyuncuları ödüllendirir: ilk video için bir kez, ardından videolarının izlenmeleri bir eşiğe her ulaştığında. Program oyunun içinde, eşiklerin, ödüllerin ve kuralların gösterildiği Creator Hub'da yürür; bunlar değişebilir. Katılmak için sosyal medya hesaplarınızı orada bağlar ve Oyuncu Kodunuzu içeren bir metni hesabın herkese açık biyografisine koyarak her birinin size ait olduğunu gösterirsiniz. Bir sosyal medya hesabı yalnızca tek bir oyun hesabına bağlanabilir. Videolar herkese açık olduklarında, oyun hakkında olduklarında ve açıklamalarında #geofast bulunduğunda sayılır; oyun, bunların herkese açık izlenme sayılarını kendisi okur.",
+        },
+        {
+          type: "p",
+          text: "Her ödülü Creator Hub'da talep edersiniz. Her talebi ekibimizden bir kişi inceler; şüphe halinde karar bize aittir. Her ödül bir kez verilir; reddettiğimiz bir talep daha sonra yeniden yapılabilir. Yayın yaptığınız her platformun kurallarına uyun. Sahte izlenmelerle veya bu Şartları ihlal eden içerikle talep edilen ödüller reddedilir veya kaldırılır.",
         },
       ],
     },

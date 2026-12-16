@@ -22,7 +22,7 @@ export const fr: TermsContent = {
     "Les règles du jeu Geofast: Battle of Nations : comptes, conduite, modération et recours, achats, Battle Pass et boutique web, modifications et vos droits.",
   gameName: "Geofast: Battle of Nations",
   docName: "Conditions d'utilisation",
-  lastUpdated: "Dernière mise à jour : 10 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 16 décembre 2026",
   sectionsLabel: "Sections",
   languageLabel: "Langue",
   contact: {
@@ -101,7 +101,7 @@ export const fr: TermsContent = {
         },
         {
           type: "p",
-          text: "Nous ne supprimons pas les comptes inactifs. Vous pouvez supprimer votre compte à tout moment dans le jeu, depuis votre profil, ou via notre [page de suppression des données](/datadeletion). La suppression est définitive et inclut votre progression, vos monnaies virtuelles et vos objets.",
+          text: "Nous ne supprimons pas les comptes inactifs. Vous pouvez supprimer votre compte à tout moment dans le jeu, depuis votre profil, ou via notre [page de suppression des données](/datadeletion). Un compte que vous supprimez dans le jeu est supprimé 14 jours après votre demande ; vous connecter avant cette date vous permet de le conserver. La suppression est définitive et inclut votre progression, vos monnaies virtuelles et vos objets.",
         },
       ],
     },
@@ -317,7 +317,11 @@ export const fr: TermsContent = {
         },
         {
           type: "p",
-          text: "Notre programme de créateurs récompense les joueurs qui publient des vidéos sur le jeu lorsque leur contenu atteint certains seuils de vues. Les seuils, les récompenses et les conditions d'admissibilité sont publiés dans le jeu et peuvent changer. Les récompenses sont vérifiées et accordées par nous manuellement, et nous tranchons en cas de doute. Les récompenses réclamées avec des vues falsifiées, ou avec un contenu qui enfreint les présentes conditions, sont refusées ou retirées.",
+          text: "Notre programme de créateurs récompense les joueurs qui publient des vidéos sur le jeu : une fois pour la première vidéo, puis chaque fois que les vues de leurs vidéos atteignent un seuil. Il se déroule dans le jeu, dans le Creator Hub, où les seuils, les récompenses et les règles sont affichés ; ils peuvent changer. Pour participer, vous y associez vos comptes de réseaux sociaux et montrez que chacun est le vôtre en plaçant un texte contenant votre Code Joueur dans sa bio publique. Un compte de réseau social ne peut être associé qu'à un seul compte de jeu. Les vidéos comptent lorsqu'elles sont publiques, portent sur le jeu et contiennent #geofast dans leur description ; le jeu lit lui-même leur nombre de vues public.",
+        },
+        {
+          type: "p",
+          text: "Vous demandez chaque récompense dans le Creator Hub. Un membre de notre équipe examine chaque demande, et nous tranchons en cas de doute. Chaque récompense est accordée une seule fois ; une demande que nous refusons peut être présentée à nouveau plus tard. Respectez les règles de chaque plateforme sur laquelle vous publiez. Les récompenses réclamées avec des vues falsifiées, ou avec un contenu qui enfreint les présentes conditions, sont refusées ou retirées.",
         },
       ],
     },
